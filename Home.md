@@ -10,15 +10,16 @@ Adrian Ramirez Perez:  [AdriRamirez](https://github.com/AdriRamirez)
 
 Name:  [Username](https://github.com)
 
-Team Members
-Biel Rabasa
+Name:  [Username](https://github.com)
 
-Lead & Management
-Github Account: [bielrabasa](https://github.com/bielrabasa)
-Zhida Chen
+Name:  [Username](https://github.com)
 
-Code
-Github Account: [Xidashuaige](https://github.com/Xidashuaige)
+Name:  [Username](https://github.com)
+
+Name:  [Username](https://github.com)
+
+Name:  [Username](https://github.com)
+
 
 ## Welcome Page & General Analysis
 
