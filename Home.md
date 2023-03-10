@@ -6,6 +6,10 @@ Sergio Corona Gómez: [Seregero00](https://github.com/seregero00)
 
 Enric Arxer Cortés:  [Luxary-92](https://github.com/Luxary-92)
 
+Adrian Ramirez Perez:  [AdriRamirez](https://github.com/AdriRamirez)
+
+Name:  [Username](https://github.com)
+
 ## Welcome Page & General Analysis
 
 ## Design
