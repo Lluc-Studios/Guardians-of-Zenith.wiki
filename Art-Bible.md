@@ -1,5 +1,4 @@
 # This is a prototipe
-[Art Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
 # Artstyle
 
