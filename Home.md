@@ -28,9 +28,9 @@
 
 - [1. Introducion](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-- [2. Narrative]()
+- [2. Narrative]
 
-- [3. Characters]()
+- [3. Characters]
 
 - [4. Gameplay and Mecanics]()
 
