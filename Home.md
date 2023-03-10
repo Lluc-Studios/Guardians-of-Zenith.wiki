@@ -4,9 +4,9 @@
 
 ![](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Home/Environment_concept%20art.png)
 
-## Descripcion
+# Descripcion
 
-## Team Members
+# Team Members
 
 - **Sergio Corona Gómez** ==> [Seregero00](https://github.com/seregero00)
 
@@ -26,7 +26,7 @@
 
 - **Name** ==> [Maksym203](https://github.com/Maksym203)
 
-## Index sections
+# Index sections
 
 [1. GDD (Game Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
