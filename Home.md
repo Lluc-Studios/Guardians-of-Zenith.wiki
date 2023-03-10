@@ -15,6 +15,6 @@
 
 - **Iban Bermúdez Sagra** ==> [IvanBSupc](https://github.com/IvanBSupc)
 
-- **Name** ==> [Username](https://github.com)
+- **Name** ==> [GHOSTVCL](https://github.com/GHOSTVCL)
 
-- **Name** ==> [Username](https://github.com)
+- **Name** ==> [Maksym203](https://github.com/Maksym203)
