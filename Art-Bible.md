@@ -55,10 +55,12 @@ Aseprite/Pixel Studio: creation of pixel art illustrations and animations
 
 As the game takes places in an island floating through the sky, our main inspirations are The Legend of Zelda: Skyward Sword, and the Skylanders franchise, both of which are games that take place in similar locations, in archipelagos above the clouds.
 
-![](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Alt%C3%A1rea.png)
+![The Legend of Zelda: Skyward Sword (Altárea)](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Alt%C3%A1rea.png)
+
 _The Legend of Zelda: Skyward Sword (Altárea)_
 
 ![Skylanders: Swap Force (Woodburrow)](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Woodburrow.png)
+
 _Skylanders: Swap Force (Woodburrow)_
 
 # Useful Links
