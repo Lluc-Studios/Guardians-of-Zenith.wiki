@@ -1,1 +1,76 @@
+# This is a prototipe
 [Art Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+
+# Artstyle
+
+Premisa: juego RPG hecho con pixel art y con una estética cartoon
+
+# World
+# Characters
+## Playable characters
+### Silhouette
+### Color palette
+### Description / posing / weapon / integration to game
+## Non playable characters
+### Silhouette
+### Color palette
+### Description
+## Enemies
+### Silhouette
+### Color palette
+### Description
+# Level of details
+# Camera
+# Palette
+# Environment
+
+# Technical Guidelines
+
+Rules of use and production of our art for all of the team.
+Tools : 
+
+Adobe Photoshop/Procreate: We will use it for the creation al the concept art of the game, the design of logos and title screen, and the creation of sketches too help visualize ideas.
+
+Tiled: creation of the game map and its collider
+
+Aseprite/Pixel Studio: creation of pixel art illustrations and animations
+
+# Moodboard and references
+
+As the game takes places in an island floating through the sky, our main inspirations are The Legend of Zelda: Skyward Sword, and the Skylanders franchise, both of which are games that take place in similar locations, in archipelagos above the clouds.
+The Legend of Zelda: Skyward Sword (Altárea)
+
+Skylanders: Swap Force (Woodburrow)
+
+#Useful Links
+
+STARBOUND → estética colorida y cartoon pero píxeles demasiado pequeños (nos acercaría demasiado a juegos como Terraria o Stardew Valley y traería un nivel de detalle y trabajo que no requiere nuestro proyecto)
+
+ideas enemigos Starbound: https://www.youtube.com/watch?v=GaYpiykDEf8
+
+HYPER LIGHT DRIFTER → incluso más detalle que el anterior, una especie de minimalismo con muchos detalles, pero aún así, le podemos sacar ideas para enemigos y sobretodo de cómo podría ser el mundo / los escenarios / la UI
+
+	ideas Hyper Light Drifter: https://www.youtube.com/watch?v=wHesbnGxtns
+	https://www.youtube.com/watch?v=-M8zu5ErS3c
+
+EASTWARD → estilo muy divertido, nos podríamos basar bastante en este!!
+
+	ideas Eastward → https://www.youtube.com/watch?v=TK_9AO7bLG4
+
+MOONLIGHTER → muy colorido y estilo más simple, chulo!! UI sencilla y guay
+
+	ideas Moonlighter: https://www.youtube.com/watch?v=pzZF4L2KMyE
+
+UNDERTALE/DELTARUNE → enemigos no muy copiables que digamos, fuera del ambiente humorístico de estos juegos no funcionan muy bien… pero podemos pillar inspo de escenarios
+
+	ideas enemigos undertale: https://www.youtube.com/watch?v=fiCSk1WVqao
+	ideas enemigos deltarune: https://www.youtube.com/watch?v=v1Y6bo9VkJA
+
+EARTHBOUND → justo lo que queremos (creo, vaya)
+
+
+Sergio’s presentation: https://seregero00.github.io/Art_Bible/
+template: [templateartbible](https://github.com/WillyTrek19/ArtBible/blob/main/templates/ArtBible.pdf)
+template 2: [templateartbible2](https://www.artstation.com/artwork/nYmGZ9)
+template (characters): [templatecharacters](https://chilemonos.cl/tesinas/PROCESO%20DE%20CREACION%20DE%20UNA%20BIBLIA%20DE%20ARTE%20PARA%20PROYECTOS%20DE%20ANIMACION%202D.pdf)
+
