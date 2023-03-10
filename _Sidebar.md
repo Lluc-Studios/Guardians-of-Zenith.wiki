@@ -20,14 +20,14 @@
 
 - [9. Controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-[2. TDD (Tech Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[2. TDD (Tech Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
 
-[3. Production Plan](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[3. Production Plan](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan)
 
-[4. GUI Design Document](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[4. GUI Design Document](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document)
 
-[5. Art Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[5. Art Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible)
 
-[6. Audio Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[6. Audio Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
 
-[7. QA Workflow](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[7. QA Workflow](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow)
