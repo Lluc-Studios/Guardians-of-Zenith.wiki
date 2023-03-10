@@ -9,9 +9,11 @@
 
 - **Nixon Correa Albarracín** ==> [Nixonbit3](https://github.com/Nixonbit3)
 
-- **Name** ==> [Username](https://github.com)
+- **Lluc Estruch Andreu** ==> [Llucaieaie](https://github.com/Llucaieaie)
 
-- **Name** ==> [Username](https://github.com)
+- **Marc Escandell Alonso** ==> [MrMonkey420](https://github.com/MrMonkey420)
+
+- **Iban Bermúdez Sagra** ==> [IvanBSupc](https://github.com/IvanBSupc)
 
 - **Name** ==> [Username](https://github.com)
 
