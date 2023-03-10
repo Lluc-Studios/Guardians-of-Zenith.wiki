@@ -22,34 +22,34 @@
 
 ## Index sections
 
-### [1. GDD (Game Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[1. GDD (Game Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-- #### [1. Introducion](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+- [1. Introducion](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-- #### [2. Narrative](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+- [2. Narrative](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-- #### [3. Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+- [3. Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-- #### [4. Gameplay and Mecanics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+- [4. Gameplay and Mecanics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-- #### [5. Items](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+- [5. Items](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-- #### [6. Map Levels](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+- [6. Map Levels](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-- #### [7. Game Progress](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+- [7. Game Progress](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-- #### [8. Game Pilars](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+- [8. Game Pilars](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-- #### [9. Controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+- [9. Controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-### [2. TDD (Tech Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[2. TDD (Tech Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-### [3. Production Plan](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[3. Production Plan](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-### [4. GUI Design Document](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[4. GUI Design Document](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-### [5. Art Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[5. Art Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-### [6. Audio Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[6. Audio Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-### [7. QA Workflow](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[7. QA Workflow](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
