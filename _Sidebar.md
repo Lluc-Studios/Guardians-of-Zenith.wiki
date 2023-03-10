@@ -4,21 +4,21 @@
 
 - [1. Introducion](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
 
-- [2. Narrative]()
+- [2. Narrative]
 
-- [3. Characters]()
+- [3. Characters]
 
-- [4. Gameplay and Mecanics]()
+- [4. Gameplay and Mecanics]
 
-- [5. Items]()
+- [5. Items]
 
-- [6. Map Levels]()
+- [6. Map Levels]
 
-- [7. Game Progress]()
+- [7. Game Progress]
 
-- [8. Game Pilars]()
+- [8. Game Pilars]
 
-- [9. Controls]()
+- [9. Controls]
 
 [2. TDD (Tech Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
 
