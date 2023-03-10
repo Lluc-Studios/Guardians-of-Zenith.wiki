@@ -1,1 +1,1 @@
-# Introduction
+[TDD (Tech Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
