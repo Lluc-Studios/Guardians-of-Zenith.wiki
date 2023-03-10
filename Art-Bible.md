@@ -8,7 +8,9 @@
 
 ## Playable characters
 
-- Silhouette
+- Concept art
+
+- Sprites
 
 - Color palette
 
@@ -16,7 +18,9 @@
 
 ## Non playable characters
 
-- Silhouette
+- Concept art
+
+- Sprites
 
 - Color palette
 
@@ -24,7 +28,9 @@
 
 ## Enemies
 
-- Silhouette
+- Concept art
+
+- Sprites
 
 - Color palette
 
