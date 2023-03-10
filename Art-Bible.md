@@ -12,19 +12,25 @@ Premisa: juego RPG hecho con pixel art y con una estética cartoon
 ## Playable characters
 
 Silhouette
+
 Color palette
+
 Description / posing / weapon / integration to game
 
 ## Non playable characters
 
 Silhouette
+
 Color palette
+
 Description
 
 ## Enemies
 
 Silhouette
+
 Color palette
+
 Description
 
 # Level of details
