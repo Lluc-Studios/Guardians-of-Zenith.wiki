@@ -24,7 +24,7 @@
 
 ### [1. GDD (Game Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-#### [- 1. Introducion](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+- #### [1. Introducion](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
 #### [- 2. Narrative](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
