@@ -32,7 +32,7 @@ Color palette
 
 Description
 
-# Level of details
+# Level of detail
 
 # Camera
 
