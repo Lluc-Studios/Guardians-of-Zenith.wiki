@@ -32,6 +32,8 @@
 
 - [3. Characters]
 
+-- [3. Characters]
+
 - [4. Gameplay and Mecanics]
 
 - [5. Items]
