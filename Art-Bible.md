@@ -10,27 +10,27 @@ Premisa: juego RPG hecho con pixel art y con una estética cartoon
 
 ## Playable characters
 
-Silhouette
+- Silhouette
 
-Color palette
+- Color palette
 
-Description / posing / weapon / integration to game
+- Description / posing / weapon / integration to game
 
 ## Non playable characters
 
-Silhouette
+- Silhouette
 
-Color palette
+- Color palette
 
-Description
+- Description
 
 ## Enemies
 
-Silhouette
+- Silhouette
 
-Color palette
+- Color palette
 
-Description
+- Description
 
 # Level of detail
 
@@ -67,32 +67,32 @@ _Skylanders: Swap Force (Woodburrow)_
 
 **STARBOUND** → estética colorida y cartoon pero píxeles demasiado pequeños (nos acercaría demasiado a juegos como Terraria o Stardew Valley y traería un nivel de detalle y trabajo que no requiere nuestro proyecto)
 
-ideas enemigos Starbound: https://www.youtube.com/watch?v=GaYpiykDEf8
+- ideas enemigos Starbound: https://www.youtube.com/watch?v=GaYpiykDEf8
 
 **HYPER LIGHT DRIFTER** → incluso más detalle que el anterior, una especie de minimalismo con muchos detalles, pero aún así, le podemos sacar ideas para enemigos y sobretodo de cómo podría ser el mundo / los escenarios / la UI
 
-ideas Hyper Light Drifter: https://www.youtube.com/watch?v=wHesbnGxtns
+- ideas Hyper Light Drifter: https://www.youtube.com/watch?v=wHesbnGxtns
 
 https://www.youtube.com/watch?v=-M8zu5ErS3c
 
 **EASTWARD** → estilo muy divertido, nos podríamos basar bastante en este!!
 
-ideas Eastward → https://www.youtube.com/watch?v=TK_9AO7bLG4
+- ideas Eastward → https://www.youtube.com/watch?v=TK_9AO7bLG4
 
 **MOONLIGHTER** → muy colorido y estilo más simple, chulo!! UI sencilla y guay
 
-ideas Moonlighter: https://www.youtube.com/watch?v=pzZF4L2KMyE
+- ideas Moonlighter: https://www.youtube.com/watch?v=pzZF4L2KMyE
 
 **UNDERTALE/DELTARUNE** → enemigos no muy copiables que digamos, fuera del ambiente humorístico de estos juegos no funcionan muy bien… pero podemos pillar inspo de escenarios
 
-ideas enemigos undertale: https://www.youtube.com/watch?v=fiCSk1WVqao
+- ideas enemigos undertale: https://www.youtube.com/watch?v=fiCSk1WVqao
 
-ideas enemigos deltarune: https://www.youtube.com/watch?v=v1Y6bo9VkJA
+- ideas enemigos deltarune: https://www.youtube.com/watch?v=v1Y6bo9VkJA
 
 **EARTHBOUND** → justo lo que queremos (creo, vaya)
 
-Sergio’s presentation: https://seregero00.github.io/Art_Bible/
-template: [templateartbible](https://github.com/WillyTrek19/ArtBible/blob/main/templates/ArtBible.pdf)
-template 2: [templateartbible2](https://www.artstation.com/artwork/nYmGZ9)
-template (characters): [templatecharacters](https://chilemonos.cl/tesinas/PROCESO%20DE%20CREACION%20DE%20UNA%20BIBLIA%20DE%20ARTE%20PARA%20PROYECTOS%20DE%20ANIMACION%202D.pdf)
+**Sergio’s presentation**: https://seregero00.github.io/Art_Bible/
+**template:** [templateartbible](https://github.com/WillyTrek19/ArtBible/blob/main/templates/ArtBible.pdf)
+**template 2:** [templateartbible2](https://www.artstation.com/artwork/nYmGZ9)
+**template** (characters): [templatecharacters](https://chilemonos.cl/tesinas/PROCESO%20DE%20CREACION%20DE%20UNA%20BIBLIA%20DE%20ARTE%20PARA%20PROYECTOS%20DE%20ANIMACION%202D.pdf)
 
