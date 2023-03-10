@@ -42,32 +42,31 @@ The Legend of Zelda: Skyward Sword (Altárea)
 
 Skylanders: Swap Force (Woodburrow)
 
-#Useful Links
+# Useful Links
 
-STARBOUND → estética colorida y cartoon pero píxeles demasiado pequeños (nos acercaría demasiado a juegos como Terraria o Stardew Valley y traería un nivel de detalle y trabajo que no requiere nuestro proyecto)
+**STARBOUND** → estética colorida y cartoon pero píxeles demasiado pequeños (nos acercaría demasiado a juegos como Terraria o Stardew Valley y traería un nivel de detalle y trabajo que no requiere nuestro proyecto)
 
 ideas enemigos Starbound: https://www.youtube.com/watch?v=GaYpiykDEf8
 
-HYPER LIGHT DRIFTER → incluso más detalle que el anterior, una especie de minimalismo con muchos detalles, pero aún así, le podemos sacar ideas para enemigos y sobretodo de cómo podría ser el mundo / los escenarios / la UI
+**HYPER LIGHT DRIFTER** → incluso más detalle que el anterior, una especie de minimalismo con muchos detalles, pero aún así, le podemos sacar ideas para enemigos y sobretodo de cómo podría ser el mundo / los escenarios / la UI
 
 	ideas Hyper Light Drifter: https://www.youtube.com/watch?v=wHesbnGxtns
 	https://www.youtube.com/watch?v=-M8zu5ErS3c
 
-EASTWARD → estilo muy divertido, nos podríamos basar bastante en este!!
+**EASTWARD** → estilo muy divertido, nos podríamos basar bastante en este!!
 
 	ideas Eastward → https://www.youtube.com/watch?v=TK_9AO7bLG4
 
-MOONLIGHTER → muy colorido y estilo más simple, chulo!! UI sencilla y guay
+**MOONLIGHTER** → muy colorido y estilo más simple, chulo!! UI sencilla y guay
 
 	ideas Moonlighter: https://www.youtube.com/watch?v=pzZF4L2KMyE
 
-UNDERTALE/DELTARUNE → enemigos no muy copiables que digamos, fuera del ambiente humorístico de estos juegos no funcionan muy bien… pero podemos pillar inspo de escenarios
+**UNDERTALE/DELTARUNE** → enemigos no muy copiables que digamos, fuera del ambiente humorístico de estos juegos no funcionan muy bien… pero podemos pillar inspo de escenarios
 
 	ideas enemigos undertale: https://www.youtube.com/watch?v=fiCSk1WVqao
 	ideas enemigos deltarune: https://www.youtube.com/watch?v=v1Y6bo9VkJA
 
-EARTHBOUND → justo lo que queremos (creo, vaya)
-
+**EARTHBOUND** → justo lo que queremos (creo, vaya)
 
 Sergio’s presentation: https://seregero00.github.io/Art_Bible/
 template: [templateartbible](https://github.com/WillyTrek19/ArtBible/blob/main/templates/ArtBible.pdf)
