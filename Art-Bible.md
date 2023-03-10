@@ -2,8 +2,6 @@
 
 # Artstyle
 
-Premisa: juego RPG hecho con pixel art y con una estética cartoon
-
 # World
 
 # Characters
