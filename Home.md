@@ -1,4 +1,4 @@
-#Welcome to the Guardians-of-Zenith wiki!
+# Welcome to the Guardians-of-Zenith wiki!
 ## Team Members
 
 - **Sergio Corona Gómez** ==> [Seregero00](https://github.com/seregero00)
