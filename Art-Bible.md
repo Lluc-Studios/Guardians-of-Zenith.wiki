@@ -92,7 +92,11 @@ https://www.youtube.com/watch?v=-M8zu5ErS3c
 **EARTHBOUND** → justo lo que queremos (creo, vaya)
 
 **Sergio’s presentation**: https://seregero00.github.io/Art_Bible/
+
 **template:** [templateartbible](https://github.com/WillyTrek19/ArtBible/blob/main/templates/ArtBible.pdf)
+
 **template 2:** [templateartbible2](https://www.artstation.com/artwork/nYmGZ9)
-**template** (characters): [templatecharacters](https://chilemonos.cl/tesinas/PROCESO%20DE%20CREACION%20DE%20UNA%20BIBLIA%20DE%20ARTE%20PARA%20PROYECTOS%20DE%20ANIMACION%202D.pdf)
+
+**template** (characters): [templatecharacters]
+(https://chilemonos.cl/tesinas/PROCESO%20DE%20CREACION%20DE%20UNA%20BIBLIA%20DE%20ARTE%20PARA%20PROYECTOS%20DE%20ANIMACION%202D.pdf)
 
