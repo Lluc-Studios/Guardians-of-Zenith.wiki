@@ -1,5 +1,7 @@
 # Welcome to the Guardians-of-Zenith wiki!
 
+![](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Home/Environment_concept%20art.png)
+
 ## Descripcion
 
 ## Team Members
