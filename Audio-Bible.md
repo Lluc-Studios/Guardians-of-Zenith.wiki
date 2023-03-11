@@ -49,7 +49,7 @@ Team of the main characters:
 hola
 
 ## NPCs:
-[NPC_1](https://drive.google.com/file/d/1uimV8tNMBo-WXmTzRLknz35rWGOAyeSl/view?usp=share_link)
+[NPC_1](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Audio/NPC_1.mp3)
 
 ## Enemies:
 https://pixabay.com/es/sound-effects/monster-roar-6985/ 
