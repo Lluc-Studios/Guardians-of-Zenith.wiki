@@ -1,1 +1,114 @@
-[Audio Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+Audio Style
+
+Guardians of Zenith takes place in a medieval/ancient setting, in an isolated island above the sky, this is why the soundtrack of this game will be either based or taken from the soundtracks of Dragon Quest, Octopath Traveller, Chrono Trigger and The Legend of Zelda: Skyward Sword, to provide that mystical touch our game needs without having to take away the adventurous properties of the quest itself. To Summarize, we want our game to feel like a classical retro fantasy adventure RPG, so one of the priorities of our soundtrack is to evoke in the player a feeling of nostalgia in order to enhance their immersion in the world of Guardians of Zenith.
+
+This is an educational project where no economical income will be involved and all the audio recognition and rights go to the production companies corresponding to the previously mentioned games.
+
+
+Implementation
+
+Our main idea about the implementation of audio in the game will be based on a layering system: there will be a first layer that will be playing the ambient sound of each of the corresponding areas in a loop; on top of that, there will be the layers of the user interface, the fx, any other sound effects, voices, etc. 
+
+
+Sound Design
+
+Ambiance
+
+The background music will have a medieval/fantasy/ancient style to accentuate the narrative and the setting of the game, our main objective is to bring the player an experience as immersive as we can. Each of the main scenarios (town, monolith shrine, water zone, jungle zone, cave zone and final boss zone) will have its own ambiance theme being played in a loop in the background.
+
+Interactions
+
+Sound effects will be played when the player interacts with NPCs, enters a dungeon, opens the menu, starts the game, etc. Applying sounds in response to each interaction the player does will make the game more interesting, appealing and more juicy, and giving constant feedback will improve the design overall of the experience.
+
+Entities
+
+Each entity, such as the characters on the player’s team, the NPCs, the enemies or the bosses, will have its own set of sounds instead of regular voices. For example, an enemy might make a grunt or bark in the middle of a battle, as a response to being hit.
+
+
+Audio Usage
+
+Music
+
+intro - [Chrono Trigger Soundtrack - Corridors of Time [HQ]](https://www.youtube.com/watch?v=BXo3DrXHY8w)
+pueblo - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
+templo (monolitos) - [Chrono Trigger Soundtrack - Schala's Theme [HQ]](https://www.youtube.com/watch?v=bQ6kaNcsw4Q&list=PL44B172CD413BBA12)
+nivel cascada - [Octopath Traveller OST - The Riverlands](https://open.spotify.com/track/1anT56ZrRpmLzwmGNdsOUF?si=c12eacd8f652424b)
+nivel bosque - [Octopath Traveller OST - The Woodlands](https://open.spotify.com/track/0AxuVHKO5HU0furUq0zGCr?si=c48d6d9129684177)
+nivel cueva - [Chrono Trigger - Ruined World](https://open.spotify.com/track/3aKOahJOvmvBVj9dzEFHjh?si=260a65598274414f)
+final boss - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3nCBB1ag6GlxLtuH11FRXa?si=d61b328b8625415e)
+
+Entities
+
+Team of the main characters: 
+hola
+
+NPCs:
+[NPC_1](https://drive.google.com/file/d/1uimV8tNMBo-WXmTzRLknz35rWGOAyeSl/view?usp=share_link)
+
+Enemies:
+https://pixabay.com/es/sound-effects/monster-roar-6985/ 
+
+Bosses:
+[Boss_Roar](https://drive.google.com/file/d/1qWMl3Jd2RSAcrGJsglpTeNXjhlNfLaXe/view?usp=share_link)
+
+Sound Effects
+
+Ambiance:
+Waterfall - [Waterfall](https://drive.google.com/file/d/1-VD_DNe1z9_KbixAL-xVa42eMnMTV7Rd/view?usp=share_link)
+
+Produced by actions: 
+Puzzle lever - [Lever](https://drive.google.com/file/d/1ae4pz4Sofn7vo_DHahry6THED1PzFI_1/view?usp=share_link)
+Open Chest - [Chest](https://drive.google.com/file/d/1DveeX3cCnAgdTfXAYaLBH5ZHUPEdT7IL/view?usp=share_link)
+Item Obtained - [Correct](https://drive.google.com/file/d/1LKbfrwqTC0eqwyKEgdQvvbHmDbfDkY5B/view?usp=share_link)
+
+UI
+
+Pause button/Esc - [Select](https://drive.google.com/file/d/1JV6OHMPcIUGPaOQiUQFh29GD5Gi-fjZJ/view?usp=share_link)
+Computer sound played when the user pauses the game
+
+Main Menu
+
+All options in the main menu have a popup sound effect when clicked, options inside each category play a computer-like selection sound:
+
+Play - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
+
+New - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
+Load - [Select](https://drive.google.com/file/d/1JV6OHMPcIUGPaOQiUQFh29GD5Gi-fjZJ/view?usp=share_link)
+Back - [Back](https://drive.google.com/file/d/17VjzJHoS0ZBLxSCo1C79WmTGv1403dHP/view?usp=share_link)
+Options - [Select](https://drive.google.com/file/d/1JV6OHMPcIUGPaOQiUQFh29GD5Gi-fjZJ/view?usp=share_link)
+
+Sound - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
+Screen - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
+FPS - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
+Back - [Back](https://drive.google.com/file/d/17VjzJHoS0ZBLxSCo1C79WmTGv1403dHP/view?usp=share_link)
+Credits - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
+
+Exit game - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
+
+Yes - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
+No - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
+
+Dialogue
+
+Dialogue is not needed in this first iteration of the game, but when the time comes, the team might work on it. Our first approach to this topic leads to a dialogue system based on the one in Undertale and Animal Crossing, using small fx to form a gibberish language out of random sounds, vocals and other small details.
+
+
+Implementation
+
+Layer 1: lowest layer, here will be playing all the background music, intro, main screen and game over themes, boss themes, etc. Only ambient music in loop.
+
+Layer 2: UI sounds, all the feedback that the user interface gives to the player will be played here in a lower volume than the ones on the previous layer, to not disrupt the experience.
+
+Layer 3: Entity sound effects, possible dialogue sounds, this layer will play every sound that is not from layer 2. Sounds that come from the game scenario but aren’t important enough for the player to pay attention to them.
+
+
+Technology
+
+For the soundtrack, all of the ambiance music will be stored in OGG format while the sound effects will be in WAV format. The creation of any external sound or music will be produced with either Audacity or (programa de la novia de Marc).
+
+
+Audio Bible references
+
+https://github.com/cumus/Juicy_Code-Square_Up/wiki/3.-Audio-Bible
+https://github.com/BarcinoLechiguino/Project_F/blob/master/docs/AudioBible.md
+https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible
