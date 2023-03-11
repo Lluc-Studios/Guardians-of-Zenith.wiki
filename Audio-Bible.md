@@ -30,11 +30,17 @@ Each entity, such as the characters on the player’s team, the NPCs, the enemie
 ## Music
 
 intro - [Chrono Trigger Soundtrack - Corridors of Time [HQ]](https://www.youtube.com/watch?v=BXo3DrXHY8w)
+
 pueblo - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
+
 templo (monolitos) - [Chrono Trigger Soundtrack - Schala's Theme [HQ]](https://www.youtube.com/watch?v=bQ6kaNcsw4Q&list=PL44B172CD413BBA12)
+
 nivel cascada - [Octopath Traveller OST - The Riverlands](https://open.spotify.com/track/1anT56ZrRpmLzwmGNdsOUF?si=c12eacd8f652424b)
+
 nivel bosque - [Octopath Traveller OST - The Woodlands](https://open.spotify.com/track/0AxuVHKO5HU0furUq0zGCr?si=c48d6d9129684177)
+
 nivel cueva - [Chrono Trigger - Ruined World](https://open.spotify.com/track/3aKOahJOvmvBVj9dzEFHjh?si=260a65598274414f)
+
 final boss - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3nCBB1ag6GlxLtuH11FRXa?si=d61b328b8625415e)
 
 ## Entities
