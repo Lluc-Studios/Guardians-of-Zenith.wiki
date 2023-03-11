@@ -60,11 +60,15 @@ https://pixabay.com/es/sound-effects/monster-roar-6985/
 ## Sound Effects
 
 Ambiance:
+
 Waterfall - [Waterfall](https://drive.google.com/file/d/1-VD_DNe1z9_KbixAL-xVa42eMnMTV7Rd/view?usp=share_link)
 
 Produced by actions: 
+
 Puzzle lever - [Lever](https://drive.google.com/file/d/1ae4pz4Sofn7vo_DHahry6THED1PzFI_1/view?usp=share_link)
+
 Open Chest - [Chest](https://drive.google.com/file/d/1DveeX3cCnAgdTfXAYaLBH5ZHUPEdT7IL/view?usp=share_link)
+
 Item Obtained - [Correct](https://drive.google.com/file/d/1LKbfrwqTC0eqwyKEgdQvvbHmDbfDkY5B/view?usp=share_link)
 
 ## UI
@@ -79,19 +83,27 @@ All options in the main menu have a popup sound effect when clicked, options ins
 Play - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
 
 New - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
+
 Load - [Select](https://drive.google.com/file/d/1JV6OHMPcIUGPaOQiUQFh29GD5Gi-fjZJ/view?usp=share_link)
+
 Back - [Back](https://drive.google.com/file/d/17VjzJHoS0ZBLxSCo1C79WmTGv1403dHP/view?usp=share_link)
+
 Options - [Select](https://drive.google.com/file/d/1JV6OHMPcIUGPaOQiUQFh29GD5Gi-fjZJ/view?usp=share_link)
 
 Sound - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
+
 Screen - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
+
 FPS - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
+
 Back - [Back](https://drive.google.com/file/d/17VjzJHoS0ZBLxSCo1C79WmTGv1403dHP/view?usp=share_link)
+
 Credits - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
 
 Exit game - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
 
 Yes - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
+
 No - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
 
 ## Dialogue
