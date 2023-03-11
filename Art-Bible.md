@@ -1,5 +1,4 @@
-# This is a prototipe
-
+# This is a prototype
 # Artstyle
 
 # World
