@@ -48,39 +48,39 @@ final boss - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3
 Team of the main characters: 
 hola
 
-## NPCs:
-[NPC_1](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Audio/NPC_1.mp3)
+### NPCs:
+[NPC_1](https://drive.google.com/file/d/1uimV8tNMBo-WXmTzRLknz35rWGOAyeSl/view?usp=share_link)
 
-## Enemies:
+### Enemies:
 https://pixabay.com/es/sound-effects/monster-roar-6985/ 
 
-## Bosses:
-[Boss_Roar](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Audio/Boss_Roar.mp3)
+### Bosses:
+[Boss_Roar](https://drive.google.com/file/d/1qWMl3Jd2RSAcrGJsglpTeNXjhlNfLaXe/view?usp=share_link)
 
 ## Sound Effects
 
 Ambiance:
-Waterfall - [Waterfall](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Audio/Waterfall.mp3)
+Waterfall - [Waterfall](https://drive.google.com/file/d/1-VD_DNe1z9_KbixAL-xVa42eMnMTV7Rd/view?usp=share_link)
 
 Produced by actions: 
-Puzzle lever - [Lever](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Audio/Lever.mp3)
-Open Chest - [Chest](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Audio/Lever.mp3)
-Item Obtained - [Correct](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Audio/Correct.mp3)
+Puzzle lever - [Lever](https://drive.google.com/file/d/1ae4pz4Sofn7vo_DHahry6THED1PzFI_1/view?usp=share_link)
+Open Chest - [Chest](https://drive.google.com/file/d/1DveeX3cCnAgdTfXAYaLBH5ZHUPEdT7IL/view?usp=share_link)
+Item Obtained - [Correct](https://drive.google.com/file/d/1LKbfrwqTC0eqwyKEgdQvvbHmDbfDkY5B/view?usp=share_link)
 
 ## UI
 
-Pause button/Esc - [Select](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Audio/Select.mp3)
+Pause button/Esc - [Select](https://drive.google.com/file/d/1JV6OHMPcIUGPaOQiUQFh29GD5Gi-fjZJ/view?usp=share_link)
 Computer sound played when the user pauses the game
 
 ## Main Menu
 
 All options in the main menu have a popup sound effect when clicked, options inside each category play a computer-like selection sound:
 
-Play - [Play](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Audio/Play.mp3)
+Play - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
 
 New - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
 Load - [Select](https://drive.google.com/file/d/1JV6OHMPcIUGPaOQiUQFh29GD5Gi-fjZJ/view?usp=share_link)
-Back - [Back](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Audio/Back.mp3)
+Back - [Back](https://drive.google.com/file/d/17VjzJHoS0ZBLxSCo1C79WmTGv1403dHP/view?usp=share_link)
 Options - [Select](https://drive.google.com/file/d/1JV6OHMPcIUGPaOQiUQFh29GD5Gi-fjZJ/view?usp=share_link)
 
 Sound - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
