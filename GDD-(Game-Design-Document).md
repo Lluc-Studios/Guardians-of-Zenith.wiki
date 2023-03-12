@@ -187,6 +187,20 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ![Timmy](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Timmy.png)
 
+* **Name:** George
+* **Description:** The wise and impartial leader of the town. Despite his age, he is still sharp and intelligent.
+* **Character motivation:**To rule the town with fairness and prevent any potential problems that may arise.
+* **Encounter:** You encounter George at the start of your adventure, where he tasks you with finding his late wife's lost necklace.
+
+
+
+* **Name:** Aetherion, God of the Sky and the Heavens
+* **Description:** A being shrouded in mystery, with no discernible physical form. It is said that Aetherion's power is so great that it can control the very elements of the sky itself.
+* **Character motivation:** Aetherion's ultimate goal is to protect the island of Zenith and its inhabitants from any harm that may befall them. As the god of the sky and heavens, Aetherion feels a deep responsibility to safeguard the natural order of the world and ensure that balance is maintained.
+* **Encounter:** Aetherion appears at the beginning of the adventure, warning the players of an imminent danger that threatens the island of Zenith. Despite being a powerful deity, Aetherion recognizes the need for mortal aid and bestows upon the players a portion of their divine power, granting them the ability to fight against the coming evil.
+
+
+
 ### Enemies
 
 _**Water Zone:**_
