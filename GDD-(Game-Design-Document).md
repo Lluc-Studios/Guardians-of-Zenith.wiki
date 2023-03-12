@@ -1,6 +1,10 @@
 # Index
 
-## [1. Introduction](### i.Technical sheet)
-### i. Technical sheet
-### ii. Sumary
-### iii. Game Pillars
+## · Introduction
+## · Narrative Script
+## · Gameplay, features & mechanics
+## · Levels
+## · Game progress (Game flow)
+## · Characters
+## · Items
+
