@@ -164,5 +164,15 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ![Lapis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis.png)
 
+### Enemies
+
+* _**Water Zone:**_
+* **Name:** Slime Frog
+* **Description:** A large, aquatic slime creature with the appearance of a frog.
+* **Encounter:** This enemy can be found in the Water Zone.
+* **Skills:** Tongue Strike (Physical), Bubble Burst (Special)
+
+
+
 ## Items
 
