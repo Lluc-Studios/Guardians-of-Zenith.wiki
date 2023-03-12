@@ -42,6 +42,33 @@ After that, they lose communication, and the light of the three monoliths begins
 **2nd room lake dungeon:**
 ![2nd room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/2n%20room%20lake%20dungeon.png)
 
+**1st room lake dungeon**
+![1st room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/1st%20room%20lake%20dungeon.png)
+
+
+* **Name:** Forest dungeon
+* **Encounter:** This dungeon consists of two rooms. The first room features a labyrinth puzzle, and between the first and second rooms, there is a small resting area with a chest. The second room features the boss.
+* **Objectives:** The player must complete the puzzle, defeat the enemy and the boss. Upon completing these objectives, the player will receive a piece of the monolith rock.
+* **Puzzles:** The puzzle in this dungeon involves a labyrinth with three towers that the player must activate in order. There will also be fights with enemies throughout the labyrinth.
+* **Characters:** An NPC will help the player with the order in which they must activate the towers.
+* **Enemies:** The player will encounter various monsters, as well as the boss Dryadon, the god of trees and plants.
+* **Items:** The player will find a bow in the small chest.
+* **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzle and opening the chest, and music for the battles.
+
+**Forest dungeon boss room:**
+![Forest dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Forest%20dungeon%20boss%20room.png)
+
+**Restroom forest:**
+![Restroom forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Restroom%20forest.png)
+
+**Forest dungeon first room**
+![Forest dungeon first room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Forest%20dungeon%20first%20room.png)
+
+
+
+
+
+
 ## Game progress (Game flow)
 
 ## Characters
