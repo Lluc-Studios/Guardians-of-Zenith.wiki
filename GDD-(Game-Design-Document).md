@@ -11,8 +11,8 @@
   *  [Inventory](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#inventory)
   *  [Combat System](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#combat-system)
   *  [Missions & Achievements](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#missions--achievements)
-  *  [Save & Load](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#save--load)
   *  [Controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#controls)
+  *  [Save & Load](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#save--load)
 * [Levels](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#levels)
   *  [Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#village)
   *  [Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#tavern)
@@ -111,9 +111,9 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 * Objective: Talk to George, find the necklace in the cave, return to George
 * Rewards: 3 strength and 3 defense elixirs + XP
 
-### Save & Load
-
 ### Controls
+
+### Save & Load
 
 ## Levels
 ### Village
