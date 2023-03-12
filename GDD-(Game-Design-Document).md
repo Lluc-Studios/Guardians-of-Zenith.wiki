@@ -153,7 +153,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 **Village:**
 
-![Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Village.png)
+![Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Village.png)
 
 ### Tavern
 
@@ -165,7 +165,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 **Tavern:**
 
-![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Tavern.png)
+![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Tavern.png)
 
 ### Smithing Shop
 
@@ -177,7 +177,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 **Smithing Shop:**
 
-![Smithing shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Smithing%20shop.png)
+![Smithing shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Smithing%20shop.png)
 
 ### Lake Dungeon
 
@@ -192,15 +192,15 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 **Boss room:**
 
-![Boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/Boss%20room%20lake%20dungeon.png)
+![Boss room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/Boss%20room%20lake%20dungeon.png)
 
 **2nd room lake dungeon:**
 
-![2nd room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/2n%20room%20lake%20dungeon.png)
+![2n room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/2n%20room%20lake%20dungeon.png)
 
 **1st room lake dungeon:**
 
-![1st room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/1st%20room%20lake%20dungeon.png)
+![1st room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/1st%20room%20lake%20dungeon.png)
 
 ### Forest Dungeon
 
@@ -215,15 +215,15 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 **Forest dungeon boss room:**
 
-![Forest dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Forest%20dungeon%20boss%20room.png)
+![Forest dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20boss%20room.png)
 
 **Restroom forest:**
 
-![Restroom forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Restroom%20forest.png)
+![Restroom forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Restroom%20forest.png)
 
 **Forest dungeon first room:**
 
-![Forest dungeon first room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Forest%20dungeon%20first%20room.png)
+![Forest dungeon first room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20first%20room.png)
 
 ### Cave Dungeon
 
@@ -237,11 +237,11 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 **Cave dungeon boss room:**
 
-![Cave dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Cave/Cave%20dungeon%20boss%20room.png)
+![Cave dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon%20boss%20room.png)
 
 **Cave dungeon:**
 
-![Cave dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Cave/Cave%20dungeon.png)
+![Cave dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon.png)
 
 ## Game progress (Game flow)
 
