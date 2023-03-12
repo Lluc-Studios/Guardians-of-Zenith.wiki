@@ -278,7 +278,7 @@ _**Cave Zone:**_
 ## Items
 ### Consumables
 
-These items can be bought at the town store and are used during combat:
+These items can be bought at the town stores and are used during combat:
 
 | Item | Description |
 | ----------- | ----------- |
@@ -293,3 +293,8 @@ These items can be bought at the town store and are used during combat:
 | Food | Restores character health and mana |
 | Revive | Revives and restores 10% of character health |
 
+| Weapons | Description |
+| ----------- | ----------- |
+| Sword | Melee damage |
+| Bow | Ranged damage |
+| Staff | Magic damage |
