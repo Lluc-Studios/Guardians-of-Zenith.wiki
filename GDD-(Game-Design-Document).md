@@ -138,13 +138,22 @@ After that, they lose communication, and the light of the three monoliths begins
 ### Protagonist
 
 * **Name:** Laurea
-* **Description:** Human. Blonde hair. Lime eyes.
-* **Character motivation:** Defeat all three dungeon minibosses and freeing the ancient god.
-* **Skills:** Melee with sword(Physical), Sweep attack(Phyisical, multiple target), Cover with shield(Support), Magic thrust(Special, unlocked when obtaining Legendary sword).
-* **Weapons:** Normal sword(Later we get a legendary one), Shield.
+* **Description:** A human with long blonde hair and lime green eyes, Laurea is a skilled warrior on a quest to defeat the three dungeon minibosses and free the ancient god.
+* **Skills:** With her trusty sword, Laurea can deliver devastating melee attacks and a sweeping strike that targets multiple enemies. Her shield provides valuable support by allowing her to cover and defend herself and her allies. After obtaining the legendary sword, she also gains the ability to perform a powerful magic thrust.
+* **Weapons:** Laurea wields a normal sword at the beginning of her journey, but later acquires a legendary sword that enhances her abilities. She also carries a sturdy shield to protect herself and her comrades in battle.
 
 ![Laurea](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea.png)
 
+### Alies
+
+* **Name:** Lucca
+* **Description:** Human with light red hair and green eyes.
+* **Character motivation:** To join the player's adventure and follow them on their journey.
+* **Encounter:** Lucca is encountered when the player first enters the village.
+* **Skills:** Lucca's skills include Arrow Shot (physical, single target), Arrow Burst (special, multiple targets), and Stab with Dagger (physical, single target).
+* **Weapons:** Lucca's weapons are a Bow with Arrows and a Dagger.
+
+![Lucca](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lucca.png)
 
 ## Items
 
