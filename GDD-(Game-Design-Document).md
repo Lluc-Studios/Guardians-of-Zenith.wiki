@@ -1,10 +1,24 @@
-# Index
+# Game Design Document (GDD)
 
-* Introduction
+## Index
+
+* Introduction 
 * Narrative Script
 * Gameplay, features & mechanics
 * Levels
 * Game progress (Game flow)
 * Characters
 * Items
+
+## Narrative Script
+
+## Gameplay, features & mechanics
+
+## Levels
+
+## Game progress (Game flow)
+
+## Characters
+
+## Items
 
