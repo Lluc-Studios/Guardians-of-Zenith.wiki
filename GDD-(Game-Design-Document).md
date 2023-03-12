@@ -8,7 +8,9 @@
 * Characters
 * Items
 
-## Narrative Script
+## Introduction 
+
+## [Narrative Script](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#narrative-script)
 
 ## Gameplay, features & mechanics
 
