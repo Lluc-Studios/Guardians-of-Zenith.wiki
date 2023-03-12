@@ -4,12 +4,12 @@
 * [Narrative Script](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#narrative-script)
 * [Gameplay, features & mechanics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#gameplay-features--mechanics)
 * [Levels](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#levels)
-  *  [Lake Dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#lake-dungeon)
-  *  [Forest Dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#forest-dungeon)
-  *  [Cave Dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#cave-dungeon)
   *  [Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#village)
   *  [Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#tavern)
   *  [Smithing Shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#smithing-shop)
+  *  [Lake Dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#lake-dungeon)
+  *  [Forest Dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#forest-dungeon)
+  *  [Cave Dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#cave-dungeon)
 * [Game progress (Game flow)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#game-progress-game-flow)
 * [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#characters)
 * [Items](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#items)
@@ -31,6 +31,42 @@ After that, they lose communication, and the light of the three monoliths begins
 ## Gameplay, features & mechanics
 
 ## Levels
+### Village
+
+* **Name:** Village
+* **Encounter:** The village features a fountain in the center, surrounded by small decorative shops. The tavern is located on the right of the fountain and the smithing shop on the left. Above these shops is the house of the leader. The houses of the rest of the villagers are located around the shops and the leader's house.
+* **Characters:** Lucca is a character who will join you in your adventures. Other NPCs include the smither and the tavern owner, as well as some kids around the fountain and other regular people throughout the town.
+* **Items:** The smithing shop and the tavern will have various items available for purchase.
+* **Music and sound FX:** The village will have thematic music, with sound effects for opening doors and interacting with people.
+
+**Village:**
+
+![Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Village.png)
+
+### Tavern
+
+* **Name:** Tavern
+* **Encounter:** As you enter the tavern, you notice the dim lighting and cozy atmosphere. There are several tables and chairs scattered around the room, and a large bar takes up one wall. Behind the bar stands Bill, a friendly bartender who greets you warmly.
+* **Characters:** In addition to Bill, there may be other patrons in the tavern who you can interact with.
+* **Items:** Bill offers a variety of items for sale, including potions, food
+* **Music and sound FX:** The tavern is filled with the sounds of patrons chatting, glasses clinking, and possibly some live music playing. The background music is soft and relaxing, creating a peaceful ambiance.
+
+**Tavern:**
+
+![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Tavern.png)
+
+### Smithing Shop
+
+* **Name:** Smithing shop
+* **Encounter:** The smithing shop is run by Sera, who sells weapons, armor, and accessories.
+* **Characters:** Sera, the smither.
+* **Items:** Sera sells a variety of items, including weapons and armor.
+* **Music and sound FX:** The shop features thematic music and sound effects for opening doors, talking to NPCs, and purchasing items.
+
+**Smithing Shop:**
+
+![Smithing shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Smithing%20shop.png)
+
 ### Lake Dungeon
 
 * **Name:** Lake dungeon
@@ -94,42 +130,6 @@ After that, they lose communication, and the light of the three monoliths begins
 **Cave dungeon:**
 
 ![Cave dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Cave/Cave%20dungeon.png)
-
-### Village
-
-* **Name:** Village
-* **Encounter:** The village features a fountain in the center, surrounded by small decorative shops. The tavern is located on the right of the fountain and the smithing shop on the left. Above these shops is the house of the leader. The houses of the rest of the villagers are located around the shops and the leader's house.
-* **Characters:** Lucca is a character who will join you in your adventures. Other NPCs include the smither and the tavern owner, as well as some kids around the fountain and other regular people throughout the town.
-* **Items:** The smithing shop and the tavern will have various items available for purchase.
-* **Music and sound FX:** The village will have thematic music, with sound effects for opening doors and interacting with people.
-
-**Village:**
-
-![Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Village.png)
-
-### Tavern
-
-* **Name:** Tavern
-* **Encounter:** As you enter the tavern, you notice the dim lighting and cozy atmosphere. There are several tables and chairs scattered around the room, and a large bar takes up one wall. Behind the bar stands Bill, a friendly bartender who greets you warmly.
-* **Characters:** In addition to Bill, there may be other patrons in the tavern who you can interact with.
-* **Items:** Bill offers a variety of items for sale, including potions, food
-* **Music and sound FX:** The tavern is filled with the sounds of patrons chatting, glasses clinking, and possibly some live music playing. The background music is soft and relaxing, creating a peaceful ambiance.
-
-**Tavern:**
-
-![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Tavern.png)
-
-### Smithing Shop
-
-* **Name:** Smithing shop
-* **Encounter:** The smithing shop is run by Sera, who sells weapons, armor, and accessories.
-* **Characters:** Sera, the smither.
-* **Items:** Sera sells a variety of items, including weapons and armor.
-* **Music and sound FX:** The shop features thematic music and sound effects for opening doors, talking to NPCs, and purchasing items.
-
-**Smithing Shop:**
-
-![Smithing shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Smithing%20shop.png)
 
 ## Game progress (Game flow)
 
