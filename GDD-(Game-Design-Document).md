@@ -164,6 +164,29 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ![Lapis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis.png)
 
+### NPCS
+
+* **Name:** Sera
+* **Description:** The town's skilled blacksmith, known for her hard work and charisma. She offers to assist the protagonist by selling them high-quality armor and weapons at a reasonable price.
+* **Character motivation:** To master the art of crafting and use her skills to help the town thrive.
+* **Encounter:** Sera is first encountered in the town at the beginning of the adventure.
+
+![Smither](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Smither.png)
+
+* **Name:** Bill
+* **Description:** He is the bartender of the town, known for his infectious optimism and cheerful demeanor. He provides the players with essential consumables such as potions and food for their adventures.
+* **Character motivation:** To spread joy and happiness among the people of the town. He is dedicated to his craft and always ready to assist the players by selling them the necessary consumables.
+* **Encounter:** You meet Bill at the beginning of your adventure when you arrive in town.
+
+![Tavern guy](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Tavern%20guy.png)
+
+* **Name:** Timmy
+* **Description:** An energetic child who loves to play and make jokes. He can often be found in the forest, searching for bugs and other creatures.
+* **Character motivation:** Find a strong beetle to train and participate in beetle fights with his friends.
+* **Encounter:** You encounter Timmy in the forest, and he shares information about some mysterious statues scattered throughout the zone.
+
+![Timmy](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Timmy.png)
+
 ### Enemies
 
 _**Water Zone:**_
