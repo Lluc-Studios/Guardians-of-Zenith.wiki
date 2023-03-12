@@ -84,14 +84,14 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 **_Side Quests:_**
 
 **Mission 1:**
-Bill needs your help in collecting supplies for his tavern. He wants you to defeat 5 enemies in the forest.
-Objective: Talk to Bill, defeat 5 forest enemies, return to Bill
-Rewards: 3 MP and 3 healing potions + XP
+* Bill needs your help in collecting supplies for his tavern. He wants you to defeat 5 enemies in the forest.
+* Objective: Talk to Bill, defeat 5 forest enemies, return to Bill
+* Rewards: 3 MP and 3 healing potions + XP
 
 **Mission 2:**
-George, the town leader, seeks your assistance in finding his late wife's lost necklace. He believes it may be in the cave.
-Objective: Talk to George, find the necklace in the cave, return to George
-Rewards: 3 strength and 3 defense elixirs + XP
+* George, the town leader, seeks your assistance in finding his late wife's lost necklace. He believes it may be in the cave.
+* Objective: Talk to George, find the necklace in the cave, return to George
+* Rewards: 3 strength and 3 defense elixirs + XP
 
 ## Levels
 ### Village
