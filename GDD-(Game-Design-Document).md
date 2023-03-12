@@ -172,6 +172,8 @@ _**Water Zone:**_
 * **Encounter:** This enemy can be found in the Water Zone.
 * **Skills:** Tongue Strike (Physical), Bubble Burst (Special)
 
+![Frog](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog.png)
+
 * **Name:** Water Lily Fish
 * **Description:** A medium-sized fish that uses the water lily on its head to camouflage and surprise its prey.
 * **Encounter:** An enemy found in the water zone.
@@ -182,12 +184,16 @@ _**Water Zone:**_
 * **Encounter:** Boss battle in the water zone.
 * **Skills:** Trident Strike (Physical, single target), Tidal Wave (Special, multiple targets), Healing Water (Support, single target), Ice Blast (Special, single target)
 
+![boss_sirena](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/boss_sirena.jpg)
+
 _**Forest Zone:**_
 
 * **Name:** Dead leaf mantis
 * **Description:** A large mantis that is camouflaged as a dead leaf.
 * **Encounter:** Enemy in the forest zone.
 * **Skills:** Cut with sharp claws(Physical), Poison bite(Physical)
+
+![mantis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/mantis.jpg)
 
 * **Name:** Mutant Plant
 * **Description:** A plant that has been mutated due to corruption, growing abnormally large and with unusual features.
@@ -206,6 +212,8 @@ _**Cave Zone:**_
 * **Encounter:** Enemy in the cave zone.
 * **Skills:** Scratch (Physical), Magic spell (Special)
 
+![Duendecillo](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo.jpg)
+
 * **Name:** Spectrum
 * **Description:** A swirling, blue-hued mass that represents the corrupted souls of the dead.
 * **Encounter:** Enemy in the cave zone.
@@ -215,6 +223,8 @@ _**Cave Zone:**_
 * **Description:** A giant skeleton, looming over its opponents.
 * **Encounter:** Enemy boss in the cave zone.
 * **Skills:** Endurance (Defense Up), Bone-crushing punch (Physical), Bonemerang (Physical, Multiple Targets), Hellfire (Special)
+
+![Boss_Esqueleto](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Boss_Esqueleto.png)
 
 ## Items
 
