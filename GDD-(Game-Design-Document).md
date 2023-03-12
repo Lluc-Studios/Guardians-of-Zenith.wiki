@@ -155,5 +155,14 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ![Lucca](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lucca.png)
 
+* **Name:** Lapis
+* **Description:** Lapis is a young human with striking blue hair and eyes, and light skin.
+* **Character motivation:** Lapis' primary motivation is to help the player save Zenith from its impending doom.
+* **Encounter:** The player will first meet Lapis in the cascade zone.
+* **Skills:** Lapis possesses a range of magical abilities, including curative magic (support, single target), magic water shot (distance, single target), and the ability to revive fallen teammates (special). Additionally, Lapis is skilled in melee combat and can use a staff as a weapon.
+* **Weapons:** Lapis' weapon of choice is a magical staff.
+
+![Lapis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis.png)
+
 ## Items
 
