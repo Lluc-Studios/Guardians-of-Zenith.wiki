@@ -109,11 +109,11 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ### Tavern
 
-**Name:** Tavern
-**Encounter:** As you enter the tavern, you notice the dim lighting and cozy atmosphere. There are several tables and chairs scattered around the room, and a large bar takes up one wall. Behind the bar stands Bill, a friendly bartender who greets you warmly.
-**Characters:** In addition to Bill, there may be other patrons in the tavern who you can interact with.
-**Items:** Bill offers a variety of items for sale, including potions, food
-**Music and sound FX:** The tavern is filled with the sounds of patrons chatting, glasses clinking, and possibly some live music playing. The background music is soft and relaxing, creating a peaceful ambiance.
+* **Name:** Tavern
+* **Encounter:** As you enter the tavern, you notice the dim lighting and cozy atmosphere. There are several tables and chairs scattered around the room, and a large bar takes up one wall. Behind the bar stands Bill, a friendly bartender who greets you warmly.
+* **Characters:** In addition to Bill, there may be other patrons in the tavern who you can interact with.
+* **Items:** Bill offers a variety of items for sale, including potions, food
+* **Music and sound FX:** The tavern is filled with the sounds of patrons chatting, glasses clinking, and possibly some live music playing. The background music is soft and relaxing, creating a peaceful ambiance.
 
 **Tavern:**
 
