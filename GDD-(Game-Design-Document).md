@@ -37,12 +37,15 @@ After that, they lose communication, and the light of the three monoliths begins
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzles and opening the chest, and music for the battles.
 
 **Boss room:**
+
 ![Boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/Boss%20room%20lake%20dungeon.png)
 
 **2nd room lake dungeon:**
+
 ![2nd room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/2n%20room%20lake%20dungeon.png)
 
 **1st room lake dungeon:**
+
 ![1st room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/1st%20room%20lake%20dungeon.png)
 
 
@@ -56,6 +59,7 @@ After that, they lose communication, and the light of the three monoliths begins
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzle and opening the chest, and music for the battles.
 
 **Forest dungeon boss room:**
+
 ![Forest dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Forest%20dungeon%20boss%20room.png)
 
 **Restroom forest:**
@@ -63,6 +67,7 @@ After that, they lose communication, and the light of the three monoliths begins
 ![Restroom forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Restroom%20forest.png)
 
 **Forest dungeon first room:**
+
 ![Forest dungeon first room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Forest%20dungeon%20first%20room.png)
 
 
@@ -75,9 +80,11 @@ After that, they lose communication, and the light of the three monoliths begins
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzle and opening the chest, and music for the battles.
 
 **Cave dungeon boss room:**
+
 ![Cave dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Cave/Cave%20dungeon%20boss%20room.png)
 
 **Cave dungeon:**
+
 ![Cave dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Cave/Cave%20dungeon.png)
 
 
