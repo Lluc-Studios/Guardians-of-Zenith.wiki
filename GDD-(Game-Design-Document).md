@@ -16,6 +16,7 @@
   *  [NPCS](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#npcs)
   *  [Enemies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 * [Items](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#items)
+  *  [Consumables](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#consumables)
 
 ## Introduction 
 
