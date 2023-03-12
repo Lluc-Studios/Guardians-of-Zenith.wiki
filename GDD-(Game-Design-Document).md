@@ -81,6 +81,18 @@ The third dungeon is the Cave Dungeon, where the player must solve yet another p
 
 Once the player completes all three dungeons, they will have access to Abaddon's location and will face the final boss. Defeating Abaddon will reward the player with game completion.
 
+**_Side Quests:_**
+
+**Mission 1:**
+Bill needs your help in collecting supplies for his tavern. He wants you to defeat 5 enemies in the forest.
+Objective: Talk to Bill, defeat 5 forest enemies, return to Bill
+Rewards: 3 MP and 3 healing potions + XP
+
+**Mission 2:**
+George, the town leader, seeks your assistance in finding his late wife's lost necklace. He believes it may be in the cave.
+Objective: Talk to George, find the necklace in the cave, return to George
+Rewards: 3 strength and 3 defense elixirs + XP
+
 ## Levels
 ### Village
 
