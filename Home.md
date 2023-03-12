@@ -3,7 +3,7 @@
 
 **Image test**
 
-![](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Home/Environment_concept%20art.png)
+![](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Home/Environment_concept%20art.psd)
 
 # Description
 
