@@ -50,7 +50,7 @@ This game has defined clear win/lose conditions for combat. You win a combat by 
 
 The inventory will be a small bag that will hold items such as:
 * Weapons
-* Armor
+* Armors
 * Consumables
 * Key items
 
