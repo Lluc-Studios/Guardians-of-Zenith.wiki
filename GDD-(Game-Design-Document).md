@@ -34,12 +34,12 @@
 
 ### Technical sheet
 
-* Name:
-* Developer:
-* Genre:
-* Language:
-* Platform:
-* Similar Games or Sagas:
+* Name: GUARDIANS OF ZENITH
+* Developer: LLUC STUDIOS
+* Genre: RPG
+* Language: English
+* Platform: Computer
+* Similar Games or Sagas: Octopath Traveler and Pokemon
 
 ### Summary
 
