@@ -36,6 +36,46 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ## Gameplay, features & mechanics
 
+### Objectives
+
+The primary goal of the game is to defeat Abaddon, the evil God who seeks to reign supreme. To achieve this objective, players must complete short-term goals such as exploration and earning money to purchase new items. Mid-term goals involve strengthening the character and conquering the bosses in each dungeon. The ultimate long-term objective is to defeat Abaddon and restore peace to the island.
+
+To achieve these objectives, players must clear the three dungeons, battle against enemies, and explore the map. The dungeons will unlock gradually, with the second and third dungeons becoming accessible after the completion of the first. It is essential to conquer all three dungeons before confronting the final boss.
+
+### Win/Lose Condition
+
+This game has defined clear win/lose conditions for combat. You win a combat by defeating all the enemies present. On the other hand, if all of your available characters are defeated by the enemies, you lose the combat. Losing a combat will result in your characters appearing back at their house. As a long-term victory condition, you must defeat all the bosses, including the final boss.
+
+### Inventory
+
+The inventory will be a small bag that will hold items such as:
+* Weapons
+* Armor
+* Consumables
+* Key items
+
+### Combat System
+
+Once the player encounters an enemy, a battle will commence. The turn order of characters and enemies will be displayed in the center of the screen. The characters will appear on the left side with their health bars at the top, while the enemies will appear on the right. The main actions available during battle include attacking with different abilities depending on the character, defending to reduce damage by 60%, using items from the inventory for healing, offensive or defensive purposes, and running away from combat (not possible in boss fights). Each character will also have an ultimate ability that charges after a certain number of turns.
+
+Enemies will be vulnerable to different types of weapons, with a x2 damage multiplier for favorable weapons, x1.0 for neutral weapons, and x0.5 for unfavorable weapons. Bosses of each dungeon and the final boss will have an HP shield that reduces the damage they receive, with a x1.0 multiplier for favorable weapons, x0.5 for neutral weapons, and x0.25 for unfavorable weapons when the shield is up. When the shield is down, the damage multiplier will return to the standard values.
+
+There will be a limit on the number of turns available to complete each fight.
+
+### Missions & Achievements
+
+**_Main Quest:_**
+
+The main quest of the game is to defeat the evil God Abaddon, who will spawn at the monoliths' location after the player restores them. In order to reach Abaddon, the player must first complete the three dungeons on the island.
+
+The first dungeon is the Lake Dungeon, where the player must rescue Lapis from enemies and solve a puzzle to enter the boss room. The boss of the Lake Dungeon is Naiadon, the goddess of waterfalls and cascades.
+
+The second dungeon is the Forest Dungeon, where the player must solve another puzzle to enter the boss room and defeat Dryadon, the god of trees and plants.
+
+The third dungeon is the Cave Dungeon, where the player must solve yet another puzzle to enter the boss room and defeat Gashadokuro, the god of decayed bones.
+
+Once the player completes all three dungeons, they will have access to Abaddon's location and will face the final boss. Defeating Abaddon will reward the player with game completion.
+
 ## Levels
 ### Village
 
