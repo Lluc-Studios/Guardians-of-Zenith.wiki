@@ -118,6 +118,10 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 ![Keyboards_Controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Controls/Keyboards_Controls.png)
 
+**_Controller:_**
+
+![Controller controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Controls/Controller%20controls.png)
+
 ### Save & Load
 
 ## Levels
