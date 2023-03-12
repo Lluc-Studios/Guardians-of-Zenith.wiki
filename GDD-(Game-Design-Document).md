@@ -135,5 +135,14 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ## Characters
 
+### Protagonist
+
+* **Name: **Laurea
+* **Description:** Human. Blonde hair. Lime eyes.
+* **Character motivation:** Defeat all three dungeon minibosses and freeing the ancient god.
+* **Skills:** Melee with sword(Physical), Sweep attack(Phyisical, multiple target), Cover with shield(Support), Magic thrust(Special, unlocked when obtaining Legendary sword).
+* **Weapons:** Normal sword(Later we get a legendary one), Shield.
+
+
 ## Items
 
