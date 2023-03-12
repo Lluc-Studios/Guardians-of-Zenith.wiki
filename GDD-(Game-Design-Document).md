@@ -189,7 +189,7 @@ After that, they lose communication, and the light of the three monoliths begins
 
 * **Name:** George
 * **Description:** The wise and impartial leader of the town. Despite his age, he is still sharp and intelligent.
-* **Character motivation:**To rule the town with fairness and prevent any potential problems that may arise.
+* **Character motivation:** To rule the town with fairness and prevent any potential problems that may arise.
 * **Encounter:** You encounter George at the start of your adventure, where he tasks you with finding his late wife's lost necklace.
 
 
