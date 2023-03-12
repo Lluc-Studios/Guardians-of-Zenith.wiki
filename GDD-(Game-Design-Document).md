@@ -331,7 +331,7 @@ _**Forest Zone:**_
 * **Encounter:** Boss fight in the forest zone.
 * **Skills:** Dryadon possesses the ability to enhance its power, increasing damage output with a Power Up skill. In combat, the god wields a long polearm to deliver devastating physical attacks. Additionally, Dryadon has access to Dark and Poison spells, inflicting negative status effects on opponents.
 
-
+![Forest boss](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/IMG_0222.PNG)
 
 _**Cave Zone:**_
 
