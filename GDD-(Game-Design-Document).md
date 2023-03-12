@@ -17,6 +17,8 @@
   *  [Enemies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 * [Items](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#items)
   *  [Consumables](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#consumables)
+  *  [Weapons](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#weapons)
+  *  [Equipment](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#equipment)
 
 ## Introduction 
 
@@ -280,7 +282,7 @@ _**Cave Zone:**_
 
 These items can be bought at the town stores and are used during combat:
 
-| Item | Description |
+| **Item** | **Description** |
 | ----------- | ----------- |
 | Healing potions | Restore character health |
 | Mana potions | Restore character magical energy |
@@ -295,7 +297,7 @@ These items can be bought at the town stores and are used during combat:
 
 ### Weapons
 
-| Weapons | Description |
+| **Weapons** | **Description** |
 | ----------- | ----------- |
 | Sword | Melee damage |
 | Bow | Ranged damage |
@@ -303,7 +305,7 @@ These items can be bought at the town stores and are used during combat:
 
 ### Equipment
 
-| Equipment | Description |
+| **Equipment** | **Description** |
 | ----------- | ----------- |
 | Shield | Covers the damage |
 | Magic ring | Increases magic damage |
