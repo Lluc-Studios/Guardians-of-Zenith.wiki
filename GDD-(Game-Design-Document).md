@@ -36,7 +36,7 @@ After that, they lose communication, and the light of the three monoliths begins
 * **Items:** The player will find a ring in the small chest that boosts magic.
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzles and opening the chest, and music for the battles.
 
-![Boss room](file:///C:/Users/GHOSTVCL/Desktop/Projecte%20II/Mapes/Lake/Boss%20room%20lake%20dungeon.png)
+![Boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/Boss%20room%20lake%20dungeon.png)
 
 ## Game progress (Game flow)
 
