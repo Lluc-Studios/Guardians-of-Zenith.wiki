@@ -28,12 +28,19 @@ After that, they lose communication, and the light of the three monoliths begins
 ### Lake dungeon
 
 Name: Lake dungeon
+
 Encounter: In this dungeon, there will be three rooms. The first room will have a small puzzle and a fight with some enemies to rescue Lapis. In the second room, there will be a similar puzzle to the first room, but it will be harder and there will be more fights. In the middle of the second and third room, there will be a resting area with a small chest. The third room will have a battle with the boss of the dungeon.
+
 Objectives: Complete the puzzles, defeat the enemies to rescue Lapis, and defeat the boss. When the player achieves this goal, they will receive a piece of the monolith rock.
+
 Puzzles: The first puzzle in this dungeon will involve moving rocks to cross the river. The second puzzle will be similar, but the player will have to move three rocks onto pressure plates. However, there will be obstacles on the way to the pressure plates to make it more challenging.
+
 Characters: The player will encounter Lapis, a girl they must rescue. After being rescued, she will join the player's team.
+
 Enemies: The player will face various monsters, as well as the boss Naiadon, the god of cascades and waterfalls.
+
 Items: The player will find a ring in the small chest that boosts magic.
+
 Music and sound FX: The dungeon will have thematic music, sound effects for the puzzles and opening the chest, and music for the battles.
 
 ![Boss room](file:///C:/Users/GHOSTVCL/Desktop/Projecte%20II/Mapes/Lake/Boss%20room%20lake%20dungeon.png)
