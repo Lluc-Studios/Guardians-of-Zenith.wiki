@@ -25,7 +25,7 @@ After that, they lose communication, and the light of the three monoliths begins
 ## Gameplay, features & mechanics
 
 ## Levels
-### Lake dungeon
+### Lake Dungeon
 
 * **Name:** Lake dungeon
 * **Encounter:** In this dungeon, there will be three rooms. The first room will have a small puzzle and a fight with some enemies to rescue Lapis. In the second room, there will be a similar puzzle to the first room, but it will be harder and there will be more fights. In the middle of the second and third room, there will be a resting area with a small chest. The third room will have a battle with the boss of the dungeon.
@@ -48,6 +48,7 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ![1st room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/1st%20room%20lake%20dungeon.png)
 
+### Forest Dungeon
 
 * **Name:** Forest dungeon
 * **Encounter:** This dungeon consists of two rooms. The first room features a labyrinth puzzle, and between the first and second rooms, there is a small resting area with a chest. The second room features the boss.
@@ -70,6 +71,7 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ![Forest dungeon first room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Forest%20dungeon%20first%20room.png)
 
+### Cave Dungeon
 
 * **Name:** Cave dungeon
 * **Encounter:** This dungeon consists of two rooms. The first room features a puzzle and fights with enemies. Before completing the first room, there is a small resting area with a chest. The second room features the boss.
@@ -87,6 +89,7 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ![Cave dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Cave/Cave%20dungeon.png)
 
+### Village
 
 * **Name:** Village
 * **Encounter:** The village features a fountain in the center, surrounded by small decorative shops. The tavern is located on the right of the fountain and the smithing shop on the left. Above these shops is the house of the leader. The houses of the rest of the villagers are located around the shops and the leader's house.
@@ -98,6 +101,7 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ![Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Village.png)
 
+### Tavern
 
 **Name:** Tavern
 **Encounter:** As you enter the tavern, you notice the dim lighting and cozy atmosphere. There are several tables and chairs scattered around the room, and a large bar takes up one wall. Behind the bar stands Bill, a friendly bartender who greets you warmly.
@@ -109,6 +113,7 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Tavern.png)
 
+### Smithing Shop
 
 * **Name:** Smithing shop
 * **Encounter:** The smithing shop is run by Sera, who sells weapons, armor, and accessories.
