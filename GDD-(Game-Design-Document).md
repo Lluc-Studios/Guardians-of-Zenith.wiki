@@ -227,6 +227,22 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 ## Game progress (Game flow)
 
+You wake up in your house and venture outside to a small village where you can visit different stores and interact with NPCs who may offer side quests or items. When you earn experience points and coins by defeating enemies, you can use them to upgrade your stats or purchase items at village shops.
+
+You can also access the Monolith Temple from the village, where you'll find chests and loot. By touching the monoliths associated with each dungeon, you can enter dungeons where you'll encounter enemies and find new allies like Lucca in the first dungeon. The altar in the same area allows you to teleport back to the Monolith Temple.
+
+The Water Dungeon starts with you spawning in a lake with a waterfall before entering the dungeon. Inside, you'll encounter enemies, loot, and Lapis, who was captured by the enemies. You'll need to complete a puzzle to rescue Lapis and reach the boss room. Completing this dungeon will give you one Monolith fragment.
+
+The Forest Dungeon takes place in an outdoor labyrinth, where you'll encounter enemies, loot, and colored statues that you'll need to solve the puzzle. When you solve the puzzle, the boss room will unlock, and you'll be able to fight the boss and get the second Monolith fragment.
+
+The Cave Dungeon:
+
+Once you've completed all three dungeons and obtained all the Monolith fragments, you can unlock the final boss fight. By placing each fragment in its respective Monolith, a portal will open in the Monolith Temple, allowing you to enter and start the final battle against Abaddon, the God of Destruction and of The Void.
+
+When the boss fight ends, the game will be completed, and the credits will appear.
+
+
+
 ## Characters
 
 ### Protagonist
