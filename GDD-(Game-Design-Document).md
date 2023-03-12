@@ -35,7 +35,8 @@ After that, they lose communication, and the light of the three monoliths begins
 * **Enemies:** The player will face various monsters, as well as the boss Naiadon, the god of cascades and waterfalls.
 * **Items:** The player will find a ring in the small chest that boosts magic.
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzles and opening the chest, and music for the battles.
-* **Boss room:**
+
+**Boss room:**
 ![Boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/Boss%20room%20lake%20dungeon.png)
 
 ## Game progress (Game flow)
