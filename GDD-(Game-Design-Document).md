@@ -166,7 +166,7 @@ After that, they lose communication, and the light of the three monoliths begins
 
 ### Enemies
 
-* _**Water Zone:**_
+_**Water Zone:**_
 * **Name:** Slime Frog
 * **Description:** A large, aquatic slime creature with the appearance of a frog.
 * **Encounter:** This enemy can be found in the Water Zone.
