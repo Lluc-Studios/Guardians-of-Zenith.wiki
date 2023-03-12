@@ -234,7 +234,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 * **Name:** Lucca
 * **Description:** Human with light red hair and green eyes.
 * **Character motivation:** To join the player's adventure and follow them on their journey.
-* **Encounter:** Lucca is encountered when the player first enters the village.
+* **Encounter:** Lucca is encountered in the village when the player finishes with the first boss.
 * **Skills:** Lucca's skills include Arrow Shot (physical, single target), Arrow Burst (special, multiple targets), and Stab with Dagger (physical, single target).
 * **Weapons:** Lucca's weapons are a Bow with Arrows and a Dagger.
 
