@@ -1,5 +1,3 @@
-# Game Design Document (GDD)
-
 ## Index
 
 * Introduction 
