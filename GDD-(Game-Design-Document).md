@@ -40,13 +40,16 @@
 * **Genre:** RPG
 * **Language:** English
 * **Platform:** Computer
-* **Similar Games or Sagas:** Octopath Traveler and Pokemon
+* **Similar Games or Sagas:** Octopath Traveler, Dragon Quest, Pokémon
 
 ### Summary
+
+One island in the sky called Zenith, protected by a god and his 3 sons, one day is attacked by an evil god, corrupting his sons and defeating the god who protected it. An inhabitant of this island called Laurea, along with her friends, must defeat the corrupted gods and defeat the evil god to bring peace back to their home.
 
 ### Game Pillars
 
 ## Narrative Script
+
 1000 years ago, a small and humble civilization located in a remote part of the world managed to employ and perfect the use of an ancestral magic. This magic was used by the civilization to help them thrive, achieving the construction of buildings more easily and quickly, improving tool forging, accelerating food cultivation, improving medicine, and even managing certain elements such as water or fire.
 Over time, the rumor that a people had such a capacity made many people with bad intentions try to obtain this magic at any cost. The attacks they received from the outside were increasing, and so were the damages. In one of these confrontations, the people were on the verge of being destroyed. A young man who was trying to defend the village was unconscious, near death, after fighting against the enemies. At that moment, he heard a voice in his head. The deity who created this ancestral magic, called Aetherion, God of the sky and the heavens, decided to take over the young man's body to defeat the remaining enemies and protect the village.
 
@@ -61,8 +64,7 @@ Laurea, accompanied by the friends she will make along the way, must go through 
 ## Gameplay, features & mechanics
 
 ### Objectives
-
-The primary goal of the game is to defeat Abaddon, the evil God who seeks to reign supreme. To achieve this objective, players must complete short-term goals such as exploration and earning money to purchase new items. Mid-term goals involve strengthening the character and conquering the bosses in each dungeon. The ultimate long-term objective is to defeat Abaddon and restore peace to the island.
+The main objective of the game is to defeat Abaddon, an evil God who seeks to steal the power of the protector god of the island. To achieve this objective, players must complete short-term goals such as exploration and earning money to purchase new items. Mid-term goals involve strengthening the character and conquering the bosses in each dungeon. The ultimate long-term objective is to defeat Abaddon and restore peace to the island.
 
 To achieve these objectives, players must clear the three dungeons, battle against enemies, and explore the map. The dungeons will unlock gradually, with the second and third dungeons becoming accessible after the completion of the first. It is essential to conquer all three dungeons before confronting the final boss.
 
@@ -73,18 +75,26 @@ This game has defined clear win/lose conditions for combat. You win a combat by 
 ### Inventory
 
 The inventory will be a small bag that will hold items such as:
-* Weapons
-* Armors
-* Consumables
-* Key items
+* **Weapons:** List of weapons that characters can equip to raise stats.
+* **Artifacts:** List of artifacts that characters can equip to raise stats
+* **Consumables:** List of consumibles that charcaters can use in or out of combat.
+* **Key items:** List of objects that will be kept in your inventory and that will have some relevance to the story or quests.
 
 ### Combat System
 
-Once the player encounters an enemy, a battle will commence. The turn order of characters and enemies will be displayed in the center of the screen. The characters will appear on the left side with their health bars at the top, while the enemies will appear on the right. The main actions available during battle include attacking with different abilities depending on the character, defending to reduce damage by 60%, using items from the inventory for healing, offensive or defensive purposes, and running away from combat (not possible in boss fights). Each character will also have an ultimate ability that charges after a certain number of turns.
+Once the player encounters an enemy, the battle will start.
+* Above in the center appears the order of action of the characters and enemies.
+* On the left side of the screen are the characters with their life bars at the top, on the right the enemies.
+* Main actions:
+  * Attack: You can change the target and use different abilities displayed in another menu, according to the character.
+  * Defend: Spend the turn to protect yourself and reduce damage by 60%.
+  * Inventory: Use healing, offensive or defensive items.
+  * Run away from combat (not in boss fights).
+* LIMIT ability, charges after certain turns (depends on the character).
+* The enemies are vulnerable to different types of weapons. (x2 damage with favorable weapon, x1.0 with neutral weapon, and x0.5 damage with unfavorable weapon). 
+* The bosses of each dungeon and the final boss will have an HP shield. When it is up, the damage he receives is reduced.  (x1.0 damage with favorable weapon, x0.5 with neutral weapon, and x0.25 damage with unfavorable weapon). When it is down, the damage will set like previously mentioned. 
+* Limit of turns to be able to pass the fights.
 
-Enemies will be vulnerable to different types of weapons, with a x2 damage multiplier for favorable weapons, x1.0 for neutral weapons, and x0.5 for unfavorable weapons. Bosses of each dungeon and the final boss will have an HP shield that reduces the damage they receive, with a x1.0 multiplier for favorable weapons, x0.5 for neutral weapons, and x0.25 for unfavorable weapons when the shield is up. When the shield is down, the damage multiplier will return to the standard values.
-
-There will be a limit on the number of turns available to complete each fight.
 
 ### Missions & Achievements
 
@@ -104,13 +114,18 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 **Mission 1:**
 * Bill needs your help in collecting supplies for his tavern. He wants you to defeat 5 enemies in the forest.
-* Objective: Talk to Bill, defeat 5 forest enemies, return to Bill
-* Rewards: 3 MP and 3 healing potions + XP
+* Objective: Talk to Bill, defeat 5 forest enemies, return to Bill.
+* Rewards: 3 MP and 3 healing potions + XP.
 
 **Mission 2:**
 * George, the town leader, seeks your assistance in finding his late wife's lost necklace. He believes it may be in the cave.
-* Objective: Talk to George, find the necklace in the cave, return to George
-* Rewards: 3 strength and 3 defense elixirs + XP
+* Objective: Talk to George, find the necklace in the cave, return to George.
+* Rewards: 3 Strength and 3 Defense elixirs + Magic ring + XP.
+
+**Mission 3:**
+* Tobias, the librarian, tells you that on a research trip, he lost the manuscripts explaining the origin of the island. He asks you to search the entire island and find the 4 manuscripts in order to transcribe them and create a book that adequately explains the entire origin of the island.
+* Objective: Talk to Tobias, find the 4 manuscripts, return to Tobias.
+* Rewards: Zenith History book + 3 Revive + XP.
 
 ### Controls
 
@@ -123,6 +138,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 ![Controller controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Controls/Controller%20controls.png)
 
 ### Save & Load
+
 
 ## Levels
 ### Village
