@@ -58,6 +58,7 @@ After that, they lose communication, and the light of the three monoliths begins
 **Forest dungeon boss room:**
 ![Forest dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Forest%20dungeon%20boss%20room.png)
 
+**Restroom forest:**
 
 ![Restroom forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Restroom%20forest.png)
 
