@@ -293,8 +293,18 @@ These items can be bought at the town stores and are used during combat:
 | Food | Restores character health and mana |
 | Revive | Revives and restores 10% of character health |
 
+### Weapons
+
 | Weapons | Description |
 | ----------- | ----------- |
 | Sword | Melee damage |
 | Bow | Ranged damage |
 | Staff | Magic damage |
+
+### Equipment
+
+| Equipment | Description |
+| ----------- | ----------- |
+| Shield | Covers the damage |
+| Magic ring | Increases magic damage |
+| Quiver | To carry arrows |
