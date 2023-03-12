@@ -275,4 +275,16 @@ _**Cave Zone:**_
 ![Boss_Esqueleto](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Boss_Esqueleto.png)
 
 ## Items
+### Consumables
 
+These items can be bought at the town store and are used during combat:
+* **Healing potions:** restore character health.
+* **Mana potions:** restore character magical energy.
+* **Antidotes:** cure poisoning.
+* **Anti-freeze:** cure freezing.
+* **Anti-paralyzer:** cure paralysis.
+* **Strength elixirs:** temporarily increase character strength.
+* **Defense elixirs:** temporarily increase character defense.
+* **Agility elixirs:** temporarily increase character agility.
+* **Food:** restores character health and mana.
+* **Revive:** revives and restores 10% of character health.
