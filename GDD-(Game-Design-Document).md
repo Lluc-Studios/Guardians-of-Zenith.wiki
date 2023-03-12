@@ -9,6 +9,7 @@
   *  [Combat System](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#combat-system)
   *  [Missions & Achievements](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#missions--achievements)
   *  [Save & Load](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#save--load)
+  *  [Controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#controls)
 * [Levels](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#levels)
   *  [Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#village)
   *  [Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#tavern)
@@ -27,6 +28,19 @@
   *  [Equipment](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#equipment)
 
 ## Introduction 
+
+### Technical sheet
+
+* Name:
+* Developer:
+* Genre:
+* Language:
+* Platform:
+* Similar Games or Sagas:
+
+### Summary
+
+### Game Pillars
 
 ## Narrative Script
 1000 years ago, a small and humble civilization located in a remote part of the world managed to employ and perfect the use of an ancestral magic. This magic was used by the civilization to help them thrive, achieving the construction of buildings more easily and quickly, improving tool forging, accelerating food cultivation, improving medicine, and even managing certain elements such as water or fire.
@@ -95,6 +109,8 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 * Rewards: 3 strength and 3 defense elixirs + XP
 
 ### Save & Load
+
+### Controls
 
 ## Levels
 ### Village
