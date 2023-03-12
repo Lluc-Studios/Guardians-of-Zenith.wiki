@@ -116,7 +116,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 **_Keyboard:_**
 
-![Keyboards_Controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Controls/Keyboards_Controls.png)
+![Keyboards_Controlsss](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Controls/Keyboards_Controlsss.png)
 
 **_Controller:_**
 
