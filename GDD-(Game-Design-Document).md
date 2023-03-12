@@ -241,7 +241,7 @@ Once you've completed all three dungeons and obtained all the Monolith fragments
 
 When the boss fight ends, the game will be completed, and the credits will appear.
 
-
+![Diagrama](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Controls/Diagrama.png)
 
 ## Characters
 
