@@ -172,7 +172,49 @@ _**Water Zone:**_
 * **Encounter:** This enemy can be found in the Water Zone.
 * **Skills:** Tongue Strike (Physical), Bubble Burst (Special)
 
+* **Name:** Water Lily Fish
+* **Description:** A medium-sized fish that uses the water lily on its head to camouflage and surprise its prey.
+* **Encounter:** An enemy found in the water zone.
+* **Skills:** Bite (Physical), Tail Whip (Physical)
 
+* **Name:** Naiadon, Goddess of Waterfalls and Cascades
+* **Description:** A giant mermaid-like entity with shimmering blue scales and long flowing hair made of cascading water.
+* **Encounter:** Boss battle in the water zone.
+* **Skills:** Trident Strike (Physical, single target), Tidal Wave (Special, multiple targets), Healing Water (Support, single target), Ice Blast (Special, single target)
+
+_**Forest Zone:**_
+
+* **Name:** Dead leaf mantis
+* **Description:** A large mantis that is camouflaged as a dead leaf.
+* **Encounter:** Enemy in the forest zone.
+* **Skills:** Cut with sharp claws(Physical), Poison bite(Physical)
+
+* **Name:** Mutant Plant
+* **Description:** A plant that has been mutated due to corruption, growing abnormally large and with unusual features.
+* **Encounter:** Enemy in the forest zone.
+* **Skills:** Spore release (Special), Vine whip (Physical)
+
+* **Name:** Dryadon, God of Trees and Plants
+* **Description:** A towering entity with tribal clothing and a mask resembling a gnarled tree. The god emanates a mysterious aura, suggesting a deep connection to the natural world.
+* **Encounter:** Boss fight in the forest zone.
+* **Skills:** Dryadon possesses the ability to enhance its power, increasing damage output with a Power Up skill. In combat, the god wields a long polearm to deliver devastating physical attacks. Additionally, Dryadon has access to Dark and Poison spells, inflicting negative status effects on opponents.
+
+_**Cave Zone:**_
+
+* **Name:** Pixie
+* **Description:** A unique type of pixie with iridescent skin, imbued with ancient magic.
+* **Encounter:** Enemy in the cave zone.
+* **Skills:** Scratch (Physical), Magic spell (Special)
+
+* **Name:** Spectrum
+* **Description:** A swirling, blue-hued mass that represents the corrupted souls of the dead.
+* **Encounter:** Enemy in the cave zone.
+* **Skills:** Corruption beam (Special), Soul drain (Special), Aura blast (Special)
+
+* **Name:** Gashadokuro, God of Decayed Bones.
+* **Description:** A giant skeleton, looming over its opponents.
+* **Encounter:** Enemy boss in the cave zone.
+* **Skills:** Endurance (Defense Up), Bone-crushing punch (Physical), Bonemerang (Physical, Multiple Targets), Hellfire (Special)
 
 ## Items
 
