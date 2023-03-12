@@ -39,6 +39,9 @@ After that, they lose communication, and the light of the three monoliths begins
 **Boss room:**
 ![Boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/Boss%20room%20lake%20dungeon.png)
 
+**2nd room lake dungeon:**
+![2nd room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Lake/2n%20room%20lake%20dungeon.png)
+
 ## Game progress (Game flow)
 
 ## Characters
