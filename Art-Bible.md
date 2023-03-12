@@ -19,9 +19,9 @@
 
 - Concept art
 
-![NPC_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/NPC_concept%20art.psd)
+![NPC_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/NPC_concept%20art.png)
 
-![Slimes_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Slimes_concept%20art.psd)
+![Slimes_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Slimes_concept%20art.png)
 
 - Sprites
 
@@ -33,7 +33,9 @@
 
 - Concept art
 
-![Enemies_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemy%20frog_concept%20art.psd)
+Frogs
+
+![Enemies_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemy%20frog_concept%20art.png)
 
 - Sprites
 
