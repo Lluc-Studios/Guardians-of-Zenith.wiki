@@ -1,10 +1,10 @@
 # Index
 
-· Introduction
-· Narrative Script
-· Gameplay, features & mechanics
-· Levels
-· Game progress (Game flow)
-· Characters
-· Items
+* Introduction
+* Narrative Script
+* Gameplay, features & mechanics
+* Levels
+* Game progress (Game flow)
+* Characters
+* Items
 
