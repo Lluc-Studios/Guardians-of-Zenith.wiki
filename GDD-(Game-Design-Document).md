@@ -279,13 +279,17 @@ _**Cave Zone:**_
 ### Consumables
 
 These items can be bought at the town store and are used during combat:
-* **Healing potions:** restore character health.
-* **Mana potions:** restore character magical energy.
-* **Antidotes:** cure poisoning.
-* **Anti-freeze:** cure freezing.
-* **Anti-paralyzer:** cure paralysis.
-* **Strength elixirs:** temporarily increase character strength.
-* **Defense elixirs:** temporarily increase character defense.
-* **Agility elixirs:** temporarily increase character agility.
-* **Food:** restores character health and mana.
-* **Revive:** revives and restores 10% of character health.
+
+| Item | Description |
+| ----------- | ----------- |
+| Healing potions | Restore character health |
+| Mana potions | Restore character magical energy |
+| Antidotes | Cure poisoning |
+| Anti-freeze | Cure freezing |
+| Anti-paralyzer | Cure paralysis |
+| Strength elixirs | Temporarily increase character strength |
+| Defense elixirs | Temporarily increase character defense |
+| Agility elixirs | Temporarily increase character agility |
+| Food | Restores character health and mana |
+| Revive | Revives and restores 10% of character health |
+
