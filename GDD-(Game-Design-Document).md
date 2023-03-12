@@ -59,14 +59,26 @@ After that, they lose communication, and the light of the three monoliths begins
 ![Forest dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Forest%20dungeon%20boss%20room.png)
 
 **Restroom forest:**
+
 ![Restroom forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Restroom%20forest.png)
 
 **Forest dungeon first room:**
 ![Forest dungeon first room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Forest/Forest%20dungeon%20first%20room.png)
 
 
+* **Name:** Cave dungeon
+* **Encounter:** This dungeon consists of two rooms. The first room features a puzzle and fights with enemies. Before completing the first room, there is a small resting area with a chest. The second room features the boss.
+* **Objectives:** The player must complete the puzzle, defeat the enemies and the boss. Upon completing these objectives, the player will receive a piece of the monolith rock.
+* **Puzzles:** The puzzle in this dungeon involves navigating an icy path. The path only has one way to go, and if the player falls, they will have to fight an enemy and start from the beginning.
+* **Enemies:** The player will encounter various monsters, as well as the boss, the Prince of Decayed Bones.
+* **Items:** The player will find a sword in the small chest.
+* **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzle and opening the chest, and music for the battles.
 
+**Cave dungeon boss room:**
+![Cave dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Cave/Cave%20dungeon%20boss%20room.png)
 
+**Cave dungeon:**
+![Cave dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Maps/Cave/Cave%20dungeon.png)
 
 
 ## Game progress (Game flow)
