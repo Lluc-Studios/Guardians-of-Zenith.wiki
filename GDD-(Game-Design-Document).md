@@ -48,6 +48,8 @@ One island in the sky called Zenith, protected by a god and his 3 sons, one day 
 
 ### Game Pillars
 
+![Game pillars](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Introduction/Game%20pillars.JPG)
+
 ## Narrative Script
 
 1000 years ago, a small and humble civilization located in a remote part of the world managed to employ and perfect the use of an ancestral magic. This magic was used by the civilization to help them thrive, achieving the construction of buildings more easily and quickly, improving tool forging, accelerating food cultivation, improving medicine, and even managing certain elements such as water or fire.
