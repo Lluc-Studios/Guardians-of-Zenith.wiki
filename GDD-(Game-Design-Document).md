@@ -179,6 +179,8 @@ _**Water Zone:**_
 * **Encounter:** An enemy found in the water zone.
 * **Skills:** Bite (Physical), Tail Whip (Physical)
 
+
+
 * **Name:** Naiadon, Goddess of Waterfalls and Cascades
 * **Description:** A giant mermaid-like entity with shimmering blue scales and long flowing hair made of cascading water.
 * **Encounter:** Boss battle in the water zone.
@@ -200,10 +202,14 @@ _**Forest Zone:**_
 * **Encounter:** Enemy in the forest zone.
 * **Skills:** Spore release (Special), Vine whip (Physical)
 
+
+
 * **Name:** Dryadon, God of Trees and Plants
 * **Description:** A towering entity with tribal clothing and a mask resembling a gnarled tree. The god emanates a mysterious aura, suggesting a deep connection to the natural world.
 * **Encounter:** Boss fight in the forest zone.
 * **Skills:** Dryadon possesses the ability to enhance its power, increasing damage output with a Power Up skill. In combat, the god wields a long polearm to deliver devastating physical attacks. Additionally, Dryadon has access to Dark and Poison spells, inflicting negative status effects on opponents.
+
+
 
 _**Cave Zone:**_
 
@@ -218,6 +224,8 @@ _**Cave Zone:**_
 * **Description:** A swirling, blue-hued mass that represents the corrupted souls of the dead.
 * **Encounter:** Enemy in the cave zone.
 * **Skills:** Corruption beam (Special), Soul drain (Special), Aura blast (Special)
+
+
 
 * **Name:** Gashadokuro, God of Decayed Bones.
 * **Description:** A giant skeleton, looming over its opponents.
