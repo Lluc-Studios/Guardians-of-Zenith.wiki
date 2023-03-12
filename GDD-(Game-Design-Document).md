@@ -34,12 +34,12 @@
 
 ### Technical sheet
 
-* Name: GUARDIANS OF ZENITH
-* Developer: LLUC STUDIOS
-* Genre: RPG
-* Language: English
-* Platform: Computer
-* Similar Games or Sagas: Octopath Traveler and Pokemon
+* **Name:** Guardians of Zenith
+* **Developer:** Lluc Studios
+* **Genre:** RPG
+* **Language:** English
+* **Platform:** Computer
+* **Similar Games or Sagas:** Octopath Traveler and Pokemon
 
 ### Summary
 
