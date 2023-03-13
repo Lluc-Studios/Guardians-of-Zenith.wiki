@@ -5,17 +5,17 @@
   *  [Summary](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#summary)
   *  [Game Pillars](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#game-pillars)
 
-# Artstyle
+## Artstyle
 
 For our 2D RPG video game we have decided to use the common pixel art aesthetic. That not only describes a particular art style, but also limits the sprite's resolution. Being a good choice for a small project, so that we don’t put any extra effort when selecting or creating our assets.
 
-# World
+## World
 
-# Characters
+## Characters
 
-## Playable characters
+### Playable characters
 
-### Enma
+#### Enma
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Enma_Prota.JPG" width="400" >
 
@@ -25,7 +25,7 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 - Color palette
 - Description / posing / weapon / integration to game
 
-### Nelis
+#### Nelis
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_Cascada.jpg" width="400" >
 
@@ -35,7 +35,7 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 - Color palette
 - Description / posing / weapon / integration to game
 
-### Briar
+#### Briar
 - Concept art
 - Sprites
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Briar_pixel.png" width="400" >
@@ -43,7 +43,7 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 - Color palette
 - Description / posing / weapon / integration to game
 
-## Non playable characters
+### Non playable characters
 
 - Concept art
 
@@ -57,9 +57,9 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 - Description
 
-## Enemies
+### Enemies
 
-### Forest
+#### Forest
 
 - Concept art
 
@@ -73,7 +73,7 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 - Description
 
-### Lake
+#### Lake
 
 - Concept art
 
@@ -85,7 +85,7 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 - Description
 
-### Cave
+#### Cave
 
 - Concept art
 
@@ -99,15 +99,15 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 - Description
 
-# Level of detail
+## Level of detail
 
-# Camera
+## Camera
 
-# Palette
+## Palette
 
-# Environment
+## Environment
 
-# Technical Guidelines
+## Technical Guidelines
 
 Rules of use and production of our art for all of the team.
 Tools : 
@@ -118,7 +118,7 @@ Tiled: creation of the game map and its collider
 
 Aseprite/Pixel Studio: creation of pixel art illustrations and animations
 
-# Moodboard and references
+## Moodboard and references
 
 As the game takes places in an island floating through the sky, our main inspirations are The Legend of Zelda: Skyward Sword, and the Skylanders franchise, both of which are games that take place in similar locations, in archipelagos above the clouds.
 
@@ -130,7 +130,7 @@ _The Legend of Zelda: Skyward Sword (Altárea)_
 
 _Skylanders: Swap Force (Woodburrow)_
 
-# Useful Links
+## Useful Links
 
 **STARBOUND** → estética colorida y cartoon pero píxeles demasiado pequeños (nos acercaría demasiado a juegos como Terraria o Stardew Valley y traería un nivel de detalle y trabajo que no requiere nuestro proyecto)
 
