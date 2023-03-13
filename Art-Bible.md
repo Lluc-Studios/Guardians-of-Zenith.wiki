@@ -21,16 +21,18 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 ### Nelis
 - Concept art
-![Nelis cascada_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_Cascada.jpg)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_Cascada.jpg" width="500" >
+
 - Sprites
-![Nelis cascada_pixel](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_pixel.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_pixel.png" width="500" >
+
 - Color palette
 - Description / posing / weapon / integration to game
 
 ### Briar
 - Concept art
 - Sprites
-![Briar_pixel](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Briar_pixel.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Briar_pixel.png" width="500" >
 - Color palette
 - Description / posing / weapon / integration to game
 
@@ -39,7 +41,8 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 - Concept art
 
 ![NPC_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/NPC_concept%20art_1.png)
-![Slimes_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Slimes_concept%20art.png)
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Slimes_concept%20art.png" width="500" >
 
 - Sprites
 
