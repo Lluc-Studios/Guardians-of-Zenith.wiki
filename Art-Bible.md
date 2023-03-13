@@ -36,6 +36,8 @@
 
 ![Mantis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/mantis.jpg)
 
+![Maskara_boss](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG)
+
 - Sprites
 
 - Color palette
@@ -48,6 +50,8 @@
 
 ![Frog_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog.png)
 
+![Sirena_boss](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg)
+
 - Sprites
 
 - Color palette
@@ -59,6 +63,8 @@
 - Concept art
 
 ![Duendecillo](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo.jpg)
+
+![Esqueleto_boss](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_boss.png)
 
 - Sprites
 
