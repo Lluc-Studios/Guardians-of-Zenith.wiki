@@ -305,7 +305,7 @@ When the boss fight ends, the game will be completed, and the credits will appea
 * **Skills:** She possesses magical abilities, including curative magic, magic water attacks, and the ability to revive fallen teammates.
 * **Weapons:** Catalyst. 
 
-![Lapis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis.png)
+
 
 * **Name:** Lucca
 * **Description:** Human with light red hair and green eyes.
@@ -314,7 +314,7 @@ When the boss fight ends, the game will be completed, and the credits will appea
 * **Skills:** Lucca's skills include Arrow Shot and multi-shot, poison arrows and explosive arrows.
 * **Weapons:** Bow with arrows.
 
-![Lucca](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lucca.png)
+
 
 ### NPCs
 
