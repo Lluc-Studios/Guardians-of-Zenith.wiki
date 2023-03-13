@@ -58,7 +58,7 @@ After that miracle, Aetherion separated from the young man's body and manifested
 
 The island called Zenith is an island that floats in the air, above the clouds. This island has its own ecosystem, with mountainous areas, forests, meadows, rivers, lakes, waterfalls, caves, and others. Due to its strange nature, various types of animals and fantastic creatures live on this island. At the highest part of this island, there is a village where people live normally and peacefully, together with all the other beings that inhabit the island. In this village, there are gathering places, a tavern, a shop, houses, among other buildings. At the highest part of the village, there is a small square with three monoliths and a statue of a young man. This statue honors the hero who protected the village in ancient times.
 
-![Zenith](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Zenith.jpg)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Zenith.jpg" width="424" height="684">
 
 One day, an inhabitant of the island called Laurea, who is the descendant of the ancient hero, visits the statue of her ancestor. At that moment, she feels someone trying to communicate with her, hearing a voice in her head. It was Aetherion, the protector of the island, who can communicate with her because she has the hero's blood. Aetherion tells her that the island is in danger. An evil deity called Abaddon, God of destruction and the void of death, is trying to take away its powers, corrupting its children and then going after it to obtain all its power and take over the island. Aetherion gives her some of its strength to protect the island. After that, they lose communication, and the light of the three monoliths begins to fade. Here begins the adventure to protect the island of Zenith.
 
@@ -96,13 +96,23 @@ Once the player encounters an enemy, the battle will start.
   * Inventory: Use healing, offensive or defensive items.
   * Run away from combat (not in boss fights).
 * LIMIT ability, charges after certain turns (depends on the character).
-* Each enemy has a weakness and a resistance depending on the color of its name. Sword = Orange, Bow = Green, Magic = Purple.
+* Each enemy has a weakness and a resistance depending on the color of its name. This type is also represented as a form Sword = Orange Square, Bow = Green Triangle, Magic = Purple Circle.
 
-![Types](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Gameplay%20%26%20mechanics/Types.png)
+<p align="center">
+  <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Gameplay%20%26%20mechanics/weapontype.png">
+</p>
 
-* The enemies are vulnerable to different types of weapons. (x2 damage with favorable weapon, x1.0 with neutral weapon, and x0.5 damage with unfavorable weapon). 
-* The bosses of each dungeon and the final boss will have an HP shield. When it is up, the damage he receives is reduced.  (x1.0 damage with favorable weapon, x0.5 with neutral weapon, and x0.25 damage with unfavorable weapon). When it is down, the damage will set like previously mentioned.
-* Characters can be affected by different states. They would be the following:
+* The weaknesses and resistances affect the damage characters inflict on enemies. (x2 damage with favorable weapon, x1 with neutral weapon, and x0.5 damage with unfavorable weapon). 
+* The bosses of each dungeon and the final boss will have an HP shield. When it is up, the damage he receives is reduced. (x1 damage with favorable weapon, x0.5 with neutral weapon, and x0.25 damage with unfavorable weapon). When it is down, the damage will set like previously mentioned.
+* The damage formula used in our combat system is the following one:
+  * **Power:** The attack power.
+  * **Attack:** Attack stat from the attacker.
+  * **Defense:** Defense stat from the character who recieves the attack.
+  * **Type:** Applies the corresponding multiplier depending on the type of the attack.
+
+![DamageFormula](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Gameplay%20%26%20mechanics/DamageFormula.png)
+
+* Characters can be affected by different states. The states are:
 
 | **State** | **Effect** |
 | ----------- | ----------- |
@@ -168,7 +178,7 @@ You will can save the game from any point on the map. It will not be possible to
 
 **Village:**
 
-![Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Village.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Village.png" width="750" height="750">
 
 ### Tavern
 
@@ -207,11 +217,11 @@ You will can save the game from any point on the map. It will not be possible to
 
 **Boss room:**
 
-![Boss room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/Boss%20room%20lake%20dungeon.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/Boss%20room%20lake%20dungeon.png" width="750" height="750">
 
 **2nd room lake dungeon:**
 
-![2n room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/2n%20room%20lake%20dungeon.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/2n%20room%20lake%20dungeon.png" width="750" height="750">
 
 **1st room lake dungeon:**
 
@@ -230,7 +240,7 @@ You will can save the game from any point on the map. It will not be possible to
 
 **Forest dungeon boss room:**
 
-![Forest dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20boss%20room.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20boss%20room.png" width="750" height="750">
 
 **Restroom forest:**
 
@@ -238,7 +248,7 @@ You will can save the game from any point on the map. It will not be possible to
 
 **Forest dungeon first room:**
 
-![Forest dungeon first room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20first%20room.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20first%20room.png" width="750" height="750">
 
 ### Cave Dungeon
 
@@ -256,7 +266,7 @@ You will can save the game from any point on the map. It will not be possible to
 
 **Cave dungeon:**
 
-![Cave dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon.png" width="500" height="750">
 
 ## Game progress (Game flow)
 
@@ -364,7 +374,7 @@ _**Lake Dungeon:**_
 * **Encounter:** Boss fight in the lake dungeon.
 * **Skills:** Trident strike, Tidal wave, Ice Blast, Mystic water.
 
-![Naiadon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Naiadon.jpg)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Naiadon.jpg" width="750" height="750">
 
 _**Forest Dungeon:**_
 
@@ -373,7 +383,8 @@ _**Forest Dungeon:**_
 * **Encounter:** This enemy can be found in the forest dungeon.
 * **Skills:** Claw cut, Poison bite.
 
-![Dead leaf mantis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Dead_leaf_mantis.jpg)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Dead_leaf_mantis.jpg" width="250" height="375">
+
 
 * **Name:** Mutant plant
 * **Description:** A plant that has been mutated due to corruption, growing abnormally large and with unusual features.
@@ -387,7 +398,7 @@ _**Forest Dungeon:**_
 * **Encounter:** Boss fight in the forest dungeon.
 * **Skills:** Polearm attack, Dark spell, Poison sting, Tribal dance.
 
-![Dryadon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Dryadon.PNG)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Dryadon.PNG" width="750" height="750">
 
 _**Cave Dungeon:**_
 
@@ -396,7 +407,8 @@ _**Cave Dungeon:**_
 * **Encounter:** This enemy can be found in the cave dungeon.
 * **Skills:** Scratch, Magic spell.
 
-![Pixie](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Pixie.jpg)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Pixie.jpg" width="750" height="500">
+
 
 * **Name:** Spectrum
 * **Description:** A swirling, blue-hued mass that represents the corrupted souls of the dead.
@@ -410,7 +422,7 @@ _**Cave Dungeon:**_
 * **Encounter:** Boss fight in the cave dungeon.
 * **Skills:** Bone punch, Bonemerang, Hellfire, Endurance.
 
-![Gashadokuro](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Gashadokuro.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Gashadokuro.png" width="750" height="500">
 
 ## Items
 ### Consumables
