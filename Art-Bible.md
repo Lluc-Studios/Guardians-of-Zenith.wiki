@@ -17,7 +17,7 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 #### Laurea (Warrior)
 - Concept art
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea_Prota.JPG" width="400" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea_concept.JPG" width="400" >
 
 - Sprites
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea_pixel.png" width="400" >
@@ -25,12 +25,12 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 - Color palette
 - Description / posing / weapon / integration to game
 
-#### Nelis (Mage)
+#### Lapis (Mage)
 - Concept art
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_Cascada.jpg" width="400" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis_concept.jpg" width="400" >
 
 - Sprites
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_pixel.png" width="400" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis_pixel.png" width="400" >
 
 - Color palette
 - Description / posing / weapon / integration to game
