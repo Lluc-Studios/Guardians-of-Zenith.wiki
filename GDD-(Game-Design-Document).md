@@ -93,6 +93,10 @@ Once the player encounters an enemy, the battle will start.
   * Inventory: Use healing, offensive or defensive items.
   * Run away from combat (not in boss fights).
 * LIMIT ability, charges after certain turns (depends on the character).
+* Each enemy has a weakness and a resistance depending on the color of its name. Sword = Orange, Arrow = Green, Magic = Purple.
+
+![Types](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Gameplay%20%26%20mechanics/Types.png)
+
 * The enemies are vulnerable to different types of weapons. (x2 damage with favorable weapon, x1.0 with neutral weapon, and x0.5 damage with unfavorable weapon). 
 * The bosses of each dungeon and the final boss will have an HP shield. When it is up, the damage he receives is reduced.  (x1.0 damage with favorable weapon, x0.5 with neutral weapon, and x0.25 damage with unfavorable weapon). When it is down, the damage will set like previously mentioned. 
 * Limit of turns to be able to pass the fights.
