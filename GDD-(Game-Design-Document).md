@@ -340,7 +340,7 @@ When the boss fight ends, the game will be completed, and the credits will appea
 
 ### Enemies
 
-_**Water Dungeon:**_
+_**Lake Dungeon:**_
 
 * **Name:** Slime frog
 * **Description:** A large, aquatic slime creature with the appearance of a frog.
