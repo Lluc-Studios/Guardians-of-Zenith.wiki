@@ -22,8 +22,7 @@
   *  [Cave Dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#cave-dungeon)
 * [Game progress (Game flow)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#game-progress-game-flow)
 * [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#characters)
-  *  [Protagonist](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonist)
-  *  [Allies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#alies)
+  *  [Protagonists](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
   *  [NPCS](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#npcs)
   *  [Enemies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 * [Items](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#items)
@@ -59,6 +58,8 @@ After that miracle, Aetherion separated from the young man's body and manifested
 
 The island called Zenith is an island that floats in the air, above the clouds. This island has its own ecosystem, with mountainous areas, forests, meadows, rivers, lakes, waterfalls, caves, and others. Due to its strange nature, various types of animals and fantastic creatures live on this island. At the highest part of this island, there is a village where people live normally and peacefully, together with all the other beings that inhabit the island. In this village, there are gathering places, a tavern, a shop, houses, among other buildings. At the highest part of the village, there is a small square with three monoliths and a statue of a young man. This statue honors the hero who protected the village in ancient times.
 
+![Zenith](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Zenith.jpg)
+
 One day, an inhabitant of the island called Laurea, who is the descendant of the ancient hero, visits the statue of her ancestor. At that moment, she feels someone trying to communicate with her, hearing a voice in her head. It was Aetherion, the protector of the island, who can communicate with her because she has the hero's blood. Aetherion tells her that the island is in danger. An evil deity called Abaddon, God of destruction and the void of death, is trying to take away its powers, corrupting its children and then going after it to obtain all its power and take over the island. Aetherion gives her some of its strength to protect the island. After that, they lose communication, and the light of the three monoliths begins to fade. Here begins the adventure to protect the island of Zenith.
 
 Laurea, accompanied by the friends she will make along the way, must go through each area of ​​the island where the 3 gods live to defeat them and prevent the corruption from spreading and cure the monoliths. After this, Laurea must face Abaddon and save Aetherion and the island.
@@ -93,10 +94,20 @@ Once the player encounters an enemy, the battle will start.
   * Inventory: Use healing, offensive or defensive items.
   * Run away from combat (not in boss fights).
 * LIMIT ability, charges after certain turns (depends on the character).
-* Each enemy has a weakness and a resistance depending on the color of its name. Sword = Orange, Arrow = Green, Magic = Purple.
+* Each enemy has a weakness and a resistance depending on the color of its name. Sword = Orange, Bow = Green, Magic = Purple.
+
+![Types](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Gameplay%20%26%20mechanics/Types.png)
 
 * The enemies are vulnerable to different types of weapons. (x2 damage with favorable weapon, x1.0 with neutral weapon, and x0.5 damage with unfavorable weapon). 
-* The bosses of each dungeon and the final boss will have an HP shield. When it is up, the damage he receives is reduced.  (x1.0 damage with favorable weapon, x0.5 with neutral weapon, and x0.25 damage with unfavorable weapon). When it is down, the damage will set like previously mentioned. 
+* The bosses of each dungeon and the final boss will have an HP shield. When it is up, the damage he receives is reduced.  (x1.0 damage with favorable weapon, x0.5 with neutral weapon, and x0.25 damage with unfavorable weapon). When it is down, the damage will set like previously mentioned.
+* Characters can be affected by different states. They would be the following:
+
+| **State** | **Effect** |
+| ----------- | ----------- |
+| Freeze | Lost 1 turn. |
+| Poison | Lose 5% of max HP at the end of each turn for 5 turns. |
+| Burn | Damage x0,5 for 3 turns. |
+
 * Limit of turns to be able to pass the fights.
 
 
@@ -142,7 +153,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 ![Controller controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Controls/Controller%20controls.png)
 
 ### Save & Load
-
+You will can save the game from any point on the map. It will not be possible to save the game in a combat. You will be able to load the game from the title screen.
 
 ## Levels
 ### Village
@@ -162,7 +173,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 * **Name:** Tavern
 * **Encounter:** As you enter the tavern, you notice the dim lighting and cozy atmosphere. There are several tables and chairs scattered around the room, and a large bar takes up one wall. Behind the bar stands Bill, a friendly bartender who greets you warmly.
 * **Characters:** In addition to Bill, there may be other patrons in the tavern who you can interact with.
-* **Items:** Bill offers a variety of items for sale, including potions, food
+* **Items:** Bill offers a variety of consumable items for sale, including potions, food.
 * **Music and sound FX:** The tavern is filled with the sounds of patrons chatting, glasses clinking, and possibly some live music playing. The background music is soft and relaxing, creating a peaceful ambiance.
 
 **Tavern:**
@@ -174,7 +185,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 * **Name:** Smithing shop
 * **Encounter:** The smithing shop is run by Sera, who sells weapons, armor, and accessories.
 * **Characters:** Sera, the smither.
-* **Items:** Sera sells a variety of items, including weapons and armor.
+* **Items:** Sera sells a variety of items, including weapons and artifacts.
 * **Music and sound FX:** The shop features thematic music and sound effects for opening doors, talking to NPCs, and purchasing items.
 
 **Smithing Shop:**
@@ -188,7 +199,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 * **Objectives:** Complete the puzzles, defeat the enemies to rescue Lapis, and defeat the boss. When the player achieves this goal, they will receive a piece of the monolith rock.
 * **Puzzles:** The first puzzle in this dungeon will involve moving rocks to cross the river. The second puzzle will be similar, but the player will have to move three rocks onto pressure plates. However, there will be obstacles on the way to the pressure plates to make it more challenging.
 * **Characters:** The player will encounter Lapis, a girl they must rescue. After being rescued, she will join the player's team.
-* **Enemies:** The player will face various monsters, as well as the boss Naiadon, the god of cascades and waterfalls.
+* **Enemies:** Water lily fish, Frog slime, Naiadon, God of cascades and waterfalls.
 * **Items:** The player will find a ring in the small chest that boosts magic.
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzles and opening the chest, and music for the battles.
 
@@ -211,7 +222,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 * **Objectives:** The player must complete the puzzle, defeat the enemy and the boss. Upon completing these objectives, the player will receive a piece of the monolith rock.
 * **Puzzles:** The puzzle in this dungeon involves a labyrinth with three towers that the player must activate in order. There will also be fights with enemies throughout the labyrinth.
 * **Characters:** An NPC will help the player with the order in which they must activate the towers.
-* **Enemies:** The player will encounter various monsters, as well as the boss Dryadon, the god of trees and plants.
+* **Enemies:** Dead life mantis, Mutant plant, Dryadon, God of trees and plants.
 * **Items:** The player will find a bow in the small chest.
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzle and opening the chest, and music for the battles.
 
@@ -232,8 +243,8 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 * **Name:** Cave dungeon
 * **Encounter:** This dungeon consists of two rooms. The first room features a puzzle and fights with enemies. Before completing the first room, there is a small resting area with a chest. The second room features the boss.
 * **Objectives:** The player must complete the puzzle, defeat the enemies and the boss. Upon completing these objectives, the player will receive a piece of the monolith rock.
-* **Puzzles:** The puzzle in this dungeon involves navigating an icy path. The path only has one way to go, and if the player falls, they will have to fight an enemy and start from the beginning.
-* **Enemies:** The player will encounter various monsters, as well as the boss, the Prince of Decayed Bones.
+* **Puzzles:** The puzzle in this dungeon involves navigating an cracked ground path. The path only has one way to go, and if the player falls, they will have to fight an enemy and start from the beginning.
+* **Enemies:** Pixie/Evil pixie, Spectrum, Gashadokuro, God of Decayed Bones.
 * **Items:** The player will find a sword in the small chest.
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzle and opening the chest, and music for the battles.
 
@@ -249,7 +260,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 You wake up in your house and venture outside to a small village where you can visit different stores and interact with NPCs who may offer side quests or items. When you earn experience points and coins by defeating enemies, you can use them to upgrade your stats or purchase items at village shops.
 
-You can also access the Monolith Temple from the village, where you'll find chests and loot. By touching the monoliths associated with each dungeon, you can enter dungeons where you'll encounter enemies and find new allies like Lucca in the first dungeon. The altar in the same area allows you to teleport back to the Monolith Temple.
+You can also access the Monolith Temple from the village, where you'll find chests and loot. By touching the monoliths associated with each dungeon, you can enter dungeons where you'll encounter enemies and find new allies like Lapis in the first dungeon. The altar in the same area allows you to teleport back to the Monolith Temple.
 
 The Water Dungeon starts with you spawning in a lake with a waterfall before entering the dungeon. Inside, you'll encounter enemies, loot, and Lapis, who was captured by the enemies. You'll need to complete a puzzle to rescue Lapis and reach the boss room. Completing this dungeon will give you one Monolith fragment.
 
@@ -265,57 +276,55 @@ When the boss fight ends, the game will be completed, and the credits will appea
 
 ## Characters
 
-### Protagonist
+### Protagonists
 
 * **Name:** Laurea
-* **Description:** A human with long blonde hair and lime green eyes, Laurea is a skilled warrior on a quest to defeat the three dungeon minibosses and free the ancient god.
-* **Skills:** With her trusty sword, Laurea can deliver devastating melee attacks and a sweeping strike that targets multiple enemies. Her shield provides valuable support by allowing her to cover and defend herself and her allies. After obtaining the legendary sword, she also gains the ability to perform a powerful magic thrust.
-* **Weapons:** Laurea wields a normal sword at the beginning of her journey, but later acquires a legendary sword that enhances her abilities. She also carries a sturdy shield to protect herself and her comrades in battle.
+* **Description:** A human with long blonde hair and lime golden eyes. Laurea is a skilled warrior on a quest to defeat the three dungeon minibosses and free the ancient god.
+* **Skills:** Laurea can deliver devastating melee attacks and a sweeping strike that targets multiple enemies. Her shield provides valuable support by allowing her to cover and defend herself and her allies. After obtaining the power of the ancient god, she also gains the ability to perform a powerful magic attack.
+* **Weapons:** Sword.
 
-![Laurea](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea.png)
+![Laurea](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Protagonists/Laurea.PNG)
 
-### Alies
+* **Name:** Lapis
+* **Description:** Lapis is a young human with striking blue hair and eyes, and light skin. Her hair looks like a waterfall.
+* **Character motivation:** Lapis lives in the lake area but after the island was corrupted the animals started to attack her. He wants to help you to be able to continue living in peace in his beloved lake.
+* **Encounter:** The player will first meet Lapis in the lake dungeon.
+* **Skills:** She possesses magical abilities, including curative magic, magic water attacks, and the ability to revive fallen teammates.
+* **Weapons:** Catalyst. 
+
+![Lapis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis.png)
 
 * **Name:** Lucca
 * **Description:** Human with light red hair and green eyes.
 * **Character motivation:** To join the player's adventure and follow them on their journey.
-* **Encounter:** Lucca is encountered in the village when the player finishes with the first boss.
-* **Skills:** Lucca's skills include Arrow Shot (physical, single target), Arrow Burst (special, multiple targets), and Stab with Dagger (physical, single target).
-* **Weapons:** Lucca's weapons are a Bow with Arrows and a Dagger.
+* **Encounter:** Lucca is encountered in the village when the player defeat the first boss.
+* **Skills:** Lucca's skills include Arrow Shot and multi-shot, poison arrows and explosive arrows.
+* **Weapons:** Bow with arrows.
 
 ![Lucca](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lucca.png)
 
-* **Name:** Lapis
-* **Description:** Lapis is a young human with striking blue hair and eyes, and light skin.
-* **Character motivation:** Lapis' primary motivation is to help the player save Zenith from its impending doom.
-* **Encounter:** The player will first meet Lapis in the cascade zone.
-* **Skills:** Lapis possesses a range of magical abilities, including curative magic (support, single target), magic water shot (distance, single target), and the ability to revive fallen teammates (special). Additionally, Lapis is skilled in melee combat and can use a staff as a weapon.
-* **Weapons:** Lapis' weapon of choice is a magical staff.
-
-![Lapis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis.png)
-
-### NPCS
+### NPCs
 
 * **Name:** Sera
 * **Description:** The town's skilled blacksmith, known for her hard work and charisma. She offers to assist the protagonist by selling them high-quality armor and weapons at a reasonable price.
 * **Character motivation:** To master the art of crafting and use her skills to help the town thrive.
 * **Encounter:** Sera is first encountered in the town at the beginning of the adventure.
 
-![Smither](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Smither.png)
+![Sera](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Sera.png)
 
 * **Name:** Bill
 * **Description:** He is the bartender of the town, known for his infectious optimism and cheerful demeanor. He provides the players with essential consumables such as potions and food for their adventures.
 * **Character motivation:** To spread joy and happiness among the people of the town. He is dedicated to his craft and always ready to assist the players by selling them the necessary consumables.
 * **Encounter:** You meet Bill at the beginning of your adventure when you arrive in town.
 
-![Tavern guy](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Tavern%20guy.png)
+![Tavern guy](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Bill.png)
 
 * **Name:** Timmy
 * **Description:** An energetic child who loves to play and make jokes. He can often be found in the forest, searching for bugs and other creatures.
 * **Character motivation:** Find a strong beetle to train and participate in beetle fights with his friends.
 * **Encounter:** You encounter Timmy in the forest, and he shares information about some mysterious statues scattered throughout the zone.
 
-![Timmy](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Timmy.png)
+![Timmy](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Timmy.png)
 
 * **Name:** George
 * **Description:** The wise and impartial leader of the town. Despite his age, he is still sharp and intelligent.
@@ -329,77 +338,76 @@ When the boss fight ends, the game will be completed, and the credits will appea
 * **Character motivation:** Aetherion's ultimate goal is to protect the island of Zenith and its inhabitants from any harm that may befall them. As the god of the sky and heavens, Aetherion feels a deep responsibility to safeguard the natural order of the world and ensure that balance is maintained.
 * **Encounter:** Aetherion appears at the beginning of the adventure, warning the players of an imminent danger that threatens the island of Zenith. Despite being a powerful deity, Aetherion recognizes the need for mortal aid and bestows upon the players a portion of their divine power, granting them the ability to fight against the coming evil.
 
-
-
 ### Enemies
 
-_**Water Zone:**_
-* **Name:** Slime Frog
+_**Water Dungeon:**_
+
+* **Name:** Slime frog
 * **Description:** A large, aquatic slime creature with the appearance of a frog.
-* **Encounter:** This enemy can be found in the Water Zone.
-* **Skills:** Tongue Strike (Physical), Bubble Burst (Special)
+* **Encounter:** This enemy can be found in the lake dungeon.
+* **Skills:** Tongue attack, Bubble Burst.
 
-![Frog](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog.png)
+![Slime frog](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Slime_frog.PNG)
 
-* **Name:** Water Lily Fish
+* **Name:** Water Lily fish
 * **Description:** A medium-sized fish that uses the water lily on its head to camouflage and surprise its prey.
-* **Encounter:** An enemy found in the water zone.
-* **Skills:** Bite (Physical), Tail Whip (Physical)
+* **Encounter:** This enemy can be found in the lake dungeon.
+* **Skills:** Bite, Tail whipping.
 
 
 
 * **Name:** Naiadon, Goddess of Waterfalls and Cascades
 * **Description:** A giant mermaid-like entity with shimmering blue scales and long flowing hair made of cascading water.
-* **Encounter:** Boss battle in the water zone.
-* **Skills:** Trident Strike (Physical, single target), Tidal Wave (Special, multiple targets), Healing Water (Support, single target), Ice Blast (Special, single target)
+* **Encounter:** Boss fight in the lake dungeon.
+* **Skills:** Trident strike, Tidal wave, Ice Blast, Mystic water.
 
-![boss_sirena](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/boss_sirena.jpg)
+![Naiadon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Naiadon.jpg)
 
-_**Forest Zone:**_
+_**Forest Dungeon:**_
 
 * **Name:** Dead leaf mantis
 * **Description:** A large mantis that is camouflaged as a dead leaf.
-* **Encounter:** Enemy in the forest zone.
-* **Skills:** Cut with sharp claws(Physical), Poison bite(Physical)
+* **Encounter:** This enemy can be found in the forest dungeon.
+* **Skills:** Claw cut, Poison bite.
 
-![mantis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/mantis.jpg)
+![Dead leaf mantis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Dead_leaf_mantis.jpg)
 
-* **Name:** Mutant Plant
+* **Name:** Mutant plant
 * **Description:** A plant that has been mutated due to corruption, growing abnormally large and with unusual features.
-* **Encounter:** Enemy in the forest zone.
-* **Skills:** Spore release (Special), Vine whip (Physical)
+* **Encounter:** This enemy can be found in the forest dungeon.
+* **Skills:** Spore, Vine whip.
 
 
 
 * **Name:** Dryadon, God of Trees and Plants
 * **Description:** A towering entity with tribal clothing and a mask resembling a gnarled tree. The god emanates a mysterious aura, suggesting a deep connection to the natural world.
-* **Encounter:** Boss fight in the forest zone.
-* **Skills:** Dryadon possesses the ability to enhance its power, increasing damage output with a Power Up skill. In combat, the god wields a long polearm to deliver devastating physical attacks. Additionally, Dryadon has access to Dark and Poison spells, inflicting negative status effects on opponents.
+* **Encounter:** Boss fight in the forest dungeon.
+* **Skills:** Polearm attack, Dark spell, Poison sting, Tribal dance.
 
-![Forest boss](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/IMG_0222.PNG)
+![Dryadon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Dryadon.PNG)
 
-_**Cave Zone:**_
+_**Cave Dungeon:**_
 
 * **Name:** Pixie
 * **Description:** A unique type of pixie with iridescent skin, imbued with ancient magic.
-* **Encounter:** Enemy in the cave zone.
-* **Skills:** Scratch (Physical), Magic spell (Special)
+* **Encounter:** This enemy can be found in the cave dungeon.
+* **Skills:** Scratch, Magic spell.
 
-![Duendecillo](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo.jpg)
+![Pixie](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Pixie.jpg)
 
 * **Name:** Spectrum
 * **Description:** A swirling, blue-hued mass that represents the corrupted souls of the dead.
-* **Encounter:** Enemy in the cave zone.
-* **Skills:** Corruption beam (Special), Soul drain (Special), Aura blast (Special)
+* **Encounter:** This enemy can be found in the cave dungeon.
+* **Skills:** Soul drain, Wildfire.
 
 
 
 * **Name:** Gashadokuro, God of Decayed Bones.
 * **Description:** A giant skeleton, looming over its opponents.
-* **Encounter:** Enemy boss in the cave zone.
-* **Skills:** Endurance (Defense Up), Bone-crushing punch (Physical), Bonemerang (Physical, Multiple Targets), Hellfire (Special)
+* **Encounter:** Boss fight in the cave dungeon.
+* **Skills:** Bone punch, Bonemerang, Hellfire, Endurance.
 
-![Boss_Esqueleto](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Boss_Esqueleto.png)
+![Gashadokuro](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Gashadokuro.png)
 
 ## Items
 ### Consumables
@@ -421,11 +429,11 @@ These items can be bought at the town stores and are used during combat:
 
 ### Weapons
 
-| **Weapons** | **Description** |
+| **Weapons** | **Character** |
 | ----------- | ----------- |
-| Sword | Melee damage |
-| Bow | Ranged damage |
-| Staff | Magic damage |
+| Sword | Laurea |
+| Catalyst | Lapis |
+| Bow | Lucca |
 
 ### Equipment
 
