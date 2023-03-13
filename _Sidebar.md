@@ -37,6 +37,7 @@
 *  [Technical Guidelines](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#technical-guidelines)
 *  [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
 *  [Useful Links](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#useful-links)
+
 [6. Audio Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
 
 [7. QA Workflow](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow)
