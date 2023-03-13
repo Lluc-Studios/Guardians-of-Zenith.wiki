@@ -162,7 +162,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 **_Controller:_**
 
-![Controller controls](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Controls/Controller%20controls.png)
+![Controller controlss](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Controls/Controller%20controlss.png)
 
 ### Save & Load
 You will can save the game from any point on the map. It will not be possible to save the game in a combat. You will be able to load the game from the title screen.
