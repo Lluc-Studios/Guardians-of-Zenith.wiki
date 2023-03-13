@@ -21,10 +21,10 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 ### Nelis
 - Concept art
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_Cascada.jpg" width="500" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_Cascada.jpg" width="400" >
 
 - Sprites
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_pixel.png" width="500" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_pixel.png" width="400" >
 
 - Color palette
 - Description / posing / weapon / integration to game
@@ -32,7 +32,7 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 ### Briar
 - Concept art
 - Sprites
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Briar_pixel.png" width="500" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Briar_pixel.png" width="400" >
 
 - Color palette
 - Description / posing / weapon / integration to game
@@ -43,7 +43,7 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 ![NPC_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/NPC_concept%20art_1.png)
 
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Slimes_concept%20art.png" width="500" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Slimes_concept%20art.png" width="400" >
 
 - Sprites
 
@@ -57,9 +57,9 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 - Concept art
 
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mantis_enemy.jpg" width="500" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mantis_enemy.jpg" width="400" >
 
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG" width="500" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG" width="400" >
 
 - Sprites
 
@@ -71,7 +71,7 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 - Concept art
 
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_enemy.png" width="500" > <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg" width="500" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_enemy.png" width="400" > <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg" width="400" >
 
 - Sprites
 
@@ -83,9 +83,9 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 - Concept art
 
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo_enemy.jpg" width="500" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo_enemy.jpg" width="400" >
 
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_boss.png" width="500" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_boss.png" width="400" >
 
 - Sprites
 
@@ -159,4 +159,3 @@ https://www.youtube.com/watch?v=-M8zu5ErS3c
 **template 2:** [templateartbible2](https://www.artstation.com/artwork/nYmGZ9)
 
 **template (characters):** [templatecharacters](https://chilemonos.cl/tesinas/PROCESO%20DE%20CREACION%20DE%20UNA%20BIBLIA%20DE%20ARTE%20PARA%20PROYECTOS%20DE%20ANIMACION%202D.pdf)
-
