@@ -278,7 +278,7 @@ The Water Dungeon starts with you spawning in a lake with a waterfall before ent
 
 The Forest Dungeon takes place in an outdoor labyrinth, where you'll encounter enemies, loot, and colored statues that you'll need to solve the puzzle. When you solve the puzzle, the boss room will unlock, and you'll be able to fight the boss and get the second Monolith fragment.
 
-The Cave Dungeon:
+The Cave Dungeon: This is the final dungeon of the game. There are 3 puzzles that you have to solve to get to the boss room. In between this puzzles there are some rooms where you can find loot and enemies. Once you solved the last puzzle you will be able to fight with the boss, defeat him and you will get the last monolith fragment.
 
 Once you've completed all three dungeons and obtained all the Monolith fragments, you can unlock the final boss fight. By placing each fragment in its respective Monolith, a portal will open in the Monolith Temple, allowing you to enter and start the final battle against Abaddon, the God of Destruction and of The Void.
 
