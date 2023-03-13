@@ -428,6 +428,21 @@ _**Cave Dungeon:**_
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Gashadokuro.png" width="750" height="500">
 
+### Characters & Enemies Stats
+An excel document has been created to introduce the stats of all the characters and enemies. This information will be edited to ensure a correct balance of the game.
+
+Characters have HP, MP, Attack, Defense and Speed stats. Each character's stat (except speed) scales differently. These stats are then multiplied by equal constants for all characters. All the abilities of the characters are also described.
+
+![Character stats](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Stats/Character.PNG)
+
+Enemies have HP, Attack, Defense and Speed stats, their specified, experience drop, weaknesses and resistances, and their abilities.
+
+![Enemies stats](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Stats/Enemies.PNG)
+
+In a separate miscellaneous section, certain things are specified, such as level x experience scaling among other things.
+
+![Level x Exp](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Stats/LevelExp.PNG)
+
 ## Items
 ### Weapons
 | **Weapons** | **Character** | **Stats** | **Obtaining method** |
