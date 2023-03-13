@@ -15,17 +15,17 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 ### Playable characters
 
-#### Enma
+#### Laurea (Warrior)
 - Concept art
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Enma_Prota.JPG" width="400" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea_Prota.JPG" width="400" >
 
 - Sprites
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Enma_pixel.png" width="400" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea_pixel.png" width="400" >
 
 - Color palette
 - Description / posing / weapon / integration to game
 
-#### Nelis
+#### Nelis (Mage)
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_Cascada.jpg" width="400" >
 
@@ -35,10 +35,10 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 - Color palette
 - Description / posing / weapon / integration to game
 
-#### Briar
+#### Lucca (Ranged Rogue)
 - Concept art
 - Sprites
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Briar_pixel.png" width="400" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lucca_pixel.png" width="400" >
 
 - Color palette
 - Description / posing / weapon / integration to game
