@@ -1,9 +1,9 @@
 ## Index
 
-* [Introduction](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
-  *  [Technical Sheet](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#technical-sheet)
-  *  [Summary](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#summary)
-  *  [Game Pillars](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#game-pillars)
+* [Artstyle](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#artstyle)
+* [Worldl Sheet](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#world)
+* [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#characters)
+  *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)
 
 ## Artstyle
 
