@@ -56,9 +56,9 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 - Concept art
 
-![Mantis_enemy_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mantis_enemy.jpg)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mantis_enemy.jpg" width="500" >
 
-![Maskara_boss_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG" width="500" >
 
 - Sprites
 
@@ -70,9 +70,8 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 - Concept art
 
-![Frog_enemy_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_enemy.png)
-
-![Sirena_boss_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_enemy.png" width="500" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg" width="500" >
 
 - Sprites
 
