@@ -5,8 +5,8 @@
 * [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#characters)
   *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)
        *  [Laurea (warrior)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#laurea-warrior)
-       *  [Laurea (warrior)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#laurea-warrior)
-       *  [Laurea (warrior)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#laurea-warrior)
+       *  [Lapis (Mage)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lapis-mage)
+       *  [Lucca (Ranged Rogue)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lucca-ranged-rogue)
 
 ## Artstyle
 
