@@ -7,12 +7,27 @@
 
 ## Playable characters
 
+### Enma
 - Concept art
-
+![Enma prota_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Enma_Prota.JPG)
 - Sprites
-
+![Enma prota_pixel](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Enma_pixel.png)
 - Color palette
+- Description / posing / weapon / integration to game
 
+### Nelis
+- Concept art
+![Nelis cascada_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_Cascada.jpg)
+- Sprites
+![Nelis cascada_pixel](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Nelis_pixel.png)
+- Color palette
+- Description / posing / weapon / integration to game
+
+### Briar
+- Concept art
+- Sprites
+![Briar_pixel](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Briar_pixel.png)
+- Color palette
 - Description / posing / weapon / integration to game
 
 ## Non playable characters
