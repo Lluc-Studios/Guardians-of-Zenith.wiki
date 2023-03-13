@@ -5,4 +5,7 @@
 ### Alpha
 ### Gold
 ## Meetings
-Every Monday evening there will be a Sprint Meeting where we will organise with all departments which tasks can be completed for the next sprint. Also a task will be reorganised in case it could not be completed in the previous sprint. 
+### Sprint Meetings
+Every Monday evening there will be a Sprint Meeting where we will : 
+* Organise with all departments which tasks can be completed for the next sprint. 
+* Reorganise any tasks that could not be completed for the previous sprint.
