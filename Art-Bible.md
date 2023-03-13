@@ -20,7 +20,6 @@
 - Concept art
 
 ![NPC_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/NPC_concept%20art.png)
-
 ![Slimes_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Slimes_concept%20art.png)
 
 - Sprites
