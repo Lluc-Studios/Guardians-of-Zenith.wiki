@@ -1,7 +1,7 @@
 ## Index
 
 * [Artstyle](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#artstyle)
-* [Worldl Sheet](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#world)
+* [World](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#world)
 * [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#characters)
   *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)
        *  [Laurea (warrior)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#laurea-warrior)
@@ -9,7 +9,19 @@
        *  [Lucca (Ranged Rogue)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lucca-ranged-rogue)
   *  [Non playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#non-playable-characters)
   *  [Enemies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#enemies)
+       *  [Forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#forest)
+       *  [Lake](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lake)
+       *  [Cave](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#cave)
+*  [Environment](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#environment)
+       *  [Forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#forest)
+       *  [Lake](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lake)
+       *  [Cave](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#cave)
 *  [Level of detail](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#level-of-detail)
+*  [Camera](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#camera)
+*  [Palette](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#palette)
+*  [Technical Guidelines](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#technical-guidelines)
+*  [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
+*  [Useful Links](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#useful-links)
 
 
 ## Artstyle
