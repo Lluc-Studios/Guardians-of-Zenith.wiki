@@ -2,6 +2,7 @@
 
 [1. GDD (Game Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document))
 - [Introduction](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
+- [Narrative](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#narrative-script)
 - [Gameplay, features & mechanics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#gameplay-features--mechanics)
 - [Levels](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#levels)
 - [Game progress (Game flow)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#game-progress-game-flow)
