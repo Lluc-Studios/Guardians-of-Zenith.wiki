@@ -49,22 +49,22 @@ final boss - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3
 Team of the main characters: 
 hola
 
-### NPCs:
+## NPCs:
 [NPC_1](https://drive.google.com/file/d/1uimV8tNMBo-WXmTzRLknz35rWGOAyeSl/view?usp=share_link)
 
-### Enemies:
+## Enemies:
 https://pixabay.com/es/sound-effects/monster-roar-6985/ 
 
-### Bosses:
+## Bosses:
 [Boss_Roar](https://drive.google.com/file/d/1qWMl3Jd2RSAcrGJsglpTeNXjhlNfLaXe/view?usp=share_link)
 
-## Sound Effects
+# Sound Effects
 
-Ambiance:
+### Ambiance:
 
 Waterfall - [Waterfall](https://drive.google.com/file/d/1-VD_DNe1z9_KbixAL-xVa42eMnMTV7Rd/view?usp=share_link)
 
-Produced by actions: 
+### Produced by actions: 
 
 Puzzle lever - [Lever](https://drive.google.com/file/d/1ae4pz4Sofn7vo_DHahry6THED1PzFI_1/view?usp=share_link)
 
@@ -103,6 +103,7 @@ Credits - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJI
 
 Exit game - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
 
+
 Yes - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
 
 No - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
@@ -129,5 +130,7 @@ For the soundtrack, all of the ambiance music will be stored in OGG format while
 # Audio Bible references
 
 https://github.com/cumus/Juicy_Code-Square_Up/wiki/3.-Audio-Bible
+
 https://github.com/BarcinoLechiguino/Project_F/blob/master/docs/AudioBible.md
+
 https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible
