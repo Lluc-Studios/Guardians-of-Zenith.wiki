@@ -3,7 +3,7 @@
 
 **Image test**
 
-![](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Home/Environment_concept%20art.png)
+![Monoliths](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Monoliths.png)
 
 # Description
 
