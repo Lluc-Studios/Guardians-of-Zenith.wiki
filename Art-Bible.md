@@ -12,8 +12,10 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 ### Enma
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Enma_Prota.JPG" width="500" >
+
 - Sprites
-![Enma prota_pixel](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Enma_pixel.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Enma_pixel.png" width="500" >
+
 - Color palette
 - Description / posing / weapon / integration to game
 
