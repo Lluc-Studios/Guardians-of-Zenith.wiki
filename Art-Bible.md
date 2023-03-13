@@ -9,7 +9,7 @@
        *  [Lucca (Ranged Rogue)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lucca-ranged-rogue)
   *  [Non playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#non-playable-characters)
   *  [Enemies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#enemies)
-  *  [Level of detail](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#level-of-detail)
+*  [Level of detail](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#level-of-detail)
 
 
 ## Artstyle
