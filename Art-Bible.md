@@ -31,11 +31,35 @@
 
 ## Enemies
 
+### Forest
+
 - Concept art
 
-Frogs
+![Mantis](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/mantis.jpg)
+
+- Sprites
+
+- Color palette
+
+- Description
+
+### Lake
+
+- Concept art
 
 ![Frog_concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog.png)
+
+- Sprites
+
+- Color palette
+
+- Description
+
+### Cave
+
+- Concept art
+
+![Duendecillo](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo.jpg)
 
 - Sprites
 
