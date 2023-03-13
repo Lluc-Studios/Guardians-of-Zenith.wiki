@@ -123,7 +123,6 @@ Once the player encounters an enemy, the battle will start.
 
 * Limit of turns to be able to pass the fights.
 
-
 ### Missions & Achievements
 
 **_Main Quest:_**
@@ -146,7 +145,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 * Rewards: 3 MP and 3 healing potions + XP.
 
 **Mission 2:**
-* George, the town leader, seeks your assistance in finding his late wife's lost necklace. He believes it may be in the cave.
+* George, the town leader, seeks your assistance in finding his late wife's lost necklace. He believes it may be in the lake.
 * Objective: Talk to George, find the necklace while exploring, return to George.
 * Rewards: 3 Strength and 3 Defense elixirs + Magic ring + XP.
 
@@ -154,6 +153,11 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 * Tobias, the librarian, tells you that on a research trip, he lost the manuscripts explaining the origin of the island. He asks you to search the entire island and find the 4 manuscripts in order to transcribe them and create a book that adequately explains the entire origin of the island.
 * Objective: Talk to Tobias, find the 4 manuscripts, return to Tobias.
 * Rewards: Zenith History book + 3 Revive + XP.
+
+**Mission 4:**
+* In a conversation with Sera, she tells you about a rare ancient ore that can be found in the cave. He says that if you manage to find this ore, he would try to create a weapon to help you in battle.
+* Objective: Find the ancient ore, talk to Sera with ancient ore in your bag.
+* Rewards: Hope Sword + XP.
 
 ### Controls
 
@@ -438,7 +442,7 @@ _**Cave Dungeon:**_
 | Royal Sword | Laurea | +80 Attack | Buy at smithing shop |
 | Celestial Atlas | Lapis | +80 Attack | Buy at smithing shop |
 | Celestial Bow | Lucca | +80 Attack | Buy at smithing shop |
-| Hope Sword | Laurea | +100 Attack | History |
+| Hope Sword | Laurea | +100 Attack | Mission |
 
 ### Artifacts
 | **Artifact** | **Stats** | **Obtaining method** |
