@@ -62,6 +62,8 @@ The island called Zenith is an island that floats in the air, above the clouds. 
 
 One day, an inhabitant of the island called Laurea, who is the descendant of the ancient hero, visits the statue of her ancestor. At that moment, she feels someone trying to communicate with her, hearing a voice in her head. It was Aetherion, the protector of the island, who can communicate with her because she has the hero's blood. Aetherion tells her that the island is in danger. An evil deity called Abaddon, God of destruction and the void of death, is trying to take away its powers, corrupting its children and then going after it to obtain all its power and take over the island. Aetherion gives her some of its strength to protect the island. After that, they lose communication, and the light of the three monoliths begins to fade. Here begins the adventure to protect the island of Zenith.
 
+![Monoliths](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Monoliths.png)
+
 Laurea, accompanied by the friends she will make along the way, must go through each area of ​​the island where the 3 gods live to defeat them and prevent the corruption from spreading and cure the monoliths. After this, Laurea must face Abaddon and save Aetherion and the island.
 
 ## Gameplay, features & mechanics
@@ -280,6 +282,7 @@ When the boss fight ends, the game will be completed, and the credits will appea
 
 * **Name:** Laurea
 * **Description:** A human with long blonde hair and lime golden eyes. Laurea is a skilled warrior on a quest to defeat the three dungeon minibosses and free the ancient god.
+* **Character motivation:** Laurea's motivation is to defeat Abaddon to bring peace back to Zenith.
 * **Skills:** Laurea can deliver devastating melee attacks and a sweeping strike that targets multiple enemies. Her shield provides valuable support by allowing her to cover and defend herself and her allies. After obtaining the power of the ancient god, she also gains the ability to perform a powerful magic attack.
 * **Weapons:** Sword.
 
