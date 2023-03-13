@@ -3,7 +3,8 @@
 * [Artstyle](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#artstyle)
 * [Worldl Sheet](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#world)
 * [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#characters)
-  *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)
+  *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)ç
+       *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)
 
 ## Artstyle
 
