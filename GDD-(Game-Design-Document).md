@@ -367,12 +367,12 @@ _**Lake Dungeon:**_
 
 ![Slime frog](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Slime_frog.PNG)
 
-* **Name:** Water Lily fish
+* **Name:** Water lily fish
 * **Description:** A medium-sized fish that uses the water lily on its head to camouflage and surprise its prey.
 * **Encounter:** This enemy can be found in the lake dungeon.
 * **Skills:** Bite, Tail whipping.
 
-
+![Water lily fish](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Water_lily_fish.PNG)
 
 * **Name:** Naiadon, Goddess of Waterfalls and Cascades
 * **Description:** A giant mermaid-like entity with shimmering blue scales and long flowing hair made of cascading water.
@@ -389,7 +389,6 @@ _**Forest Dungeon:**_
 * **Skills:** Claw cut, Poison bite.
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Dead_leaf_mantis.jpg" width="250" height="375">
-
 
 * **Name:** Mutant plant
 * **Description:** A plant that has been mutated due to corruption, growing abnormally large and with unusual features.
