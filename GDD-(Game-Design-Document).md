@@ -26,9 +26,10 @@
   *  [NPCS](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#npcs)
   *  [Enemies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 * [Items](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#items)
-  *  [Consumables](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#consumables)
   *  [Weapons](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#weapons)
-  *  [Equipment](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#equipment)
+  *  [Artifacts](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#artifacts)
+  *  [Consumables](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#consumables)
+  *  [Key Items](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#key-items)
 
 ## Introduction 
 
@@ -60,7 +61,7 @@ The island called Zenith is an island that floats in the air, above the clouds. 
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Zenith.jpg" width="424" height="684">
 
-One day, an inhabitant of the island called Laurea, who is the descendant of the ancient hero, visits the statue of her ancestor. At that moment, she feels someone trying to communicate with her, hearing a voice in her head. It was Aetherion, the protector of the island, who can communicate with her because she has the hero's blood. Aetherion tells her that the island is in danger. An evil deity called Abaddon, God of destruction and the void of death, is trying to take away its powers, corrupting its children and then going after it to obtain all its power and take over the island. Aetherion gives her some of its strength to protect the island. After that, they lose communication, and the light of the three monoliths begins to fade. Here begins the adventure to protect the island of Zenith.
+One day, an inhabitant of the island called Laurea, who is the descendant of the ancient hero, visits the statue of her ancestor. At that moment, she feels someone trying to communicate with her, hearing a voice in her head. It was Aetherion, the protector of the island, who can communicate with her because she has the hero's blood. Aetherion tells her that the island is in danger. An evil deity called Abaddon, God of destruction and the void of death, is trying to take away its powers, corrupting its children and then going after it to obtain all its power and take over the island. Aetherion gives her some of its ancient power to protect the island. After that, they lose communication, and the light of the three monoliths begins to fade. Here begins the adventure to protect the island of Zenith.
 
 ![Monoliths](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Monoliths.png)
 
@@ -99,7 +100,7 @@ Once the player encounters an enemy, the battle will start.
 * Each enemy has a weakness and a resistance depending on the color of its name. This type is also represented as a form Sword = Orange Square, Bow = Green Triangle, Magic = Purple Circle.
 
 <p align="center">
-  <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Gameplay%20%26%20mechanics/weapontype.png">
+  <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Gameplay%20%26%20mechanics/type.png">
 </p>
 
 * The weaknesses and resistances affect the damage characters inflict on enemies. (x2 damage with favorable weapon, x1 with neutral weapon, and x0.5 damage with unfavorable weapon). 
@@ -146,7 +147,7 @@ Once the player completes all three dungeons, they will have access to Abaddon's
 
 **Mission 2:**
 * George, the town leader, seeks your assistance in finding his late wife's lost necklace. He believes it may be in the cave.
-* Objective: Talk to George, find the necklace in the cave, return to George.
+* Objective: Talk to George, find the necklace while exploring, return to George.
 * Rewards: 3 Strength and 3 Defense elixirs + Magic ring + XP.
 
 **Mission 3:**
@@ -192,19 +193,19 @@ You will can save the game from any point on the map. It will not be possible to
 
 ![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Tavern.png)
 
-### Smithing Shop
+### Smithing shop
 
 * **Name:** Smithing shop
-* **Encounter:** The smithing shop is run by Sera, who sells weapons, armor, and accessories.
+* **Encounter:** The smithing shop is run by Sera, who sells weapons, armor, and artifacts.
 * **Characters:** Sera, the smither.
 * **Items:** Sera sells a variety of items, including weapons and artifacts.
 * **Music and sound FX:** The shop features thematic music and sound effects for opening doors, talking to NPCs, and purchasing items.
 
-**Smithing Shop:**
+**Smithing shop:**
 
 ![Smithing shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Smithing%20shop.png)
 
-### Lake Dungeon
+### Lake dungeon
 
 * **Name:** Lake dungeon
 * **Encounter:** In this dungeon, there will be three rooms. The first room will have a small puzzle and a fight with some enemies to rescue Lapis. In the second room, there will be a similar puzzle to the first room, but it will be harder and there will be more fights. In the middle of the second and third room, there will be a resting area with a small chest. The third room will have a battle with the boss of the dungeon.
@@ -227,7 +228,7 @@ You will can save the game from any point on the map. It will not be possible to
 
 ![1st room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/1st%20room%20lake%20dungeon.png)
 
-### Forest Dungeon
+### Forest dungeon
 
 * **Name:** Forest dungeon
 * **Encounter:** This dungeon consists of two rooms. The first room features a labyrinth puzzle, and between the first and second rooms, there is a small resting area with a chest. The second room features the boss.
@@ -250,7 +251,7 @@ You will can save the game from any point on the map. It will not be possible to
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20first%20room.png" width="750" height="750">
 
-### Cave Dungeon
+### Cave dungeon
 
 * **Name:** Cave dungeon
 * **Encounter:** This dungeon consists of two rooms. The first room features a puzzle and fights with enemies. Before completing the first room, there is a small resting area with a chest. The second room features the boss.
@@ -321,16 +322,16 @@ When the boss fight ends, the game will be completed, and the credits will appea
 * **Name:** Sera
 * **Description:** The town's skilled blacksmith, known for her hard work and charisma. She offers to assist the protagonist by selling them high-quality armor and weapons at a reasonable price.
 * **Character motivation:** To master the art of crafting and use her skills to help the town thrive.
-* **Encounter:** Sera is first encountered in the town at the beginning of the adventure.
+* **Encounter:** Sera is encountered in the smithing shop since the beginning of the adventure.
 
 ![Sera](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Sera.png)
 
 * **Name:** Bill
 * **Description:** He is the bartender of the town, known for his infectious optimism and cheerful demeanor. He provides the players with essential consumables such as potions and food for their adventures.
 * **Character motivation:** To spread joy and happiness among the people of the town. He is dedicated to his craft and always ready to assist the players by selling them the necessary consumables.
-* **Encounter:** You meet Bill at the beginning of your adventure when you arrive in town.
+* **Encounter:** Bill is encountered in the tavern since the beginning of the adventure.
 
-![Tavern guy](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Bill.png)
+![Bill](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Bill.png)
 
 * **Name:** Timmy
 * **Description:** An energetic child who loves to play and make jokes. He can often be found in the forest, searching for bugs and other creatures.
@@ -425,35 +426,52 @@ _**Cave Dungeon:**_
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Gashadokuro.png" width="750" height="500">
 
 ## Items
-### Consumables
-
-These items can be bought at the town stores and are used during combat:
-
-| **Item** | **Description** |
-| ----------- | ----------- |
-| Healing potions | Restore character health |
-| Mana potions | Restore character magical energy |
-| Antidotes | Cure poisoning |
-| Anti-freeze | Cure freezing |
-| Anti-paralyzer | Cure paralysis |
-| Strength elixirs | Temporarily increase character strength |
-| Defense elixirs | Temporarily increase character defense |
-| Agility elixirs | Temporarily increase character agility |
-| Food | Restores character health and mana |
-| Revive | Revives and restores 10% of character health |
-
 ### Weapons
+| **Weapons** | **Character** | **Stats** | **Obtaining method** |
+| ----------- | ----------- | ----------- | ----------- |
+| Silver Sword | Laurea | +20 Attack | Default |
+| Water Catalyst | Lapis | +20 Attack | Default |
+| Hunter Bow | Lucca | +20 Attack | Default |
+| Dark Sword | Laurea | +50 Attack | Buy at smithing shop |
+| Sapphire Orb | Lapis | +50 Attack | Buy at smithing shop |
+| Curve Bow | Lucca | +50 Attack | Buy at smithing shop |
+| Royal Sword | Laurea | +80 Attack | Buy at smithing shop |
+| Celestial Atlas | Lapis | +80 Attack | Buy at smithing shop |
+| Celestial Bow | Lucca | +80 Attack | Buy at smithing shop |
+| Hope Sword | Laurea | +100 Attack | History |
 
-| **Weapons** | **Character** |
-| ----------- | ----------- |
-| Sword | Laurea |
-| Catalyst | Lapis |
-| Bow | Lucca |
+### Artifacts
+| **Artifact** | **Stats** | **Obtaining method** |
+| ----------- | ----------- | ----------- |
+| Bronze Helmet | +20 HP | Buy at smithing shop |
+| Bronze Ring | +20 MP | Buy at smithing shop |
+| Bronze Armor | +20 Defense | Buy at smithing shop |
+| Silver Helmet | +40 HP | Buy at smithing shop |
+| Silver Ring | +40 MP | Buy at smithing shop |
+| Silver Armor | +40 Defense | Buy at smithing shop |
+| Gold Helmet | +60 HP | Buy at smithing shop |
+| Gold Ring | +60 MP | Buy at smithing shop |
+| Gold Armor | +60 Defense | Buy at smithing shop |
 
-### Equipment
+### Consumables
+| **Item** | **Description** | **Obtaining method** |
+| ----------- | ----------- | ----------- |
+| Healing potions | Restore character HP | Buy at tavern |
+| Mana potions | Restore character MP | Buy at tavern |
+| Antidote | Cure poisoning | Buy at tavern |
+| Fire essence | Cure freezing | Buy at tavern |
+| Anti-paralyze | Cure paralysis | Buy at tavern |
+| Strength elixirs | Temporarily increase character attack | Buy at tavern |
+| Defense elixirs | Temporarily increase character defense | Buy at tavern |
+| Agility elixirs | Temporarily increase character speed | Buy at tavern |
+| Food | Restores character HP and MP | Buy at tavern |
+| Phoenix feather | Revives and restores 10% of character health | Exploration |
 
-| **Equipment** | **Description** |
-| ----------- | ----------- |
-| Shield | Covers the damage |
-| Magic ring | Increases magic damage |
-| Quiver | To carry arrows |
+### Key items
+| **Item** | **Description** | **Obtaining method** |
+| ----------- | ----------- | ----------- |
+| Monolith life fragment | Restore a monolith. | Defeating a boss |
+| Old necklace | George's deceased wife's old necklace. | Exploration |
+| Ancient ore | Ancient ore found on your adventure. It could serve to forge something interesting. | Exploration |
+| Manuscripts | Ancient manuscripts that explains bits of the origin of Zenith's history. | Exploration |
+| Zenith history book | Book that explains the history of Zenith. | Received from Tobias after handing over all the manuscripts to him. |
