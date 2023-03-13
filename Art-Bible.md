@@ -19,6 +19,8 @@
 *  [Level of detail](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#level-of-detail)
 *  [Camera](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#camera)
 *  [Palette](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#palette)
+*  [Camera](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#camera)
+*  [Palette](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#palette)
 *  [Technical Guidelines](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#technical-guidelines)
 *  [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
 *  [Useful Links](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#useful-links)
