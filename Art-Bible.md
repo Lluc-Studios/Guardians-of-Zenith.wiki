@@ -118,13 +118,13 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 
 - Description
 
+## Environment
+
 ## Level of detail
 
 ## Camera
 
 ## Palette
-
-## Environment
 
 ## Technical Guidelines
 
