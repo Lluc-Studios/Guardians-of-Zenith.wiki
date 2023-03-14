@@ -16,14 +16,11 @@
   *  [Ambiance](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#ambiance-1)
   *  [Produced by Actions](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#produced-by-actions)
   *  [UI](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#ui)
-  *  [Game Menu](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#game-menu)
+  *  [Main Menu](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#main-menu)
   *  [Dialogue](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#dialogue)
-* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
-* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
-* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
-* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
-* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
-
+* [Implementation (Layers)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#implementation-layers)
+* [Technology](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#technology)
+* [Audio Bible References](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#audio-bible-references)
 
 ## Audio Style
 
@@ -72,15 +69,11 @@ final boss - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3
 
 ### Entities
 
-Team of the main characters: 
-hola
-
 ### NPCs:
 [NPC_1](https://drive.google.com/file/d/1uimV8tNMBo-WXmTzRLknz35rWGOAyeSl/view?usp=share_link)
 
 ### Enemies:
-https://pixabay.com/es/sound-effects/monster-roar-6985/ 
-
+[Enemies_1](https://drive.google.com/file/d/1MWm_l4qo4pTkD_xStnwoJOK7XT51nZEz/view?usp=sharing)
 ### Bosses:
 [Boss_Roar](https://drive.google.com/file/d/1qWMl3Jd2RSAcrGJsglpTeNXjhlNfLaXe/view?usp=share_link)
 
