@@ -126,7 +126,7 @@ No - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/v
 Dialogue is not needed in this first iteration of the game, but when the time comes, the team might work on it. Our first approach to this topic leads to a dialogue system based on the one in Undertale and Animal Crossing, using small fx to form a gibberish language out of random sounds, vocals and other small details.
 
 
-## Implementation
+## Implementation (Layers)
 
 Layer 1: lowest layer, here will be playing all the background music, intro, main screen and game over themes, boss themes, etc. Only ambient music in loop.
 
