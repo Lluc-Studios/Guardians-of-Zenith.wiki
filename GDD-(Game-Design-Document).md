@@ -412,7 +412,7 @@ _**Cave Dungeon:**_
 * **Encounter:** This enemy can be found in the cave dungeon.
 * **Skills:** Scratch, Magic spell.
 
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Pixie.jpg" width="750" height="500">
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Pixie.jpg" height="500">
 
 
 * **Name:** Spectrum
