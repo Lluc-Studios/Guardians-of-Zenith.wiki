@@ -3,6 +3,9 @@
 ![Monoliths](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Monoliths.png)
 
 # Description
+Guardians of Zenith is a RPG project by [Lluc Studios](https://github.com/Lluc-Studios) for the Project II subject for Degree in Videogames Design and Development at [CITM](https://www.citm.upc.edu/) - [UPC](https://www.upc.edu/ca).
+
+Guardians of Zenith happens in one island in the sky called Zenith, protected by a god and his 3 sons, one day is attacked by an evil god, corrupting his sons and defeating the god who protected it. An inhabitant of this island called Laurea, along with her friends, must defeat the corrupted gods and defeat the evil god to bring peace back to their home.
 
 # Team Members
 
