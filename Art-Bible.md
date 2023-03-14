@@ -115,13 +115,21 @@ _Skylanders: Swap Force (Woodburrow)_
 
 ## Environment
 
+**Concept Art**
+
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Monoliths.png" width="400" >
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Zenith.jpg" height="400" >
 
 ## Level of detail
 
+Taking into consideration the resources and time our project has we have cosi
+
 ## Camera
+
+We used a very common camera style in RPG games, a 2D top dawn perspective similar to Pokémon, mantling the player in the center of the screen while exploring the world
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Camera_img_1.jpg" height="200" >
 
 ## Technical Guidelines
 
