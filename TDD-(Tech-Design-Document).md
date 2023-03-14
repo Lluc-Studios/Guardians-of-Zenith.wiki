@@ -80,17 +80,37 @@ At the tavern, players can speak with the bartender, Bill, to purchase food and 
 
 To enter the dungeon, players must first locate three rocks and find a way to cross the river. Once across, they will encounter two enemies that must be defeated in order to rescue Lapis and add her to the player's team.
 
-### Dungeon 2
-
 ![2n room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/2n%20room%20lake%20dungeon.png)
 
 In the following room, players must explore and defeat three enemies. To unlock the next room, players must locate rocks and place them on three pressure plates. At the end of the room, players will find a chest containing a special ring.
 
-### Dungeon 3
-
 ![Boss room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/Boss%20room%20lake%20dungeon.png)
 
 In the last room of the dungeon there is the first boss, Naiadon.
+
+### Dungeon 2
+
+![Forest dungeon first room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20first%20room.png)
+
+The initial room of the dungeon is a labyrinth. Players must touch three towers, represented as rhombi, in the correct order (red, yellow, and blue) to unlock the next room. The labyrinth also features four enemies that players must defeat.
+
+![Restroom forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Restroom%20forest.png)
+
+The second room will contain a chest with a great bow.
+
+![Forest dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20boss%20room.png)
+
+The third and last room is the place for the fight with the boss of the area.
+
+### Dungeon 3
+
+![Cave dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon.png)
+
+The opening room of this area features a puzzle consisting of three icy paths that only allow movement in one direction until the player encounters an obstacle or a wall. This room also contains three enemies and, at the end, a chest containing a sword.
+
+![Cave dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon%20boss%20room.png)
+
+The next room is the boss fight of the area. 
 
 ## Coding rules
 ## Mechanics
