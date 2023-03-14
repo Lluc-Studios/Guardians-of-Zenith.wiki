@@ -1,6 +1,7 @@
 ## [Home](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
 [1. GDD (Game Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document))
+
 - [Introduction](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
 - [Narrative Script](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#narrative-script)
 - [Gameplay, features & mechanics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#gameplay-features--mechanics)
@@ -28,6 +29,7 @@
 [4. GUI Design Document](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document)
 
 [5. Art Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible)
+
 * [Artstyle](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#artstyle)
 * [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
 * [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#characters)
