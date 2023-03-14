@@ -58,18 +58,14 @@ _Skylanders: Swap Force (Woodburrow)_
 - Sprites
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis_pixel.png" width="400" >
 
-- Details
-
-[Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
+- Details: [Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
 
 #### Lucca (Ranged Rogue)
 - Concept art
 - Sprites
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lucca_pixel.png" width="400" >
 
-- Details
-
-[Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
+- Details: [Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
 
 ### Non playable characters
 
@@ -79,9 +75,7 @@ _Skylanders: Swap Force (Woodburrow)_
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Slimes_concept%20art.png" width="400" >
 
-- Details
-
-[NPC GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#npcs)
+- Details: [NPC GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#npcs)
 
 ### Enemies
 
@@ -95,9 +89,7 @@ _Skylanders: Swap Force (Woodburrow)_
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG" width="400" >
 
-- Details
-
-[Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
+- Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
 #### Lake
 
@@ -107,9 +99,7 @@ _Skylanders: Swap Force (Woodburrow)_
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_enemy.png" width="400" > 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg" width="400" >
 
-- Details
-
-[Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
+- Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
 #### Cave
 
@@ -121,9 +111,7 @@ _Skylanders: Swap Force (Woodburrow)_
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_boss.png" width="400" >
 
-- Details
-
-[Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
+- Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
 ## Environment
 
