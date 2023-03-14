@@ -58,6 +58,11 @@ Link to the Record of the Meetings [[Click Here]](https://docs.google.com/docume
 
 ![Risk_Contingency_List](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Risk_Contingency_List.PNG)
 ## Budget
+* Based on the average salary of the different jobs held by the members of our group, we have made a budget of 67.775€ for 4 months of work.
+
+![Budget](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Budget.png)
+
+Link to the Budget [[Click Here]](https://docs.google.com/spreadsheets/d/1qwM75NxTarNWLo8WkH-HvnoJySWdcSLsDb8ojx8Zm24/edit?usp=sharing)
 ## Time Deviation
 * It is known that estimating the time it will take to do a task is difficult, and it is almost never fulfilled that the estimated time is equal to the real time of that task. 
 * Therefore, we have made a list of Time deviation in Excel for each Milestone, this will help us to know what percentage of Time Deviation has each task, and it will help us to analyse if we have to improve the organisation or we are doing well.
