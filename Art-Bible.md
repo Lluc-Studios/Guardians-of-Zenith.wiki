@@ -1,6 +1,7 @@
 ## Index
 
 * [Artstyle](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#artstyle)
+* [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
 * [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#characters)
   *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)
        *  [Laurea (warrior)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#laurea-warrior)
@@ -18,13 +19,23 @@
 * [Level of detail](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#level-of-detail)
 * [Camera](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#camera)
 * [Technical Guidelines](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#technical-guidelines)
-* [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
-* [Useful Links](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#useful-links)
 
 
 ## Artstyle
 
 For our 2D RPG video game we have decided to use the common pixel art aesthetic. That not only describes a particular art style, but also limits the sprite's resolution. Being a good choice for a small project, so that we don’t put any extra effort when selecting or creating our assets.
+
+## Moodboard and references
+
+As the game takes places in an island floating through the sky, our main inspirations are The Legend of Zelda: Skyward Sword, and the Skylanders franchise, both of which are games that take place in similar locations, in archipelagos above the clouds.
+
+![The Legend of Zelda: Skyward Sword (Altárea)](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Alt%C3%A1rea.png)
+
+_The Legend of Zelda: Skyward Sword (Altárea)_
+
+![Skylanders: Swap Force (Woodburrow)](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Woodburrow.png)
+
+_Skylanders: Swap Force (Woodburrow)_
 
 ## Characters
 
@@ -136,51 +147,3 @@ Rules of use and production of our art for all of the team.
 
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Program%20Icons/Aseprite_icon.png" width="50" > **Aseprite/Pixel Studio:** creation of pixel art illustrations and animations.
-
-## Moodboard and references
-
-As the game takes places in an island floating through the sky, our main inspirations are The Legend of Zelda: Skyward Sword, and the Skylanders franchise, both of which are games that take place in similar locations, in archipelagos above the clouds.
-
-![The Legend of Zelda: Skyward Sword (Altárea)](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Alt%C3%A1rea.png)
-
-_The Legend of Zelda: Skyward Sword (Altárea)_
-
-![Skylanders: Swap Force (Woodburrow)](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Woodburrow.png)
-
-_Skylanders: Swap Force (Woodburrow)_
-
-## Useful Links
-
-**STARBOUND** → estética colorida y cartoon pero píxeles demasiado pequeños (nos acercaría demasiado a juegos como Terraria o Stardew Valley y traería un nivel de detalle y trabajo que no requiere nuestro proyecto)
-
-- ideas enemigos Starbound: https://www.youtube.com/watch?v=GaYpiykDEf8
-
-**HYPER LIGHT DRIFTER** → incluso más detalle que el anterior, una especie de minimalismo con muchos detalles, pero aún así, le podemos sacar ideas para enemigos y sobretodo de cómo podría ser el mundo / los escenarios / la UI
-
-- ideas Hyper Light Drifter: https://www.youtube.com/watch?v=wHesbnGxtns
-
-https://www.youtube.com/watch?v=-M8zu5ErS3c
-
-**EASTWARD** → estilo muy divertido, nos podríamos basar bastante en este!!
-
-- ideas Eastward → https://www.youtube.com/watch?v=TK_9AO7bLG4
-
-**MOONLIGHTER** → muy colorido y estilo más simple, chulo!! UI sencilla y guay
-
-- ideas Moonlighter: https://www.youtube.com/watch?v=pzZF4L2KMyE
-
-**UNDERTALE/DELTARUNE** → enemigos no muy copiables que digamos, fuera del ambiente humorístico de estos juegos no funcionan muy bien… pero podemos pillar inspo de escenarios
-
-- ideas enemigos undertale: https://www.youtube.com/watch?v=fiCSk1WVqao
-
-- ideas enemigos deltarune: https://www.youtube.com/watch?v=v1Y6bo9VkJA
-
-**EARTHBOUND** → justo lo que queremos (creo, vaya)
-
-**Sergio’s presentation**: https://seregero00.github.io/Art_Bible/
-
-**template:** [templateartbible](https://github.com/WillyTrek19/ArtBible/blob/main/templates/ArtBible.pdf)
-
-**template 2:** [templateartbible2](https://www.artstation.com/artwork/nYmGZ9)
-
-**template (characters):** [templatecharacters](https://chilemonos.cl/tesinas/PROCESO%20DE%20CREACION%20DE%20UNA%20BIBLIA%20DE%20ARTE%20PARA%20PROYECTOS%20DE%20ANIMACION%202D.pdf)
