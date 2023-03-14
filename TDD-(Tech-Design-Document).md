@@ -74,9 +74,11 @@ In the town, players can visit several locations, including the smithy, tavern, 
 
 At the smithy, players can speak with the blacksmith, Sera, to purchase weapons, armor, and accessories.
 
+![Smithing shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Smithing%20shop.png)
+
 At the tavern, players can speak with the bartender, Bill, to purchase food and potions.
 
-![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Tavern.png) ![Smithing shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Smithing%20shop.png)
+![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Tavern.png)
 
 ### Dungeon 1
 
