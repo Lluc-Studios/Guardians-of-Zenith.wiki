@@ -73,9 +73,25 @@ At the smithy, players can speak with the blacksmith, Sera, to purchase weapons,
 At the tavern, players can speak with the bartender, Bill, to purchase food and potions.
 
 ![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Tavern.png) ![Smithing shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Smithing%20shop.png)
+
 ### Dungeon 1
+
+![1st room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/1st%20room%20lake%20dungeon.png)
+
+To enter the dungeon, players must first locate three rocks and find a way to cross the river. Once across, they will encounter two enemies that must be defeated in order to rescue Lapis and add her to the player's team.
+
 ### Dungeon 2
+
+![2n room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/2n%20room%20lake%20dungeon.png)
+
+In the following room, players must explore and defeat three enemies. To unlock the next room, players must locate rocks and place them on three pressure plates. At the end of the room, players will find a chest containing a special ring.
+
 ### Dungeon 3
+
+![Boss room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/Boss%20room%20lake%20dungeon.png)
+
+In the last room of the dungeon there is the first boss, Naiadon.
+
 ## Coding rules
 ## Mechanics
 ## Physics
