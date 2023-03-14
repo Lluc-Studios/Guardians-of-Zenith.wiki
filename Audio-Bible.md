@@ -1,6 +1,6 @@
 ## Index
 
-* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
+* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#audio-style)
 * [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
 * [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
   *  [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
