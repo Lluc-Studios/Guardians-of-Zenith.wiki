@@ -113,6 +113,90 @@ The opening room of this area features a puzzle consisting of three icy paths th
 The next room is the boss fight of the area. 
 
 ## Coding rules
+
+**_Naming Convention _**
+
+We will use PascalCase naming convention for classes, functions, structs, and constructors, starting with a capital letter and every subsequent word starting with a capital letter.
+
+Example: 
+Car, UserInterface, DrawMap()
+
+We will avoid using single-letter names or abbreviations, except for commonly known ones like "i" for index in loops.
+
+We will avoid using reserved keywords as names for variables, functions, classes, or other identifiers.
+
+We will use meaningful and descriptive names that accurately represent the purpose of the variable, function, or class.
+
+We will use variable++ to increment the variable by 1 and variable-- to decrement.
+
+We will add whitespace between commas, variables and operations, etc. To improve the readability of the code.
+
+Example: 
+aux = damageSword + power
+AddPlayer(player, id)
+
+We will use plural names for arrays, and singular names for individual items.
+
+Example: players[], player
+
+We will use comments to explain code blocks or add clarifications, but avoid commenting obvious or redundant information.
+
+
+**_Variables_**
+
+**Normal variables**
+
+Example: int name
+
+Compound name variables: Second part starting in Uppercase.
+
+Example: int nameName
+
+**Temporary variables**
+
+Example: int aux   
+
+**Pointers**
+
+Example: int* name = nullptr
+
+**Boolean (with prefix)**
+
+Example: Bool isAttacking
+
+**Constants**
+
+We will use constants for values that do not change, and write them in all uppercase letters with underscores separating words.
+
+Example: MAX_VALUE, PI
+
+**_Conditionals_**
+
+if (exemple== aux)
+{
+ code
+}
+else if (exemple<aux)
+{
+ code
+}
+
+else 
+{
+ code
+}
+
+
+**_Loops_**
+
+We will try not to use the while
+
+for(int i = 0; i < 5; i++)
+{
+ code
+}
+
+
 ## Mechanics
 ## Physics
 ## AI
