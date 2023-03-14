@@ -1,6 +1,6 @@
 ## Index [PUT THE CORRECT LINKS]
 
-* [Workflow](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow)
+* [Workflow](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#workflow)
   *  [Pre-production](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow)
   *  [Alpha and Beta](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow)
 * [Software](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow)
