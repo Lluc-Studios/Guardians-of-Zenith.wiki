@@ -1,7 +1,6 @@
 ## Index
 
 * [Artstyle](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#artstyle)
-* [World](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#world)
 * [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#characters)
   *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)
        *  [Laurea (warrior)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#laurea-warrior)
@@ -16,21 +15,16 @@
   *  [Forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#forest)
   *  [Lake](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lake)
   *  [Cave](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#cave)
-*  [Level of detail](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#level-of-detail)
-*  [Camera](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#camera)
-*  [Palette](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#palette)
-*  [Camera](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#camera)
-*  [Palette](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#palette)
-*  [Technical Guidelines](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#technical-guidelines)
-*  [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
-*  [Useful Links](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#useful-links)
+* [Level of detail](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#level-of-detail)
+* [Camera](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#camera)
+* [Technical Guidelines](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#technical-guidelines)
+* [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
+* [Useful Links](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#useful-links)
 
 
 ## Artstyle
 
 For our 2D RPG video game we have decided to use the common pixel art aesthetic. That not only describes a particular art style, but also limits the sprite's resolution. Being a good choice for a small project, so that we don’t put any extra effort when selecting or creating our assets.
-
-## World
 
 ## Characters
 
@@ -127,8 +121,6 @@ For our 2D RPG video game we have decided to use the common pixel art aesthetic.
 ## Level of detail
 
 ## Camera
-
-## Palette
 
 ## Technical Guidelines
 
