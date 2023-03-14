@@ -8,9 +8,9 @@
        * [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
        * [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
-GUI DESIGN DOCUMENT
+## GUI DESIGN DOCUMENT
 
-Flow diagrams
+### Flow diagrams
 
 As for the menus design, we have chosen to make them similar to other games:
 
@@ -31,10 +31,10 @@ Quit: Leave the game and go back to your computer desktop.
 
 As for the pause menu, it will pop out with a binded key and will include some features from the main menu, like the options button. Furthermore, it will also give you the option of going back to the main menu or going straight back to the desktop.
 
-USER INTERFACE
+## USER INTERFACE
 
 
-Title Menu
+### Title Menu
 
 Title menu counts with 6 buttons, one of them links to our github web and another one exits the game. With the New Game button you can start the game, and  create a save. After that, with the Continue button you can restart your save when you left.
 Finally, there are two buttons to Settings and Credits, which lead to 2 different screens. The credits screen will show the developers of the game.
@@ -42,21 +42,21 @@ Finally, there are two buttons to Settings and Credits, which lead to 2 differen
 
 
 
-Settings Menu
+### Settings Menu
 
 In this screen you can configure the basic options of the game, the game’s volume (music and SFX), toggle Vsync and Fullscreen, and view the game’s controls. At last, a Back button to return to the title screen. 
 
 
 
 
-Pause Menu
+### Pause Menu
 
 This menu is accessed by pressing the ESC key in game and will show similar options to the Title Menu. First, the option to resume the game, then the Settings buttons to change the option in game, and last, the button to return to the title screen and the button to exit the game.
 
 
 
 
-Combat UI
+### Combat UI
 
 When you enter combat, this screen will be displayed. On the left will be the player’s party (green squares) and on the right, the enemies you have to beat (red squares). Under the enemies’ health bar will appear their weakness, so you can know which character will do more damage. 
 
@@ -75,7 +75,7 @@ Inventory action will display the menu of all your items that can be used in the
 
 
 
-Main menu
+### Main menu
 
 This menu is displayed when the player presses a binded key to access it in-game. It’s like some sort of character menu, in which the player can check the current active quests, the inventory and all of the equipment that each of the characters currently have on them. Last but not least, the map can also be checked from this menu.
 
@@ -83,14 +83,14 @@ Also, on the right part of the screen, we can see all of the current characters 
 
 
 
-Quest menu 
+### Quest menu 
 
 In this menu to which you can access from the main menu or ‘‘character menu’’, as previously mentioned, we can see all of the current active quests that the player has. Furthermore, each quest displays its own description in other to help the player know what he has to do to complete that quest.
 
 
 
 
-Inventory menu
+### Inventory menu
 
 This menu shows the player all of the items he possesses and the amount of them to the right of the item names. 
 
@@ -98,7 +98,7 @@ In order to make the inventory navigation much easier for the player, we decided
 
 
 
-Equipment menu
+### Equipment menu
 
 The equipment menu allows the player to select between characters and check/change their equipment. It also includes all of their attributes, current stats state, name and level.
 
