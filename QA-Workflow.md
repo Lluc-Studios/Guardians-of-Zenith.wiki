@@ -50,6 +50,8 @@ The final version: polished, tested and balanced to offer the best experience po
 ## Bug fixing
 
 The bugs we find in QA testing sessions will be reported in Github Issues. The report will include a description of the bug and how to encounter it. Also, the relevance and the difficulty of fixing the bug.
+![Diagrama en blanco](https://user-images.githubusercontent.com/99950000/225114251-b5d7e37a-e33e-49e5-a7f8-f77f5f681a8e.png)
+
 
 ## Process for Quality Testing
 
