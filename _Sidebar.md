@@ -11,6 +11,18 @@
 
 [2. TDD (Tech Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
 
+- [Game Concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#game-concept)
+- [Development Requirements](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#development-requirements)
+- [Schedule](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#schedule)
+- [Technical Goals](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#technical-goals)
+- [Introduction](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
+- [Introduction](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
+- [Introduction](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
+- [Introduction](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
+- [Introduction](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
+- [Introduction](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
+- [Introduction](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#introduction)
+
 [3. Production Plan](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan)
 
 [4. GUI Design Document](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document)
