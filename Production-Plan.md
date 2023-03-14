@@ -59,14 +59,19 @@ Link to the Record of the Meetings [[Click Here]](https://docs.google.com/docume
 
 ## Milestones
 * Due to the fact that we have 4 deliveries, we have found it reasonable to make 4 milestones corresponding to each of the deliveries.
+
 <p align="center">
   <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Milestones.PNG">
 </p>
 
 * In order to be efficient in each milestone, we will use Trello as an auxiliary tool.
+* We have created 4 boards for each Milestone:
 
+![Milestones_Trello](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Milestones_Trello.png)
 
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Example_Trello.png" width="900" height="750">
+* Here is an example of how we have distributed the tasks in trello, assigning the tasks to different members.
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Example_Trello.png" width="700" height="750">
 
 ## Risk & Contingency List
 * Working in a team is not always easy, we know that many problems can arise along the way, that's why we have prepared a Risk & Contingency List, which will help us to foresee most of the possible future problems and how to solve them.
