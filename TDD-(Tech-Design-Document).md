@@ -63,6 +63,16 @@ If there are multiple variants of an asset or variable, a number should be added
 
 ## Levels 
 ### Town 
+
+![Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Village.png)
+
+In the town, players can visit several locations, including the smithy, tavern, and the village leader's house where they can receive quests.
+
+At the smithy, players can speak with the blacksmith, Sera, to purchase weapons, armor, and accessories.
+
+At the tavern, players can speak with the bartender, Bill, to purchase food and potions.
+
+![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Tavern.png) ![Smithing shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Smithing%20shop.png)
 ### Dungeon 1
 ### Dungeon 2
 ### Dungeon 3
