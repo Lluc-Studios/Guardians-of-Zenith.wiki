@@ -130,11 +130,11 @@ Once the player encounters an enemy, the battle will start.
 
 The main quest of the game is to defeat the evil God Abaddon, who will spawn at the monoliths' location after the player restores them. In order to reach Abaddon, the player must first complete the three dungeons on the island.
 
-The first dungeon is the Lake Dungeon, where the player must rescue Lapis from enemies and solve a puzzle to enter the boss room. The boss of the Lake Dungeon is Naiadon, the goddess of waterfalls and cascades.
+The first dungeon is the Lake Dungeon, where the player must rescue Lapis from enemies and solve a puzzle to enter the boss room. The boss of the Lake Dungeon is Naiadon, Goddess of lakes and waterfalls.
 
-The second dungeon is the Forest Dungeon, where the player must solve another puzzle to enter the boss room and defeat Dryadon, the god of trees and plants.
+The second dungeon is the Forest Dungeon, where the player must solve another puzzle to enter the boss room and defeat Dryadon, God of trees and plants.
 
-The third dungeon is the Cave Dungeon, where the player must solve yet another puzzle to enter the boss room and defeat Gashadokuro, the god of decayed bones.
+The third dungeon is the Cave Dungeon, where the player must solve yet another puzzle to enter the boss room and defeat Gashadokuro, God of decayed bones.
 
 Once the player completes all three dungeons, they will have access to Abaddon's location and will face the final boss. Defeating Abaddon will reward the player with game completion.
 
@@ -217,7 +217,7 @@ You will be able to save the game from any point on the map. It won't be possibl
 * **Objectives:** Complete the puzzles, defeat the enemies to rescue Lapis, and defeat the boss. When the player achieves this goal, they will receive a piece of the monolith rock.
 * **Puzzles:** The first puzzle in this dungeon will involve moving rocks to cross the river. The second puzzle will be similar, but the player will have to move three rocks onto pressure plates. However, there will be obstacles on the way to the pressure plates to make it more challenging.
 * **Characters:** The player will encounter Lapis, a girl they must rescue. After being rescued, she will join the player's team.
-* **Enemies:** Water lily fish, Frog slime, Naiadon, God of cascades and waterfalls.
+* **Enemies:** Water lily fish, Frog slime, Naiadon, Goddess of lakes and waterfalls.
 * **Items:** The player will find a ring in the small chest that boosts magic.
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzles and opening the chest, and music for the battles.
 
@@ -262,7 +262,7 @@ You will be able to save the game from any point on the map. It won't be possibl
 * **Encounter:** This dungeon consists of two rooms. The first room features a puzzle and fights with enemies. Before completing the first room, there is a small resting area with a chest. The second room features the boss.
 * **Objectives:** The player must complete the puzzle, defeat the enemies and the boss. Upon completing these objectives, the player will receive a piece of the monolith rock.
 * **Puzzles:** The puzzle in this dungeon involves navigating an cracked ground path. The path only has one way to go, and if the player falls, they will have to fight an enemy and start from the beginning.
-* **Enemies:** Pixie/Evil pixie, Spectrum, Gashadokuro, God of Decayed Bones.
+* **Enemies:** Pixie/Evil pixie, Spectrum, Gashadokuro, God of decayed bones.
 * **Items:** The player will find a sword in the small chest.
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzle and opening the chest, and music for the battles.
 
@@ -375,7 +375,7 @@ _**Lake Dungeon:**_
 
 ![Water lily fish](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Water_lily_fish.PNG)
 
-* **Name:** Naiadon, Goddess of Waterfalls and Cascades
+* **Name:** Naiadon, Goddess of lakes and waterfalls
 * **Description:** A giant mermaid-like entity with shimmering blue scales and long flowing hair made of cascading water.
 * **Encounter:** Boss fight in the lake dungeon.
 * **Skills:** Trident strike, Tidal wave, Ice Blast, Mystic water.
@@ -396,9 +396,9 @@ _**Forest Dungeon:**_
 * **Encounter:** This enemy can be found in the forest dungeon.
 * **Skills:** Spore, Vine whip.
 
+![Mutant plant](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Mutant_plant.png)
 
-
-* **Name:** Dryadon, God of Trees and Plants
+* **Name:** Dryadon, God of trees and plants
 * **Description:** A towering entity with tribal clothing and a mask resembling a gnarled tree. The god emanates a mysterious aura, suggesting a deep connection to the natural world.
 * **Encounter:** Boss fight in the forest dungeon.
 * **Skills:** Polearm attack, Dark spell, Poison sting, Tribal dance.
@@ -422,7 +422,7 @@ _**Cave Dungeon:**_
 
 
 
-* **Name:** Gashadokuro, God of Decayed Bones.
+* **Name:** Gashadokuro, God of decayed bones.
 * **Description:** A giant skeleton, looming over its opponents.
 * **Encounter:** Boss fight in the cave dungeon.
 * **Skills:** Bone punch, Bonemerang, Hellfire, Endurance.
