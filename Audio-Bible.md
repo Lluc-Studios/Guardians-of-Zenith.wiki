@@ -3,9 +3,9 @@
 * [Audio Style](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#audio-style)
 * [Implementation](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#implementation)
 * [Sound Design](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#sound-design)
-  *  [Ambiance](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
-  *  [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
-  *  [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
+  *  [Ambiance](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#ambiance)
+  *  [Interactions](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#interactions)
+  *  [Entities](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#entities)
 * [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
 
 ## Audio Style
