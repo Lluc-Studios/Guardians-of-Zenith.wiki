@@ -47,6 +47,20 @@ The game will include all the essential content to be fun to play at this point.
 - **Gold - June 13th**
 The final version: polished, tested and balanced to offer the best experience possible.
 
+## Bug reporting
+
+### Report structure
+
+- Title of the bug
+- Brief description of the bug
+- How you found the bug
+- Relevance (high / low)
+- Difficulty (high / low)
+
+### Labels
+
+![Captura](https://user-images.githubusercontent.com/99950000/225128002-af3531c1-ae06-4812-a18f-54091069dd7c.PNG | width=100)
+
 ## Bug fixing
 
 The bugs we find in QA testing sessions will be reported in Github Issues. The report will include a description of the bug and how to encounter it. Also, the relevance and the difficulty of fixing the bug.
