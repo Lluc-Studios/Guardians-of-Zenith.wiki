@@ -32,6 +32,21 @@ Although our game may appear simple in certain aspects, the main challenges and 
 Since the game will be released for computers, there should not be any issues regarding the game's performance on players' machines, as it is relatively simple and will not require a powerful computer to run smoothly.
 ## Structure 
 ### Folders organization
+For our folder organization, we will keep it simple. Within the folder that contains all the '.dll's', we will add a folder named 'Assets' that will contain everything needed for the game. The folder structure will look like this:
+* Game	
+** Assets
+*** Audio
+			-Fx
+			-Music
+		-Textures
+			-Characters/Enemies
+			-General assets (Items etc.)
+			-Maps
+			-UI
+			-Fonts
+	-Game.exe
+	-.dll’s
+
 ### Naming rules
 ## Levels 
 ### Town 
