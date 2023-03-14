@@ -93,6 +93,8 @@ _Skylanders: Swap Force (Woodburrow)_
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mantis_enemy.jpg" width="400" >
 
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Tree_enemy.png" width="400" >
+
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG" width="400" >
 
 - Sprites
