@@ -420,7 +420,7 @@ _**Cave Dungeon:**_
 * **Encounter:** This enemy can be found in the cave dungeon.
 * **Skills:** Soul drain, Wildfire.
 
-
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Ghost_enemy.png" width="750" height="500">
 
 * **Name:** Gashadokuro, God of decayed bones.
 * **Description:** A giant skeleton, looming over its opponents.
