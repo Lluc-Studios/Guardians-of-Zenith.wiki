@@ -121,6 +121,7 @@ The next room is the boss fight of the area.
 ## Coding rules
 
 ### Naming Convention
+* All names must be written in English.
 
 * We will avoid using single-letter names or abbreviations, except for commonly known ones like "i" for index in loops.
 
