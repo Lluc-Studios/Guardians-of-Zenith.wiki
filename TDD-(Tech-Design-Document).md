@@ -130,7 +130,7 @@ The next room is the boss fight of the area.
 
 * We will use `variable++` to increment the variable by 1 and `variable--` to decrement.
 
-* We will add whitespace between commas, variables and operations, etc. To improve the readability of the code.
+
 
 We will use PascalCase naming convention for classes, functions, structs, and constructors, starting with a capital letter and every subsequent word starting with a capital letter.
 
@@ -139,19 +139,21 @@ Example:
 Car, UserInterface, DrawMap()
 ```
 
+* We will add whitespace between commas, variables and operations, etc. To improve the readability of the code.
+
 Example: 
 ```C++ 
 aux = damageSword + power
 AddPlayer(player, id)
 ```
 
-We will use plural names for arrays, and singular names for individual items.
+* We will use plural names for arrays, and singular names for individual items.
 
 Example: 
 ```C++ 
 players[], player
 ```
-We will use comments to explain code blocks or add clarifications, but avoid commenting obvious or redundant information.
+* We will use comments to explain code blocks or add clarifications, but avoid commenting obvious or redundant information.
 
 ### Variables
 
@@ -190,7 +192,7 @@ bool isAttacking
 
 **Constants**
 
-We will use constants for values that do not change, and write them in all uppercase letters with underscores separating words.
+* We will use constants for values that do not change, and write them in all uppercase letters with underscores separating words.
 Example: 
 ```C++
 #define MAX_VALUE 150
@@ -218,7 +220,7 @@ else
 ```
 ### Loops
 
-We will try not to use the `while`
+* We will try not to use the `while`
 ```C++
 for (int i = 0; i < 5; i++)
 {
