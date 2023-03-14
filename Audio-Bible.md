@@ -1,4 +1,13 @@
-# This is a prototype
+## Index
+
+* [Artstyle](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#artstyle)
+* [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
+* [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#characters)
+  *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)
+       *  [Laurea (warrior)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#laurea-warrior)
+       *  [Lapis (Mage)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lapis-mage)
+       *  [Lucca (Ranged Rogue)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lucca-ranged-rogue)
+
 ## Audio Style
 
 Guardians of Zenith takes place in a medieval/ancient setting, in an isolated island above the sky, this is why the soundtrack of this game will be either based or taken from the soundtracks of Dragon Quest, Octopath Traveller, Chrono Trigger and The Legend of Zelda: Skyward Sword, to provide that mystical touch our game needs without having to take away the adventurous properties of the quest itself. To Summarize, we want our game to feel like a classical retro fantasy adventure RPG, so one of the priorities of our soundtrack is to evoke in the player a feeling of nostalgia in order to enhance their immersion in the world of Guardians of Zenith.
