@@ -16,7 +16,7 @@
 
 ## General Calendar
 
-![General Calendar](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/General_Calendar.png)
+![General Calendar](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/GeneralCalendar.png)
 
 ## Sprints
 * Our sprints will generally last 1 week, with the exception of some cases which are shorter.
