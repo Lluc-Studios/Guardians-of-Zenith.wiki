@@ -1,4 +1,4 @@
-## Index [PUT THE CORRECT LINKS]
+## Index
 
 * [Workflow](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#workflow)
   *  [Pre-production](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#pre-production)
