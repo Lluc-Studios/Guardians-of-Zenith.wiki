@@ -1,4 +1,3 @@
-[Production Plan](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 ## Index
 
 * [General Calendar](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#general-calendar)
