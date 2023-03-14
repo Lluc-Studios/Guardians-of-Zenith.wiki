@@ -118,6 +118,19 @@ The opening room of this area features a puzzle consisting of three cracked grou
 
 The next room is the boss fight of the area. 
 
+## Stats
+
+### Characters
+![laurea](https://user-images.githubusercontent.com/99950000/225152806-9150bdd5-e81c-4266-8cb2-e7affd1991c0.PNG)
+![Lapis](https://user-images.githubusercontent.com/99950000/225152857-63e8c559-3e11-4c19-9348-eb146d95b9c9.PNG)
+![Lucca](https://user-images.githubusercontent.com/99950000/225152921-10cc1c9c-9660-44a3-bbb3-88e0bbcc7b36.PNG)
+
+### Enemies
+![Enemies](https://user-images.githubusercontent.com/99950000/225152949-a86ce0da-a6df-473c-8ec5-cf8812c7149f.PNG)
+
+### Miscellany
+![Miscelania](https://user-images.githubusercontent.com/99950000/225152972-5e29c01b-2985-4d93-b8d1-5b2d68626da7.PNG)
+
 ## Coding rules
 
 ### Naming Convention
