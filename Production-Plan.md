@@ -72,7 +72,7 @@ Link to the Record of the Meetings [[Click Here]](https://docs.google.com/docume
 
 ![Milestones_Trello](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Milestones_Trello.png)
 
-* Here is an example of how we have distributed the tasks in trello, assigning the tasks to different members.
+* Here is an example of how we have distributed the tasks in Trello, assigning the tasks to different members.
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Example_Trello.png" width="700" height="750">
 
