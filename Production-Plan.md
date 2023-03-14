@@ -1,4 +1,5 @@
 [Production Plan](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+## General Calendar
 ## Sprints
 * Our sprints will generally last 1 week, with the exception of some cases which are shorter.
 * At the end of each sprint, certain objectives agreed between the team at the beginning of each sprint must be achieved.
@@ -36,4 +37,26 @@ Due to our tight schedule, we have decided to take advantage of the free time in
 
 *In case there is not enough free time on Friday, the team lead will arrange another meeting.
 
-[Meetings Diary](https://docs.google.com/document/d/1N0trWEAexM1e4uixYyWjk5jUj0XhmZBUg3dg7fIYy8I/edit?usp=sharing)
+[Record of the meetings](https://docs.google.com/document/d/1N0trWEAexM1e4uixYyWjk5jUj0XhmZBUg3dg7fIYy8I/edit?usp=sharing)
+
+## Milestones
+* Due to the fact that we have 4 deliveries, we have found it reasonable to make 4 milestones corresponding to each of the deliveries.
+<p align="center">
+  <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Milestones.PNG">
+</p>
+
+* In order to be efficient in each milestone, we will use Trello as an auxiliary tool.
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Example_Trello.png" width="900" height="750">
+
+## Risk & Contingency List
+* Working in a team is not always easy, we know that many problems can arise along the way, that's why we have prepared a Risk & Contingency List, which will help us to foresee most of the possible future problems and how to solve them.
+
+![Risk_Contingency_List](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Risk_Contingency_List.PNG)
+## Budget
+## Time Deviation
+
+![Time_Deviation](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Time_Deviation.PNG)
+
+
+[Time Deviation Excel](https://docs.google.com/spreadsheets/d/1hul1alT9M0yB_3V9TTKimsu8TMN07_KvVL04bRc4EVM/edit?usp=sharing)
