@@ -19,6 +19,7 @@
   * [Variables](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#variables)
   * [Conditionals](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#conditionals)
   * [Loops](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#loops)
+  * [XML](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#xml)
 * [Mechanics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#mechanics)
 * [Physics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#physics)
 * [AI](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#ai)
@@ -193,7 +194,35 @@ for(int i = 0; i < 5; i++)
  code
 }
 
+### XML
+
+<character>
+      <name>John Doe</name>
+      <level>10</level>
+      <class>Warrior</class>
+      <attributes>
+            <strength>20</strength>
+            <agility>10</agility>
+      </attributes>
+      <equipment>
+            <weapon>Sword of the Brave</weapon>
+            <armor>Plate Mail</armor>
+      </equipment>
+</character>
 
 ## Mechanics
+
+The player can move around the map and interact with NPCs and certain objects. When the player encounters an enemy, the game enters combat mode. During combat, the player can choose from the following options:
+
+* **Attack:** allows the player to select a target and use different abilities displayed in another menu according to the character.
+* **Defend:** allows the player to spend a turn to protect themselves and reduce damage by 60%.
+* **Inventory:** allows the player to use healing, offensive or defensive items.
+* **Run:** allows the player to attempt to escape from the battle. This option is not available in boss fights.
+
 ## Physics
+
+The physics for the game will be implemented using Box2D. This will allow us to define colliders for the player, enemies, NPCs, and the environment.
+
 ## AI
+
+
