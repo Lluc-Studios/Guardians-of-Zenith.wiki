@@ -10,7 +10,6 @@
   * [Folders organization](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
   * [Naming rules](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
 * [Levels](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
-  * [Tutorial](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
   * [Town ](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
   * [Dungeon 1](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
   * [Dungeon 2](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
