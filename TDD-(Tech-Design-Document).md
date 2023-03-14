@@ -22,10 +22,14 @@
 ## Game concept
 We plan to create a turn-based RPG designed to be played on desktop computers or laptops. The game will feature several different zones, including a town, three dungeons. Additionally, the game will include puzzles and multiple playable characters, with all of the art created by us
 ## Development Requirements
+To produce the video game, we will only utilize the resources available on our computers. We will use Visual Studio for coding, and our artists will use Photoshop and Pixel Studio to create pixel art graphics.
 ## Schedule 
 ## Technical Goals
+Our goal for this project is to create a fully playable and bug-free game that runs smoothly, with at least half an hour of gameplay time, and most importantly, is enjoyable and entertaining for the player. To achieve this goal, we will need to remain focused, take the project seriously, organize ourselves effectively, work consistently, and communicate with each other regularly.
 ## Technical Risks
+Although our game may appear simple in certain aspects, the main challenges and obstacles may arise from our team's lack of programming experience. Some of the mechanics included in the game have never been attempted by our team and may take longer to complete than anticipated. Furthermore, there is a significant risk that during the game's development, the programming team may encounter a difficult-to-overcome bug, which may require us to rework an entire section of the game's code.
 ### Performance budgets
+Since the game will be released for computers, there should not be any issues regarding the game's performance on players' machines, as it is relatively simple and will not require a powerful computer to run smoothly.
 ## Structure 
 ### Folders organization
 ### Naming rules
