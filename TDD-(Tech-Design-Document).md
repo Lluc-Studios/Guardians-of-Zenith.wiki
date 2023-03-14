@@ -18,6 +18,7 @@
   * [Variables](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#variables)
   * [Conditionals](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#conditionals)
   * [Loops](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#loops)
+  * [Loops](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#Class)
   * [XML Structure](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#xml-structure)
 * [Mechanics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#mechanics)
 * [Physics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#physics)
@@ -218,6 +219,21 @@ for (int i = 0; i < 5; i++)
  //code
 }
 ```
+### Class
+Class elements must be written in this order:
+```C++
+class VideoGame {
+private:
+    // Member variables of the class
+    
+public:
+    // Constructor of the class
+    
+    // Class methods
+    
+};
+```
+
 ### XML structure
 
 
