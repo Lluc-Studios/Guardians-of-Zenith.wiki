@@ -18,3 +18,22 @@
 * [Mechanics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
 * [Physics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
 * [AI](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
+
+## Game concept
+## Development Requirements
+## Schedule 
+## Technical Goals
+## Technical Risks
+### Performance budgets
+## Structure 
+### Folders organization
+### Naming rules
+## Levels 
+### Town 
+### Dungeon 1
+### Dungeon 2
+### Dungeon 3
+## Coding rules
+## Mechanics
+## Physics
+## AI
