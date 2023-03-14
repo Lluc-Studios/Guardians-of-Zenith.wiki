@@ -133,6 +133,10 @@ _Skylanders: Swap Force (Woodburrow)_
 
 ## Environment
 
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Monoliths.png" width="400" >
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Zenith.jpg" width="400" >
+
 ## Level of detail
 
 ## Camera
