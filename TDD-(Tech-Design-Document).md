@@ -148,7 +148,7 @@ The next room is the boss fight of the area.
 
 * We will use `variable++` to increment the variable by 1 and `variable--` to decrement.
 
-
+* We will use comments to explain code blocks or add clarifications, but avoid commenting obvious or redundant information.
 
 * We will use PascalCase naming convention for classes, functions, structs, and constructors, starting with a capital letter and every subsequent word starting with a capital letter.
 
@@ -171,7 +171,6 @@ Example:
 ```C++ 
 players[], player
 ```
-* We will use comments to explain code blocks or add clarifications, but avoid commenting obvious or redundant information.
 
 ### Variables
 
