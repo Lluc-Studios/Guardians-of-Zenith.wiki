@@ -114,7 +114,7 @@ The next room is the boss fight of the area.
 
 ## Coding rules
 
-**_Naming Convention _**
+### Naming Convention
 
 We will use PascalCase naming convention for classes, functions, structs, and constructors, starting with a capital letter and every subsequent word starting with a capital letter.
 
@@ -142,7 +142,7 @@ Example: players[], player
 We will use comments to explain code blocks or add clarifications, but avoid commenting obvious or redundant information.
 
 
-**_Variables_**
+### Variables
 
 **Normal variables**
 
@@ -170,7 +170,7 @@ We will use constants for values that do not change, and write them in all upper
 
 Example: MAX_VALUE, PI
 
-**_Conditionals_**
+### Conditionals
 
 if (exemple== aux)
 {
@@ -186,8 +186,7 @@ else
  code
 }
 
-
-**_Loops_**
+### Loops
 
 We will try not to use the while
 
