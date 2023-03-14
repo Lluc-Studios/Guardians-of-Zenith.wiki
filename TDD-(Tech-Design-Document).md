@@ -122,7 +122,9 @@ The next room is the boss fight of the area.
 We will use PascalCase naming convention for classes, functions, structs, and constructors, starting with a capital letter and every subsequent word starting with a capital letter.
 
 Example: 
+```C++ 
 Car, UserInterface, DrawMap()
+```
 
 We will avoid using single-letter names or abbreviations, except for commonly known ones like "i" for index in loops.
 
@@ -130,69 +132,110 @@ We will avoid using reserved keywords as names for variables, functions, classes
 
 We will use meaningful and descriptive names that accurately represent the purpose of the variable, function, or class.
 
-We will use variable++ to increment the variable by 1 and variable-- to decrement.
+We will use `variable++` to increment the variable by 1 and `variable--` to decrement.
 
 We will add whitespace between commas, variables and operations, etc. To improve the readability of the code.
 
 Example: 
+```C++ 
 aux = damageSword + power
 AddPlayer(player, id)
+```
 
 We will use plural names for arrays, and singular names for individual items.
 
-Example: players[], player
+Example: 
+```C++ 
+players[], player
+```
 We will use comments to explain code blocks or add clarifications, but avoid commenting obvious or redundant information.
 
 ### Variables
 
 **Normal variables**
 
-Example: int name
+Example: 
+```C++ 
+int name
+```
 Compound name variables: Second part starting in Uppercase.
-Example: int nameName
+Example: 
+```C++ 
+int nameName
+```
 
 **Temporary variables**
 
-Example: int aux   
+Example: 
+```C++ 
+int aux  
+``` 
 
 **Pointers**
 
-Example: int* name = nullptr
+Example: 
+```C++ 
+int* name = nullptr 
+``` 
 
 **Boolean (with prefix)**
 
-Example: Bool isAttacking
+Example: 
+```C++ 
+bool isAttacking
+```
 
 **Constants**
 
 We will use constants for values that do not change, and write them in all uppercase letters with underscores separating words.
-Example: MAX_VALUE, PI
+Example: ```MAX_VALUE, PI```
 
-### Conditionals
-
-if (exemple== aux)
+### Conditionals structure
+```C++
+if (exemple == aux)
 {
- code
+ //code
 }
-else if (exemple<aux)
+```
+```C++
+else if (exemple < aux)
 {
- code
+ //code
 }
-
+```
+```C++
 else 
 {
- code
+ //code
 }
-
+```
 ### Loops
 
 We will try not to use the while
-for(int i = 0; i < 5; i++)
+```C++
+for (int i = 0; i < 5; i++)
 {
- code
+ //code
 }
+```
+### XML structure
 
-### XML
+
+```XML
+<character>
+      <name> John Doe </name>
+      <level> 10 </level>
+      <class> Warrior </class>
+      <attributes>
+            <strength> 20 </strength>
+            <agility> 10 </agility>
+      </attributes>
+      <equipment>
+            <weapon> Sword of the Brave </weapon>
+            <armor> Plate Mail </armor>
+      </equipment>
+</character>
+```
 
 
 ## Mechanics
