@@ -9,9 +9,6 @@
 * [Audio Usage](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#audio-usage)
   *  [Music](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#music)
   *  [Entities](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#entities)
-  *  [NPCs](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#npcs)
-  *  [Enemies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#enemies)
-  *  [Bosses](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#bosses)
 * [Sound Effects](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#sound-effects)
   *  [Ambiance](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#ambiance-1)
   *  [Produced by Actions](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#produced-by-actions)
@@ -44,6 +41,7 @@ The background music will have a medieval/fantasy/ancient style to accentuate th
 
 Sound effects will be played when the player interacts with NPCs, enters a dungeon, opens the menu, starts the game, etc. Applying sounds in response to each interaction the player does will make the game more interesting, appealing and more juicy, and giving constant feedback will improve the design overall of the experience.
 
+
 ### Entities
 
 Each entity, such as the characters on the player’s team, the NPCs, the enemies or the bosses, will have its own set of sounds instead of regular voices. For example, an enemy might make a grunt or bark in the middle of a battle, as a response to being hit.
@@ -53,37 +51,40 @@ Each entity, such as the characters on the player’s team, the NPCs, the enemie
 
 ### Music
 
-intro - [Chrono Trigger Soundtrack - Corridors of Time [HQ]](https://www.youtube.com/watch?v=BXo3DrXHY8w)
+Intro - [Chrono Trigger Soundtrack - Corridors of Time [HQ]](https://www.youtube.com/watch?v=BXo3DrXHY8w)
 
-village - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
+Village - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
 
-monolith temple - [Chrono Trigger Soundtrack - Schala's Theme [HQ]](https://www.youtube.com/watch?v=bQ6kaNcsw4Q&list=PL44B172CD413BBA12)
+Monolith temple - [Chrono Trigger Soundtrack - Schala's Theme [HQ]](https://www.youtube.com/watch?v=bQ6kaNcsw4Q&list=PL44B172CD413BBA12)
 
-lake dungeon - [Octopath Traveller OST - The Riverlands](https://open.spotify.com/track/1anT56ZrRpmLzwmGNdsOUF?si=c12eacd8f652424b)
+Lake dungeon - [Octopath Traveller OST - The Riverlands](https://open.spotify.com/track/1anT56ZrRpmLzwmGNdsOUF?si=c12eacd8f652424b)
 
-forest dungeon - [Octopath Traveller OST - The Woodlands](https://open.spotify.com/track/0AxuVHKO5HU0furUq0zGCr?si=c48d6d9129684177)
+Forest dungeon - [Octopath Traveller OST - The Woodlands](https://open.spotify.com/track/0AxuVHKO5HU0furUq0zGCr?si=c48d6d9129684177)
 
-cave dungeon - [Chrono Trigger - Ruined World](https://open.spotify.com/track/3aKOahJOvmvBVj9dzEFHjh?si=260a65598274414f)
+Cave dungeon - [Chrono Trigger - Ruined World](https://open.spotify.com/track/3aKOahJOvmvBVj9dzEFHjh?si=260a65598274414f)
 
-final boss - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3nCBB1ag6GlxLtuH11FRXa?si=d61b328b8625415e)
+Final boss - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3nCBB1ag6GlxLtuH11FRXa?si=d61b328b8625415e)
+
 
 ### Entities
 
-### NPCs:
+#### NPCs
 [NPC_1](https://drive.google.com/file/d/1uimV8tNMBo-WXmTzRLknz35rWGOAyeSl/view?usp=share_link)
 
-### Enemies:
+#### Enemies
 [Enemies_1](https://drive.google.com/file/d/1MWm_l4qo4pTkD_xStnwoJOK7XT51nZEz/view?usp=sharing)
-### Bosses:
+
+#### Bosses
 [Boss_Roar](https://drive.google.com/file/d/1qWMl3Jd2RSAcrGJsglpTeNXjhlNfLaXe/view?usp=share_link)
+
 
 ## Sound Effects
 
-### Ambiance:
+### Ambiance
 
 Waterfall - [Waterfall](https://drive.google.com/file/d/1-VD_DNe1z9_KbixAL-xVa42eMnMTV7Rd/view?usp=share_link)
 
-### Produced by actions: 
+### Produced by actions 
 
 Puzzle lever - [Lever](https://drive.google.com/file/d/1ae4pz4Sofn7vo_DHahry6THED1PzFI_1/view?usp=share_link)
 
@@ -146,7 +147,7 @@ Layer 3: Entity sound effects, possible dialogue sounds, this layer will play ev
 For the soundtrack, all of the ambiance music will be stored in OGG format while the sound effects will be in WAV format. The creation of any external sound or music will be produced with either Audacity or (programa de la novia de Marc).
 
 
-## Audio Bible references
+## Audio Bible References
 
 https://github.com/cumus/Juicy_Code-Square_Up/wiki/3.-Audio-Bible
 
