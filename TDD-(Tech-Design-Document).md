@@ -36,16 +36,16 @@ For our folder organization, we will keep it simple. Within the folder that cont
 * Game	
   * Assets
     * Audio
-			-Fx
-			-Music
-		-Textures
-			-Characters/Enemies
-			-General assets (Items etc.)
-			-Maps
-			-UI
-			-Fonts
-	-Game.exe
-	-.dll’s
+      * Fx
+      * Music
+    * Textures
+      * Characters/Enemies
+      * General assets (Items etc.)
+      * Maps
+      * UI
+      * Fonts
+  * Game.exe
+  * .dll’s
 
 ### Naming rules
 ## Levels 
