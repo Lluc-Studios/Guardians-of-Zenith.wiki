@@ -3,6 +3,7 @@
 ## Sprints
 * Our sprints will generally last 1 week, with the exception of some cases which are shorter.
 * At the end of each sprint, certain objectives agreed between the team at the beginning of each sprint must be achieved.
+
 ### Concept Discovery
 <p align="center">
   <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Gantt_Diagram.PNG">
@@ -23,6 +24,8 @@
   <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Sprint_Gold.png">
 </p>
 
+Link to our Sprint Gantt Chart [[Click Here]](https://docs.google.com/spreadsheets/d/1MBe9YSP8B2Yze3jA1OmK_lFXbfiXs3qSKSBVX4zEsLM/edit?usp=sharing)
+
 ## Meetings
 
 ### Sprint Meetings
@@ -37,7 +40,7 @@ Due to our tight schedule, we have decided to take advantage of the free time in
 
 *In case there is not enough free time on Friday, the team lead will arrange another meeting.
 
-[Record of the meetings](https://docs.google.com/document/d/1N0trWEAexM1e4uixYyWjk5jUj0XhmZBUg3dg7fIYy8I/edit?usp=sharing)
+Link to the Record of the Meetings [[Click Here]](https://docs.google.com/document/d/1N0trWEAexM1e4uixYyWjk5jUj0XhmZBUg3dg7fIYy8I/edit?usp=sharing)
 
 ## Milestones
 * Due to the fact that we have 4 deliveries, we have found it reasonable to make 4 milestones corresponding to each of the deliveries.
@@ -47,6 +50,7 @@ Due to our tight schedule, we have decided to take advantage of the free time in
 
 * In order to be efficient in each milestone, we will use Trello as an auxiliary tool.
 
+
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Example_Trello.png" width="900" height="750">
 
 ## Risk & Contingency List
@@ -55,8 +59,10 @@ Due to our tight schedule, we have decided to take advantage of the free time in
 ![Risk_Contingency_List](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Risk_Contingency_List.PNG)
 ## Budget
 ## Time Deviation
+* It is known that estimating the time it will take to do a task is difficult, and it is almost never fulfilled that the estimated time is equal to the real time of that task. 
+* Therefore, we have made a list of Time deviation in Excel for each Milestone, this will help us to know what percentage of Time Deviation has each task, and it will help us to analyse if we have to improve the organisation or we are doing well.
+* Below is an example of how the table works. 
 
 ![Time_Deviation](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Time_Deviation.PNG)
 
-
-[Time Deviation Excel](https://docs.google.com/spreadsheets/d/1hul1alT9M0yB_3V9TTKimsu8TMN07_KvVL04bRc4EVM/edit?usp=sharing)
+Link to the Time Deviation Excel Table [[Click Here]](https://docs.google.com/spreadsheets/d/1hul1alT9M0yB_3V9TTKimsu8TMN07_KvVL04bRc4EVM/edit?usp=sharing)
