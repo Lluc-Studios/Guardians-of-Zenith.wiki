@@ -211,7 +211,7 @@ else
 ```
 ### Loops
 
-We will try not to use the while
+We will try not to use the `while`
 ```C++
 for (int i = 0; i < 5; i++)
 {
@@ -231,7 +231,7 @@ for (int i = 0; i < 5; i++)
             <agility> 10 </agility>
       </attributes>
       <equipment>
-            <weapon> Sword of the Brave </weapon>
+            <weapon> Ice Sword </weapon>
             <armor> Plate Mail </armor>
       </equipment>
 </character>
