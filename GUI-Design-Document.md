@@ -14,7 +14,7 @@
 
 As for the menus design, we have chosen to make them similar to other games:
 
-![Main menu flow diagram.png](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GUI/Main%20menu%20flow%20diagram.png))
+![Main menu flow diagram.png](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GUI/Main%20menu%20flow%20diagram.png)
 
 The main menu, just as the majority of videogames, will appear right after the team logo and will have all the basic main menu options: 
 
