@@ -20,6 +20,7 @@
 * [AI](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#ai)
 
 ## Game concept
+We plan to create a turn-based RPG designed to be played on desktop computers or laptops. The game will feature several different zones, including a town, three dungeons. Additionally, the game will include puzzles and multiple playable characters, with all of the art created by us
 ## Development Requirements
 ## Schedule 
 ## Technical Goals
