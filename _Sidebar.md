@@ -27,6 +27,9 @@
 
 [4. GUI Design Document](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document)
 
+* [GUI Design Document](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#gui-design-document)
+* [User Interface](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#user-interface)
+
 [5. Art Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible)
 
 * [Artstyle](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#artstyle)
