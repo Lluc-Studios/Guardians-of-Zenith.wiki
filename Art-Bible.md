@@ -120,6 +120,8 @@ _Skylanders: Swap Force (Woodburrow)_
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo_enemy.jpg" width="400" >
 
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Ghost_enemy.png" width="400" >
+
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_boss.png" width="400" >
 
 - Sprites
