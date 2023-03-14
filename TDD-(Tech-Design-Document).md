@@ -129,15 +129,15 @@ Example:
 Car, UserInterface, DrawMap()
 ```
 
-We will avoid using single-letter names or abbreviations, except for commonly known ones like "i" for index in loops.
+* We will avoid using single-letter names or abbreviations, except for commonly known ones like "i" for index in loops.
 
-We will avoid using reserved keywords as names for variables, functions, classes, or other identifiers.
+* We will avoid using reserved keywords as names for variables, functions, classes, or other identifiers.
 
-We will use meaningful and descriptive names that accurately represent the purpose of the variable, function, or class.
+* We will use meaningful and descriptive names that accurately represent the purpose of the variable, function, or class.
 
-We will use `variable++` to increment the variable by 1 and `variable--` to decrement.
+* We will use `variable++` to increment the variable by 1 and `variable--` to decrement.
 
-We will add whitespace between commas, variables and operations, etc. To improve the readability of the code.
+* We will add whitespace between commas, variables and operations, etc. To improve the readability of the code.
 
 Example: 
 ```C++ 
@@ -191,7 +191,11 @@ bool isAttacking
 **Constants**
 
 We will use constants for values that do not change, and write them in all uppercase letters with underscores separating words.
-Example: ```MAX_VALUE, PI```
+Example: 
+```C++
+#define MAX_VALUE 150
+#define PI 3.1415
+```
 
 ### Conditionals structure
 ```C++
