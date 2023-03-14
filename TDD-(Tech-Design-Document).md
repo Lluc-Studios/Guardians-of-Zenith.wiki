@@ -132,7 +132,7 @@ The next room is the boss fight of the area.
 
 
 
-We will use PascalCase naming convention for classes, functions, structs, and constructors, starting with a capital letter and every subsequent word starting with a capital letter.
+* We will use PascalCase naming convention for classes, functions, structs, and constructors, starting with a capital letter and every subsequent word starting with a capital letter.
 
 Example: 
 ```C++ 
@@ -161,12 +161,13 @@ players[], player
 
 Example: 
 ```C++ 
-int name
+int points
+float damage
 ```
 Compound name variables: Second part starting in Uppercase.
 Example: 
 ```C++ 
-int nameName
+int idPlayer
 ```
 
 **Temporary variables**
@@ -180,7 +181,7 @@ int aux
 
 Example: 
 ```C++ 
-int* name = nullptr 
+int* id= nullptr 
 ``` 
 
 **Boolean (with prefix)**
@@ -228,7 +229,7 @@ for (int i = 0; i < 5; i++)
 }
 ```
 ### Class
-Class elements must be written in this order:
+* Class elements must be written in this order:
 ```C++
 class VideoGame {
 private:
