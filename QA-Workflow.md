@@ -59,7 +59,7 @@ The final version: polished, tested and balanced to offer the best experience po
 
 ### Labels
 
-![Captura](https://user-images.githubusercontent.com/99950000/225128002-af3531c1-ae06-4812-a18f-54091069dd7c.PNG | width=100)
+![Captura](https://user-images.githubusercontent.com/99950000/225131444-a516a081-5640-44f1-92ce-c167a384a39a.PNG)
 
 ## Bug fixing
 
