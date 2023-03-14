@@ -15,6 +15,9 @@
 * [Time Deviation](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#time-deviation)
 
 ## General Calendar
+
+![General Calendar](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/General_Calendar.png)
+
 ## Sprints
 * Our sprints will generally last 1 week, with the exception of some cases which are shorter.
 * At the end of each sprint, certain objectives agreed between the team at the beginning of each sprint must be achieved.
