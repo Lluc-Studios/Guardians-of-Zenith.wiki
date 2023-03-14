@@ -1,6 +1,19 @@
+## Index
+
+* [GUI DESIGN DOCUMENT](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#gui-design-document)
+  * [Flow Diagrams](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#flow-diagrams)
+* [USER INTERFACE](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#user-interface)
+  * [Title Menu](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#title-menu)
+  * [Settings Menu](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#settings-menu)
+  * [Combat UI](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#combat-ui)
+  * [Main Menu](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#main-menu)
+  * [Inventory Menu](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#inventory-menu)
+  * [Equipment Menu](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#equipment-menu)
+
+
 ## GUI DESIGN DOCUMENT
 
-### Flow diagrams
+### Flow Diagrams
 
 As for the menus design, we have chosen to make them similar to other games:
 
@@ -67,7 +80,7 @@ Inventory action will display the menu of all your items that can be used in the
 
 
 
-### Main menu
+### Main Menu
 
 This menu is displayed when the player presses a binded key to access it in-game. It’s like some sort of character menu, in which the player can check the current active quests, the inventory and all of the equipment that each of the characters currently have on them. Last but not least, the map can also be checked from this menu.
 
@@ -75,14 +88,14 @@ Also, on the right part of the screen, we can see all of the current characters 
 
 ![main_menu.png](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GUI/main_menu.png)
 
-### Quest menu 
+### Quest Menu 
 
 In this menu to which you can access from the main menu or ‘‘character menu’’, as previously mentioned, we can see all of the current active quests that the player has. Furthermore, each quest displays its own description in other to help the player know what he has to do to complete that quest.
 
 ![quest_menu.png](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GUI/quest_menu.png)
 
 
-### Inventory menu
+### Inventory Menu
 
 This menu shows the player all of the items he possesses and the amount of them to the right of the item names. 
 
@@ -90,7 +103,7 @@ In order to make the inventory navigation much easier for the player, we decided
 
 ![inventory_menu.png](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GUI/inventory_menu.png)
 
-### Equipment menu
+### Equipment Menu
 
 The equipment menu allows the player to select between characters and check/change their equipment. It also includes all of their attributes, current stats state, name and level.
 
