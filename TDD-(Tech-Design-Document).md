@@ -227,7 +227,7 @@ private:
     // Member variables of the class
     
 public:
-    // Constructor of the class
+    // Constructor & destructor of the class
     
     // Class methods
     
