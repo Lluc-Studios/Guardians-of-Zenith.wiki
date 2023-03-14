@@ -122,13 +122,6 @@ The next room is the boss fight of the area.
 
 ### Naming Convention
 
-We will use PascalCase naming convention for classes, functions, structs, and constructors, starting with a capital letter and every subsequent word starting with a capital letter.
-
-Example: 
-```C++ 
-Car, UserInterface, DrawMap()
-```
-
 * We will avoid using single-letter names or abbreviations, except for commonly known ones like "i" for index in loops.
 
 * We will avoid using reserved keywords as names for variables, functions, classes, or other identifiers.
@@ -138,6 +131,13 @@ Car, UserInterface, DrawMap()
 * We will use `variable++` to increment the variable by 1 and `variable--` to decrement.
 
 * We will add whitespace between commas, variables and operations, etc. To improve the readability of the code.
+
+We will use PascalCase naming convention for classes, functions, structs, and constructors, starting with a capital letter and every subsequent word starting with a capital letter.
+
+Example: 
+```C++ 
+Car, UserInterface, DrawMap()
+```
 
 Example: 
 ```C++ 
