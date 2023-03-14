@@ -311,7 +311,7 @@ When the boss fight ends, the game will be completed, and the credits will appea
 * **Skills:** She possesses magical abilities, including curative magic, magic water attacks, and the ability to revive fallen teammates.
 * **Weapons:** Catalyst. 
 
-
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis_concept.jpg" width="750" height="750">
 
 * **Name:** Lucca
 * **Description:** Human with light red hair and green eyes.
@@ -430,7 +430,9 @@ _**Cave Dungeon:**_
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Bosses/Gashadokuro.png" width="750" height="500">
 
 ### Characters & Enemies Stats
-An excel document has been created to introduce the stats of all the characters and enemies. This information will be edited to ensure a correct balance of the game.
+An excel document has been created to introduce the stats of all the characters and enemies. This information will be edited to ensure a correct balance of the game. In the TDD more data of more characters will come out.
+
+[Characters & Enemies stats Excel](https://docs.google.com/spreadsheets/d/1xmC_VuUeHNnbSsf1H-DrAzFBaTr_03svN5-Q6BAPK70/edit?usp=sharing)
 
 Characters have HP, MP, Attack, Defense and Speed stats. Each character's stat (except speed) scales differently. These stats are then multiplied by equal constants for all characters. All the abilities of the characters are also described.
 
