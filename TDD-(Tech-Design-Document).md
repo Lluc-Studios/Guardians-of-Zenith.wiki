@@ -2,7 +2,6 @@
 
 * [Game Concept](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#game-concept)
 * [Development Requirements](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#development-requirements)
-* [Schedule](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#schedule)
 * [Technical Goals](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#technical-goals)
 * [Technical Risks](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#technical-risks)
   * [Performance budgets](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#performance-budgets)
@@ -29,7 +28,6 @@
 We plan to create a turn-based RPG designed to be played on desktop computers or laptops. The game will feature several different zones, including a town, three dungeons. Additionally, the game will include puzzles and multiple playable characters, with all of the art created by us
 ## Development Requirements
 To produce the video game, we will only utilize the resources available on our computers. We will use Visual Studio for coding, and our artists will use Photoshop and Pixel Studio to create pixel art graphics.
-## Schedule 
 ## Technical Goals
 
 Our goal for this project is to create a fully playable and bug-free game that runs smoothly, with at least half an hour of gameplay time, and most importantly, is enjoyable and entertaining for the player. To achieve this goal, we will need to remain focused, take the project seriously, organize ourselves effectively, work consistently, and communicate with each other regularly.
