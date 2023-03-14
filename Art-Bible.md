@@ -23,7 +23,9 @@
 
 ## Artstyle
 
-For our 2D RPG video game we have decided to use the common pixel art aesthetic. That not only describes a particular art style, but also limits the sprite's resolution. Being a good choice for a small project, so that we don’t put any extra effort when selecting or creating our assets.
+For our 2D RPG video game we have decided to use  pixel art. That not only describes a particular art style, but also limits the sprite's resolution. Being a good choice for a small project, so that we don’t put any extra effort creating our assets. It will be similar to Crono Tiger
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Crono%20Tiger_screenshot_1.jpg" width="400" >
 
 ## Moodboard and references
 
