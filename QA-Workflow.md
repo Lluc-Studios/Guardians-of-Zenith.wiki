@@ -6,6 +6,9 @@
 * [Software](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#software)
 * [Milestone Delivery Protocol](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#milestone-delivery-protocol)
    * [Assignments](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#assignments)
+* [Bug reporting](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#bug-reporting)
+   * [Report structure](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#report-structure)
+   * [Labels](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#labels)
 * [Bug fixing](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#bug-fixing)
 * [Process for Quality Testing](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#process-for-quality-testing)
    * [Internal QA Test](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow#internal-qa-test)
@@ -59,7 +62,7 @@ The final version: polished, tested and balanced to offer the best experience po
 
 ### Labels
 
-![Captura](https://user-images.githubusercontent.com/99950000/225131444-a516a081-5640-44f1-92ce-c167a384a39a.PNG)
+![Labels](https://user-images.githubusercontent.com/99950000/225131444-a516a081-5640-44f1-92ce-c167a384a39a.PNG)
 
 ## Bug fixing
 
