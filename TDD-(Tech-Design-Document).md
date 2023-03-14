@@ -72,53 +72,54 @@ If there are multiple variants of an asset or variable, a number should be added
 ## Levels 
 ### Town 
 
-![Village](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Village.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Village.png" width="50%" height="50%">
 
 In the town, players can visit several locations, including the smithy, tavern, and the village leader's house where they can receive quests.
 
 At the smithy, players can speak with the blacksmith, Sera, to purchase weapons, armor, and accessories.
 
-![Smithing shop](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Smithing%20shop.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Smithing%20shop.png" width="30%" height="30%">
 
 At the tavern, players can speak with the bartender, Bill, to purchase food and potions.
 
-![Tavern](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Tavern.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Tavern.png" width="30%" height="30%">
 
 ### Dungeon 1
 
-![1st room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/1st%20room%20lake%20dungeon.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/1st%20room%20lake%20dungeon.png" width="40%" height="40%">
 
 To enter the dungeon, players must first locate three rocks and find a way to cross the river. Once across, they will encounter two enemies that must be defeated in order to rescue Lapis and add her to the player's team.
 
-![2n room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/2n%20room%20lake%20dungeon.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/2n%20room%20lake%20dungeon.png" width="40%" height="40%">
 
 In the following room, players must explore and defeat three enemies. To unlock the next room, players must locate rocks and place them on three pressure plates. At the end of the room, players will find a chest containing a special ring.
 
-![Boss room lake dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/Boss%20room%20lake%20dungeon.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Lake/Boss%20room%20lake%20dungeon.png" width="40%" height="40%">
 
 In the last room of the dungeon there is the first boss, Naiadon.
 
 ### Dungeon 2
 
-![Forest dungeon first room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20first%20room.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20first%20room.png" width="40%" height="40%">
 
 The initial room of the dungeon is a labyrinth. Players must touch three towers, represented as rhombi, in the correct order (red, yellow, and blue) to unlock the next room. The labyrinth also features four enemies that players must defeat.
 
-![Restroom forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Restroom%20forest.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Restroom%20forest.png" width="40%" height="40%">
 
 The second room will contain a chest with a great bow.
 
-![Forest dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20boss%20room.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Forest/Forest%20dungeon%20boss%20room.png" width="40%" height="40%">
+
 
 The third and last room is the place for the fight with the boss of the area.
 
 ### Dungeon 3
 
-![Cave dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon.png" width="40%" height="40%">
 
 The opening room of this area features a puzzle consisting of three cracked ground path which have one way to go, and if the player falls, they will have to fight an enemy and start from the beginning.. This room also contains three enemies and, at the end, a chest containing a sword.
 
-![Cave dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon%20boss%20room.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon%20boss%20room.png" width="40%" height="40%">
 
 The next room is the boss fight of the area. 
 
