@@ -17,6 +17,7 @@
 
 [5. Art Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible)
 * [Artstyle](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#artstyle)
+* [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
 * [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#characters)
   *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)
        *  [Laurea (warrior)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#laurea-warrior)
@@ -31,8 +32,6 @@
 * [Level of detail](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#level-of-detail)
 * [Camera](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#camera)
 * [Technical Guidelines](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#technical-guidelines)
-* [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
-* [Useful Links](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#useful-links)
 
 [6. Audio Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
 
