@@ -15,6 +15,7 @@
   * [Dungeon 2](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#dungeon-2)
   * [Dungeon 3](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#dungeon-3)
 * [Coding rules](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#coding-rules)
+  * [Coding rules](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#coding-rules)
 * [Mechanics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#mechanics)
 * [Physics](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#physics)
 * [AI](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document)#ai)
@@ -117,17 +118,26 @@ The next room is the boss fight of the area.
 ### Naming Convention
 
 We will use PascalCase naming convention for classes, functions, structs, and constructors, starting with a capital letter and every subsequent word starting with a capital letter.
+
 Example: 
 Car, UserInterface, DrawMap()
+
 We will avoid using single-letter names or abbreviations, except for commonly known ones like "i" for index in loops.
+
 We will avoid using reserved keywords as names for variables, functions, classes, or other identifiers.
+
 We will use meaningful and descriptive names that accurately represent the purpose of the variable, function, or class.
+
 We will use variable++ to increment the variable by 1 and variable-- to decrement.
+
 We will add whitespace between commas, variables and operations, etc. To improve the readability of the code.
+
 Example: 
 aux = damageSword + power
 AddPlayer(player, id)
+
 We will use plural names for arrays, and singular names for individual items.
+
 Example: players[], player
 We will use comments to explain code blocks or add clarifications, but avoid commenting obvious or redundant information.
 
