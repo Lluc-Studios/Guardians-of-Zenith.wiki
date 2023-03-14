@@ -12,8 +12,8 @@
   *  [NPCs](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#npcs)
   *  [Enemies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#enemies)
   *  [Bosses](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#bosses)
-* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
-* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
+* [Sound Effects](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#sound-effects)
+  *  [Ambiance](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible#ambiance)
 * [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
 
 ## Audio Style
@@ -49,15 +49,15 @@ Each entity, such as the characters on the player’s team, the NPCs, the enemie
 
 intro - [Chrono Trigger Soundtrack - Corridors of Time [HQ]](https://www.youtube.com/watch?v=BXo3DrXHY8w)
 
-pueblo - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
+village - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
 
-templo (monolitos) - [Chrono Trigger Soundtrack - Schala's Theme [HQ]](https://www.youtube.com/watch?v=bQ6kaNcsw4Q&list=PL44B172CD413BBA12)
+monolith temple - [Chrono Trigger Soundtrack - Schala's Theme [HQ]](https://www.youtube.com/watch?v=bQ6kaNcsw4Q&list=PL44B172CD413BBA12)
 
-nivel cascada - [Octopath Traveller OST - The Riverlands](https://open.spotify.com/track/1anT56ZrRpmLzwmGNdsOUF?si=c12eacd8f652424b)
+lake dungeon - [Octopath Traveller OST - The Riverlands](https://open.spotify.com/track/1anT56ZrRpmLzwmGNdsOUF?si=c12eacd8f652424b)
 
-nivel bosque - [Octopath Traveller OST - The Woodlands](https://open.spotify.com/track/0AxuVHKO5HU0furUq0zGCr?si=c48d6d9129684177)
+forest dungeon - [Octopath Traveller OST - The Woodlands](https://open.spotify.com/track/0AxuVHKO5HU0furUq0zGCr?si=c48d6d9129684177)
 
-nivel cueva - [Chrono Trigger - Ruined World](https://open.spotify.com/track/3aKOahJOvmvBVj9dzEFHjh?si=260a65598274414f)
+cave dungeon - [Chrono Trigger - Ruined World](https://open.spotify.com/track/3aKOahJOvmvBVj9dzEFHjh?si=260a65598274414f)
 
 final boss - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3nCBB1ag6GlxLtuH11FRXa?si=d61b328b8625415e)
 
