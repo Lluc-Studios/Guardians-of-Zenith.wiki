@@ -1,12 +1,12 @@
 ## Index
 
-* [Artstyle](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#artstyle)
-* [Moodboard and references](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#moodboard-and-references)
-* [Characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#characters)
-  *  [Playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#playable-characters)
-       *  [Laurea (warrior)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#laurea-warrior)
-       *  [Lapis (Mage)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lapis-mage)
-       *  [Lucca (Ranged Rogue)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lucca-ranged-rogue)
+* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
+* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
+* [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
+  *  [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
+       *  [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
+       *  [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
+       *  [Titulo](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
 
 ## Audio Style
 
