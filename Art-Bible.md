@@ -123,7 +123,7 @@ _Skylanders: Swap Force (Woodburrow)_
 
 ## Level of detail
 
-Taking into consideration the resources and time our project has we have cosi
+Taking into consideration the resources and the scope of the game and time our project has we have considered that a simple art stile with few details.  
 
 ## Camera
 
