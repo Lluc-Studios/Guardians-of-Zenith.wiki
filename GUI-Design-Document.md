@@ -1,8 +1,8 @@
 ## Index
 
-* [GUI DESIGN DOCUMENT](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#gui-design-document)
+* [GUI Design Document](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#gui-design-document)
   * [Flow Diagrams](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#flow-diagrams)
-* [USER INTERFACE](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#user-interface)
+* [User Interface](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#user-interface)
   * [Title Menu](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#title-menu)
   * [Settings Menu](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#settings-menu)
   * [Combat UI](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#combat-ui)
@@ -11,7 +11,7 @@
   * [Equipment Menu](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document#equipment-menu)
 
 
-## GUI DESIGN DOCUMENT
+## GUI Design Document
 
 ### Flow Diagrams
 
@@ -35,7 +35,7 @@ The main menu, just as the majority of videogames, will appear right after the t
 As for the pause menu, it will pop out with a binded key and will include some features from the main menu, like the options button. Furthermore, it will also give you the option of going back to the main menu or going straight back to the desktop.
 ![Pause menu flow diagram.png](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GUI/Pause%20menu%20flow%20diagram.png)
 
-## USER INTERFACE
+## User Interface
 
 
 ### Title Menu
