@@ -112,7 +112,7 @@ The third and last room is the place for the fight with the boss of the area.
 
 ![Cave dungeon](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon.png)
 
-The opening room of this area features a puzzle consisting of three icy paths that only allow movement in one direction until the player encounters an obstacle or a wall. This room also contains three enemies and, at the end, a chest containing a sword.
+The opening room of this area features a puzzle consisting of three cracked ground path which have one way to go, and if the player falls, they will have to fight an enemy and start from the beginning.. This room also contains three enemies and, at the end, a chest containing a sword.
 
 ![Cave dungeon boss room](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Levels/Cave/Cave%20dungeon%20boss%20room.png)
 
