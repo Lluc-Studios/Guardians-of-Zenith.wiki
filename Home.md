@@ -1,5 +1,4 @@
 # Welcome to the Guardians of Zenith Wiki!
-# This is a prototype
 
 ![Monoliths](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Narrative/Monoliths.png)
 
