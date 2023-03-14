@@ -196,19 +196,6 @@ for(int i = 0; i < 5; i++)
 
 ### XML
 
-<character>
-      <name>John Doe</name>
-      <level>10</level>
-      <class>Warrior</class>
-      <attributes>
-            <strength>20</strength>
-            <agility>10</agility>
-      </attributes>
-      <equipment>
-            <weapon>Sword of the Brave</weapon>
-            <armor>Plate Mail</armor>
-      </equipment>
-</character>
 
 ## Mechanics
 
@@ -225,4 +212,4 @@ The physics for the game will be implemented using Box2D. This will allow us to 
 
 ## AI
 
-
+AI will be needed for enemies. When an enemy detects you in a dungeon, it will start to follow you using simple pathfinding. While in combat, enemies will also have different attacks, and they will choose one of them randomly.
