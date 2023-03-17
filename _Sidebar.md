@@ -25,9 +25,9 @@
 
 [3. Production Plan](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan)
 * [General Calendar](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#general-calendar)
+* [Milestones](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#milestones)
 * [Sprints](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#sprints)
 * [Meetings](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#meetings)
-* [Milestones](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#milestones)
 * [Risk & Contingency List](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#risk--contingency-list)
 * [Budget](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#budget)
 * [Time Deviation](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#time-deviation)
