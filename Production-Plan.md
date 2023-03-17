@@ -1,6 +1,7 @@
 ## Index
 
 * [General Calendar](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#general-calendar)
+* [Milestones](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#milestones)
 * [Sprints](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#sprints)
   *  [Concept Discovery](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#concept-discovery)
   *  [Vertical Slice](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#vertical-slice)
@@ -9,7 +10,6 @@
 * [Meetings](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#meetings)
   *  [Sprint Meetings](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#sprint-meetings)
   *  [Daily Meetings](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#daily-meetings)
-* [Milestones](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#milestones)
 * [Risk & Contingency List](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#risk--contingency-list)
 * [Budget](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#budget)
 * [Time Deviation](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan#time-deviation)
@@ -17,6 +17,22 @@
 ## General Calendar
 
 ![General Calendar](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/GeneralCalendar.png)
+
+## Milestones
+* Due to the fact that we have 4 deliveries, we have found it reasonable to make 4 milestones corresponding to each of the deliveries.
+
+<p align="center">
+  <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Milestones.PNG">
+</p>
+
+* In order to be efficient in each milestone, we will use Trello as an auxiliary tool.
+* We have created 4 boards for each Milestone:
+
+![Milestones_Trello](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Milestones_Trello.png)
+
+* Here is an example of how we have distributed the tasks in Trello, assigning the tasks to different members.
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Example_Trello.png" width="700" height="750">
 
 ## Sprints
 * Our sprints will generally last 1 week, with the exception of some cases which are shorter.
@@ -59,22 +75,6 @@ Due to our tight schedule, we have decided to take advantage of the free time in
 *In case there is not enough free time on Friday, the team lead will arrange another meeting.
 
 Link to the Record of the Meetings [[Click Here]](https://docs.google.com/document/d/1N0trWEAexM1e4uixYyWjk5jUj0XhmZBUg3dg7fIYy8I/edit?usp=sharing)
-
-## Milestones
-* Due to the fact that we have 4 deliveries, we have found it reasonable to make 4 milestones corresponding to each of the deliveries.
-
-<p align="center">
-  <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Milestones.PNG">
-</p>
-
-* In order to be efficient in each milestone, we will use Trello as an auxiliary tool.
-* We have created 4 boards for each Milestone:
-
-![Milestones_Trello](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Milestones_Trello.png)
-
-* Here is an example of how we have distributed the tasks in Trello, assigning the tasks to different members.
-
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Production%20plan/Example_Trello.png" width="700" height="750">
 
 ## Risk & Contingency List
 * Working in a team is not always easy, we know that many problems can arise along the way, that's why we have prepared a Risk & Contingency List, which will help us to foresee most of the possible future problems and how to solve them.
