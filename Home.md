@@ -7,6 +7,8 @@ Guardians of Zenith is a RPG project by [Lluc Studios](https://github.com/Lluc-S
 
 Guardians of Zenith happens in one island in the sky called Zenith, protected by a god and his 3 sons, one day is attacked by an evil god, corrupting his sons and defeating the god who protected it. An inhabitant of this island called Laurea, along with her friends, must defeat the corrupted gods and defeat the evil god to bring peace back to their home.
 
+![Lluc Studios Logo](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Lluc_Studios_Logo.jpg)
+
 # Team Members
 
 **Sergio Corona Gómez**
