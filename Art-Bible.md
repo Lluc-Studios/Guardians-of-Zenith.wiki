@@ -47,9 +47,7 @@ _Skylanders: Swap Force (Woodburrow)_
 - Sprites
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea_pixel.png" width="400" >
 
-- Details
-
-[Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
+- Details: [Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
 
 #### Lapis (Mage)
 - Concept art
