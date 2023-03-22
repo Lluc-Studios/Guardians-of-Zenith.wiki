@@ -53,7 +53,7 @@ Guardians of Zenith happens in one island in the sky called Zenith, protected by
 
 # Index sections
 
-[1. GDD (Game Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+[1. GDD (Game Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document))
 
 [2. TDD (Tech Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
 
