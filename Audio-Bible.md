@@ -53,6 +53,8 @@ Each entity, such as the characters on the player’s team, the NPCs, the enemie
 
 Intro - [Chrono Trigger Soundtrack - Corridors of Time [HQ]](https://www.youtube.com/watch?v=BXo3DrXHY8w)
 
+Protagonist house - [Chrono Trigger - Morning Sunlight](https://open.spotify.com/track/3TyRmM5vRTrlU33YFvIqTT?si=5a043ebeb3934d74)
+
 Village - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
 
 Monolith temple - [Chrono Trigger Soundtrack - Schala's Theme [HQ]](https://www.youtube.com/watch?v=bQ6kaNcsw4Q&list=PL44B172CD413BBA12)
