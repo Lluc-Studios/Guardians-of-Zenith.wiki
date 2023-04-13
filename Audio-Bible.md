@@ -51,7 +51,7 @@ Each entity, such as the characters on the player’s team, the NPCs, the enemie
 
 ### Music
 
-Intro - [Chrono Trigger - Corridors of Time [HQ]](https://www.youtube.com/watch?v=BXo3DrXHY8w)
+Intro - [Safari Zone OST - Rocky Tundra](https://drive.google.com/file/d/1ZHHHTJYYD8STaFdX2FeKsZ_Anl02pZf5/view?usp=share_link)
 
 Village/Village leader's house - [Safari Zone OST - Guidance Island](https://drive.google.com/file/d/12naNodp89aEEeri86DbOTzXTP1Y9W5tC/view?usp=share_link)
 
