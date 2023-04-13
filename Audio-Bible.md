@@ -55,7 +55,7 @@ Intro - [Chrono Trigger - Corridors of Time [HQ]](https://www.youtube.com/watch?
 
 Protagonist house - [Chrono Trigger - Morning Sunlight](https://open.spotify.com/track/3TyRmM5vRTrlU33YFvIqTT?si=5a043ebeb3934d74)
 
-Village - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
+Protagonist House - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
 
 Tabern - [Chrono Trigger - Guardia Millenial Fair](https://open.spotify.com/track/7zEYqRGTx25NT86ZCeeUnG?si=29e6b5faa31643c5)
 
