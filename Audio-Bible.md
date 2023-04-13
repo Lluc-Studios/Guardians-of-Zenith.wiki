@@ -59,7 +59,7 @@ Village - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/trac
 
 Tabern - [Chrono Trigger - Guardia Millenial Fair](https://open.spotify.com/track/7zEYqRGTx25NT86ZCeeUnG?si=29e6b5faa31643c5)
 
-Monolith temple - [Chrono Trigger - Schala's Theme [HQ]](https://www.youtube.com/watch?v=bQ6kaNcsw4Q&list=PL44B172CD413BBA12)
+Monolith temple - [Witching Hours loop - Soul loop](https://drive.google.com/file/d/1fs08Sj83Y07rnFrvU28MHNarRSfKZyru/view?usp=share_link)
 
 Lake dungeon - [Octopath Traveller OST - The Riverlands](https://open.spotify.com/track/1anT56ZrRpmLzwmGNdsOUF?si=c12eacd8f652424b)
 
