@@ -53,7 +53,7 @@ Each entity, such as the characters on the player’s team, the NPCs, the enemie
 
 Intro - [Chrono Trigger - Corridors of Time [HQ]](https://www.youtube.com/watch?v=BXo3DrXHY8w)
 
-Village - [Safari Zone OST - Guidance Island](https://drive.google.com/file/d/12naNodp89aEEeri86DbOTzXTP1Y9W5tC/view?usp=share_link)
+Village/Village leader's house - [Safari Zone OST - Guidance Island](https://drive.google.com/file/d/12naNodp89aEEeri86DbOTzXTP1Y9W5tC/view?usp=share_link)
 
 Protagonist House - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
 
