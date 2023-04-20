@@ -109,25 +109,51 @@ _Skylanders: Swap Force (Woodburrow)_
 
 #### Forest
 
-- Concept art
+##### Dead leaf mantis
 
+- Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mantis_enemy.jpg" width="400" >
 
+- Sprites
+
+##### Mutant mushroom
+
+- Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Tree_enemy.png" width="400" >
 
+- Sprites
+
+##### Dryadon, God of trees and plants
+
+- Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG" width="400" >
+
+- Sprites
 
 - Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
 #### Cave
 
-- Concept art
+##### Pixie
 
+- Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo_enemy.jpg" width="400" >
 
+- Sprites
+
+##### Spectrum
+
+- Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Ghost_enemy.png" width="400" >
 
+- Sprites
+
+##### Gashadokuro, God of decayed bones
+
+- Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_boss.png" width="400" >
+
+- Sprites
 
 - Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
