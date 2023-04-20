@@ -79,18 +79,33 @@ _Skylanders: Swap Force (Woodburrow)_
 
 #### Lake
 
+##### Slime frog
+
 - Concept art
-
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_enemy.png" width="400" >
-- Sprites
 
+- Sprites
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_pixel.png" width="400" >
+
+##### Lily Fish
+
+- Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_enemy.png" width="400" > 
-- Sprites
 
+- Sprites
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_pixel.png" width="400" >
+
+##### Naiadon, Goddess of lakes and waterfalls
+
+- Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg" width="400" >
-- Sprites
 
-- Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
+- Sprites
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_pixel.png" width="400" >
+
+
+##### Details 
+[Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
 #### Forest
 
