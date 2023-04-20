@@ -368,7 +368,7 @@ _**Lake Dungeon:**_
 
 ![Slime frog](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Slime_frog.PNG)
 
-* **Name:** Water lily fish
+* **Name:** Lily Fish
 * **Description:** A medium-sized fish that uses the water lily on its head to camouflage and surprise its prey.
 * **Encounter:** This enemy can be found in the lake dungeon.
 * **Skills:** Bite, Tail whipping.
