@@ -175,6 +175,8 @@ We used a very common camera style in RPG games, a 2D top dawn perspective simil
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Camera_img_1.jpg" height="200" >
 
+![Town](https://user-images.githubusercontent.com/99950357/233486706-97faa5a2-f088-4c95-8cc4-85acd46a7afd.PNG)
+
 ## Technical Guidelines
 
 Rules of use and production of our art for all of the team.
