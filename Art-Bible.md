@@ -9,8 +9,8 @@
        *  [Lucca (Ranged Rogue)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lucca-ranged-rogue)
   *  [Non playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#non-playable-characters)
   *  [Enemies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#enemies)
-       *  [Forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#forest)
        *  [Lake](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lake)
+       *  [Forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#forest)
        *  [Cave](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#cave)
 * [Environment](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#environment)
 * [Level of detail](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#level-of-detail)
@@ -77,6 +77,21 @@ _Skylanders: Swap Force (Woodburrow)_
 
 ### Enemies
 
+#### Lake
+
+- Concept art
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_enemy.png" width="400" >
+- Sprites
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_enemy.png" width="400" > 
+- Sprites
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg" width="400" >
+- Sprites
+
+- Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
+
 #### Forest
 
 - Concept art
@@ -86,16 +101,6 @@ _Skylanders: Swap Force (Woodburrow)_
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Tree_enemy.png" width="400" >
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG" width="400" >
-
-- Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
-
-#### Lake
-
-- Concept art
-
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_enemy.png" width="400" >
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_enemy.png" width="400" > 
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg" width="400" >
 
 - Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
