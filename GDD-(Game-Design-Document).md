@@ -391,7 +391,7 @@ _**Forest Dungeon:**_
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Dead_leaf_mantis.jpg" width="250" height="375">
 
-* **Name:** Mutant plant
+* **Name:** Mutant mushroom
 * **Description:** A plant that has been mutated due to corruption, growing abnormally large and with unusual features.
 * **Encounter:** This enemy can be found in the forest dungeon.
 * **Skills:** Spore, Vine whip.
