@@ -57,7 +57,7 @@ Village/Village leader's house - [Safari Zone OST - Guidance Island](https://dri
 
 Protagonist House - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
 
-Tabern - [Chrono Trigger - Guardia Millenial Fair](https://open.spotify.com/track/7zEYqRGTx25NT86ZCeeUnG?si=29e6b5faa31643c5)
+Tavern - [Chrono Trigger - Guardia Millenial Fair](https://open.spotify.com/track/7zEYqRGTx25NT86ZCeeUnG?si=29e6b5faa31643c5)
 
 Smithing shop - [Medieval Music Instrumental - Blacksmith's Forge](https://www.youtube.com/watch?v=jhlncTqYdZ4)
 
@@ -69,19 +69,20 @@ Forest dungeon - [Safari Zone OST - Azalea Forest](https://drive.google.com/file
 
 Cave dungeon - [Chrono Trigger - Ruined World](https://open.spotify.com/track/3aKOahJOvmvBVj9dzEFHjh?si=260a65598274414f)
 
-Final boss - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3nCBB1ag6GlxLtuH11FRXa?si=d61b328b8625415e)
+Battle - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3nCBB1ag6GlxLtuH11FRXa?si=d61b328b8625415e)
 
 
 ### Entities
 
 #### NPCs
-[NPC_1](https://drive.google.com/file/d/1uimV8tNMBo-WXmTzRLknz35rWGOAyeSl/view?usp=share_link)
+Taverner Fx - [Taverner FX](https://drive.google.com/file/d/1rbMrFSij7VIAWv6YHSVXcuWMSxqVCVSF/view?usp=share_link)
 
 #### Enemies
 [Enemies_1](https://drive.google.com/file/d/1MWm_l4qo4pTkD_xStnwoJOK7XT51nZEz/view?usp=sharing)
-
-#### Bosses
 [Boss_Roar](https://drive.google.com/file/d/1qWMl3Jd2RSAcrGJsglpTeNXjhlNfLaXe/view?usp=share_link)
+
+#### Playable Characters
+
 
 
 ## Sound Effects
@@ -94,7 +95,7 @@ Tavern - [Tavern ambiance](https://drive.google.com/file/d/1q3I96-UKnGzee2ebyx7e
 
 ### Produced by actions 
 
-Puzzle sound - [Lever](https://drive.google.com/file/d/1ae4pz4Sofn7vo_DHahry6THED1PzFI_1/view?usp=share_link)
+Puzzle sound - [Puzzle sound](https://drive.google.com/file/d/1ae4pz4Sofn7vo_DHahry6THED1PzFI_1/view?usp=share_link)
 
 Open Chest - [Chest](https://drive.google.com/file/d/1DveeX3cCnAgdTfXAYaLBH5ZHUPEdT7IL/view?usp=share_link)
 
