@@ -90,7 +90,7 @@ Final boss - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3
 
 Waterfall - [Waterfall](https://drive.google.com/file/d/1-VD_DNe1z9_KbixAL-xVa42eMnMTV7Rd/view?usp=share_link)
 
-Tavern - 
+Tavern - [Tavern ambiance](https://drive.google.com/file/d/1q3I96-UKnGzee2ebyx7eUtK6ZGU5AhpT/view?usp=share_link)
 
 ### Produced by actions 
 
@@ -98,19 +98,21 @@ Puzzle sound - [Lever](https://drive.google.com/file/d/1ae4pz4Sofn7vo_DHahry6THE
 
 Open Chest - [Chest](https://drive.google.com/file/d/1DveeX3cCnAgdTfXAYaLBH5ZHUPEdT7IL/view?usp=share_link)
 
-Item Obtained - [Correct](https://drive.google.com/file/d/1LKbfrwqTC0eqwyKEgdQvvbHmDbfDkY5B/view?usp=share_link)
+Open door - [Door FX](https://drive.google.com/file/d/1mq1sP3Fr7aTw3N3zBYlbQnum8a4ckTzi/view?usp=share_link)
 
-Open door - 
+Buy item - [Buy item](https://drive.google.com/file/d/1fy8H0u83YxsSn9e_gTgKkgqCLGmiHt_5/view?usp=share_link)
 
-Buy item - 
+Sell item - [Sell item](https://drive.google.com/file/d/1bK76TPJCFBJZ21xe8l4y6e8W52584XI8/view?usp=share_link)
 
-Sell item - 
+Dialogue FX - [Dialogue FX](https://drive.google.com/file/d/1P4MeN6zRM6XlOF4lwAt_-0r5E7w38HmV/view?usp=share_link)
 
-Dialogue FX - 
+Weapon upgrade in Smithing shop - [Weapon Upgrade](https://drive.google.com/file/d/1WXZwvHcFtjDG6NS32dvOYKorRdc7jrLd/view?usp=share_link)
 
-Weapon upgrade in Smithing shop - 
+Start battle - [Start battle FX](https://drive.google.com/file/d/10A34BMv7P6TjAqzfRgLviAshCcMt5sxR/view?usp=share_link)
 
-Start battle - 
+Win battle - [Win FX](https://drive.google.com/file/d/1vJ9NaqMfn0933LWu-7ifs8sMjMvD-lt5/view?usp=share_link)
+
+Loose battle - [Loose FX](https://drive.google.com/file/d/1aSg30PQ9-ZwpSxDUrbBtx1jskWD-5TVT/view?usp=share_link)
 
 ### UI
 
