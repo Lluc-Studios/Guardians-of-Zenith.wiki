@@ -9,7 +9,7 @@ Guardians of Zenith happens in one island in the sky called Zenith, protected by
 
 ![Lluc Studios Logo](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Lluc_Studios_Logo.jpg)
 
-# Team Members
+# Developers
 
 **Sergio Corona Gómez**
 - Team Lead, Management
