@@ -100,7 +100,25 @@ Enemy attack 3 - [Attack3](https://drive.google.com/file/d/14NTw-CkIA1-43dFR2xW_
 
 #### Playable Characters
 
+Use health potion - [Health potion]()
 
+Use mana potion - [Mana potion]()
+
+Use strength elixir - [Strength elixir]()
+
+Use defense elixir - [Defense elixir]()
+
+Magic sword attack - [Sord attack]()
+
+Bow attack - [Bow attack]()
+
+Magic attack - [Magic attack]()
+
+Laurea hurt - [Laurea hurt]()
+
+Lapis hurt - [Lapis hurt]()
+
+Lucca hurt - [Lucca hurt]()
 
 ## Sound Effects
 
