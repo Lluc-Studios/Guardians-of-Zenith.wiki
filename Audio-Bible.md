@@ -103,17 +103,17 @@ Open door - [Door FX](https://drive.google.com/file/d/14lvX6CqPc7A4Xt-mT1Nns_yY8
 
 Buy item - [Buy item](https://drive.google.com/file/d/1gwM3SyCb5CPXKSHObXDhE7E18j1QZoeU/view?usp=sharing)
 
-Sell item - [Sell item](https://drive.google.com/file/d/1bK76TPJCFBJZ21xe8l4y6e8W52584XI8/view?usp=share_link)
+Sell item - [Sell item](https://drive.google.com/file/d/1oor3XfMCJ57pQNuveG6-DE7NR6x1d16H/view?usp=sharing)
 
-Dialogue FX - [Dialogue FX](https://drive.google.com/file/d/1P4MeN6zRM6XlOF4lwAt_-0r5E7w38HmV/view?usp=share_link)
+Dialogue FX - [Dialogue FX](https://drive.google.com/file/d/1NlUin4nN2h94Kdqtx2B-WnxBFtUz_pM0/view?usp=sharing)
 
-Weapon upgrade in Smithing shop - [Weapon Upgrade](https://drive.google.com/file/d/1WXZwvHcFtjDG6NS32dvOYKorRdc7jrLd/view?usp=share_link)
+Weapon upgrade in Smithing shop - [Weapon Upgrade](https://drive.google.com/file/d/1_fkjgy_mysXwAxA6VxwtTfoAAfsMt_cr/view?usp=sharing)
 
-Start battle - [Start battle FX](https://drive.google.com/file/d/10A34BMv7P6TjAqzfRgLviAshCcMt5sxR/view?usp=share_link)
+Start battle - [Start battle FX](https://drive.google.com/file/d/1o3Gyu-ft82L3uS39aGp_9feuF7BLQsO-/view?usp=sharing)
 
-Win battle - [Win FX](https://drive.google.com/file/d/1vJ9NaqMfn0933LWu-7ifs8sMjMvD-lt5/view?usp=share_link)
+Win battle - [Win FX](https://drive.google.com/file/d/1-JAP_aE0QZfWI5ekO0IaRuVnz5pH3Q4y/view?usp=sharing)
 
-Loose battle - [Loose FX](https://drive.google.com/file/d/1aSg30PQ9-ZwpSxDUrbBtx1jskWD-5TVT/view?usp=share_link)
+Loose battle - [Loose FX](https://drive.google.com/file/d/1i1iu71km4dkDDxjcQCyKm3XZdJ42eWYo/view?usp=sharing)
 
 ### UI
 
