@@ -51,26 +51,29 @@ Each entity, such as the characters on the player’s team, the NPCs, the enemie
 
 ### Music
 
-Intro - [Safari Zone OST - Rocky Tundra](https://drive.google.com/file/d/1ZHHHTJYYD8STaFdX2FeKsZ_Anl02pZf5/view?usp=share_link)
+Intro - [Safari Zone OST - Rocky Tundra](https://drive.google.com/file/d/1P6RuorYkRODp4EWgv4tKDZ6cGY-48MT9/view?usp=sharing)
 
-Village/Village leader's house - [Safari Zone OST - Guidance Island](https://drive.google.com/file/d/12naNodp89aEEeri86DbOTzXTP1Y9W5tC/view?usp=share_link)
+Village/Village leader's house - [Safari Zone OST - Guidance Island](https://drive.google.com/file/d/1dAbJX5ntfBBH8Bzd3rrbiPS1yV1Tf9TI/view?usp=sharing)
 
-Protagonist House - [Octopath Traveller OST - Tranquil Days](https://open.spotify.com/track/0OzizVDcj8rJTNtP4clb7D?si=b61908564d074d4f)
+Protagonist House - [Octopath Traveller OST - Tranquil Days](https://drive.google.com/file/d/1F_Ry9AGHss8j0mSb2M1B7rdQKfEoT6Xw/view?usp=sharing)
 
-Tavern - [Chrono Trigger - Guardia Millenial Fair](https://open.spotify.com/track/7zEYqRGTx25NT86ZCeeUnG?si=29e6b5faa31643c5)
+Tavern - [Chrono Trigger - Guardia Millenial Fair](https://drive.google.com/file/d/176xpy1i5UwUo0u_gpwO30dUpBow3iXOy/view?usp=sharing)
 
-Smithing shop - [Medieval Music Instrumental - Blacksmith's Forge](https://www.youtube.com/watch?v=jhlncTqYdZ4)
+Smithing shop - [Medieval Music Instrumental - Blacksmith's Forge](https://drive.google.com/file/d/1KhIpPNyHWOcB8loub3ozbpQv5p_3E00m/view?usp=sharing)
 
-Monolith temple - [Witching Hours loop - Soul loop](https://drive.google.com/file/d/1fs08Sj83Y07rnFrvU28MHNarRSfKZyru/view?usp=share_link)
+Monolith temple - [Witching Hours loop - Soul loop](https://drive.google.com/file/d/1M7WR0g_MwvxEYQCUVgXQxJdvuqDCk757/view?usp=sharing)
 
-Lake dungeon - [Octopath Traveller OST - The Riverlands](https://open.spotify.com/track/1anT56ZrRpmLzwmGNdsOUF?si=c12eacd8f652424b)
+Lake dungeon - [Octopath Traveller OST - The Riverlands](https://drive.google.com/file/d/1E0Ttni1sz-PXUNyjFFrqZoyouRrnvati/view?usp=sharing)
 
-Forest dungeon - [Safari Zone OST - Azalea Forest](https://drive.google.com/file/d/10-YY7vBuabUNo5I0FWNido8IQTkP3S6b/view?usp=share_link)
+Forest dungeon - [Safari Zone OST - Azalea Forest](https://drive.google.com/file/d/11rFBUsJcquVjb4CEBVxQJlW-CQC617g2/view?usp=sharing)
 
-Cave dungeon - [Chrono Trigger - Ruined World](https://open.spotify.com/track/3aKOahJOvmvBVj9dzEFHjh?si=260a65598274414f)
+Cave dungeon - [Chrono Trigger - Ruined World](https://drive.google.com/file/d/10ClUMvk7cj0I8EHY-VgIWLdtTopIeK-m/view?usp=sharing)
 
-Battle - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3nCBB1ag6GlxLtuH11FRXa?si=d61b328b8625415e)
+Battle - [Octopath Traveller OST - Tension](https://drive.google.com/file/d/1z2QGbnHi95lmWrMl5VgUqpqzQ-PzcJjw/view?usp=sharing)
 
+Options menu in-game - [The Binding of Isaac (Rebirth) OST - Murmur of the Harvestman](https://drive.google.com/file/d/1ONNvR3qlpD7modSO_LO467FZtXcCOFH-/view?usp=sharing)
+
+Silence sound for back-end purposes - [Silence](https://drive.google.com/file/d/18Op_Wa5YijflTYLGZKqybEkWC5tVMBPt/view?usp=sharing)
 
 ### Entities
 
