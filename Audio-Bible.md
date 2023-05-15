@@ -99,9 +99,9 @@ Puzzle sound - [Puzzle sound](https://drive.google.com/file/d/1ae4pz4Sofn7vo_DHa
 
 Open Chest - [Chest](https://drive.google.com/file/d/1DveeX3cCnAgdTfXAYaLBH5ZHUPEdT7IL/view?usp=share_link)
 
-Open door - [Door FX](https://drive.google.com/file/d/1mq1sP3Fr7aTw3N3zBYlbQnum8a4ckTzi/view?usp=share_link)
+Open door - [Door FX](https://drive.google.com/file/d/14lvX6CqPc7A4Xt-mT1Nns_yY8Ejq_a9H/view?usp=sharing)
 
-Buy item - [Buy item](https://drive.google.com/file/d/1fy8H0u83YxsSn9e_gTgKkgqCLGmiHt_5/view?usp=share_link)
+Buy item - [Buy item](https://drive.google.com/file/d/1gwM3SyCb5CPXKSHObXDhE7E18j1QZoeU/view?usp=sharing)
 
 Sell item - [Sell item](https://drive.google.com/file/d/1bK76TPJCFBJZ21xe8l4y6e8W52584XI8/view?usp=share_link)
 
