@@ -100,25 +100,25 @@ Enemy attack 3 - [Attack3](https://drive.google.com/file/d/14NTw-CkIA1-43dFR2xW_
 
 #### Playable Characters
 
-Use health potion - [Health potion]()
+Use health potion - [Health potion](https://drive.google.com/file/d/1M8-1HNUXEE4h8lDAgvrXGeTggMrPFEGK/view?usp=sharing)
 
-Use mana potion - [Mana potion]()
+Use mana potion - [Mana potion](https://drive.google.com/file/d/1Vigo6prmajxvJmoSDtxwCs6rIyZGKAeG/view?usp=sharing)
 
-Use strength elixir - [Strength elixir]()
+Use strength elixir - [Strength elixir](https://drive.google.com/file/d/1OF3ZJc7bQkA9kjaJU_vVUtpfVo4X7-Oh/view?usp=sharing)
 
-Use defense elixir - [Defense elixir]()
+Use defense elixir - [Defense elixir](https://drive.google.com/file/d/1WLyc2NWeJ4ic0HkTYbiHzk7E5kg9Z08q/view?usp=sharing)
 
-Magic sword attack - [Sord attack]()
+Magic sword attack - [Sord attack](https://drive.google.com/file/d/1U4_Eh3dkZp5grv21Bw9h8Ci-TAWp7YVf/view?usp=sharing)
 
-Bow attack - [Bow attack]()
+Bow attack - [Bow attack](https://drive.google.com/file/d/1vZV5I0Tvo8tEMCjAWnwe4rg5OFGhwisg/view?usp=sharing)
 
-Magic attack - [Magic attack]()
+Magic attack - [Magic attack](https://drive.google.com/file/d/11w8Tn594gepdNm9m8SU1FguiwudBowE0/view?usp=sharing)
 
-Laurea hurt - [Laurea hurt]()
+Laurea hurt - [Laurea hurt](https://drive.google.com/file/d/1mU5ZJgf5B6zS6H-0lXwBDaTuDXiiZF-G/view?usp=sharing)
 
-Lapis hurt - [Lapis hurt]()
+Lapis hurt - [Lapis hurt](https://drive.google.com/file/d/1gwzb7iV4glSa2heJJpv4WZiWF3oMnnQz/view?usp=sharing)
 
-Lucca hurt - [Lucca hurt]()
+Lucca hurt - [Lucca hurt](https://drive.google.com/file/d/19HLT2nctvIDRmSDzW7CfuvcEuN6y0GlG/view?usp=sharing)
 
 ## Sound Effects
 
