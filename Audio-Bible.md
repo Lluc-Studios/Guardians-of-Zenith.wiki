@@ -78,8 +78,16 @@ Battle - [Octopath Traveller OST - Tension](https://open.spotify.com/track/3nCBB
 Taverner Fx - [Taverner FX](https://drive.google.com/file/d/1rbMrFSij7VIAWv6YHSVXcuWMSxqVCVSF/view?usp=share_link)
 
 #### Enemies
-[Enemies_1](https://drive.google.com/file/d/1MWm_l4qo4pTkD_xStnwoJOK7XT51nZEz/view?usp=sharing)
-[Boss_Roar](https://drive.google.com/file/d/1qWMl3Jd2RSAcrGJsglpTeNXjhlNfLaXe/view?usp=share_link)
+Generic enemy FX 1 - [Enemies_1](https://drive.google.com/file/d/1hYDGJ7UZoenxFKSg5HT4yjN8H0at_4Qd/view?usp=sharing)
+Generic enemy FX 2 - [Enemies_2](https://drive.google.com/file/d/16udXFBGV6VGuv9UF4QzmiaWYfFUxLH_1/view?usp=sharing)
+Boss FX - [Boss_Roar](https://drive.google.com/file/d/1O9RtFRwBc9SMKAY4ztdTnrnUYzvU4Gg3/view?usp=sharing)
+Siren FX - [Siren](https://drive.google.com/file/d/1xZcGCwr8jDGlpKPTJyFnk9Yc0YwSC1M1/view?usp=sharing)
+Enemy hurt 1 - [Hurt1](https://drive.google.com/file/d/1PsfcStRUtJXe8gKdx4dB_Ie95CPK112k/view?usp=sharing)
+Enemy hurt 2 - [Hurt2](https://drive.google.com/file/d/1Nt4_1e7bKO5ENAplbivWzmrL_udLcuXr/view?usp=sharing)
+Enemy hurt 3 - [Hurt3](https://drive.google.com/file/d/1zAPC7Z8fUDS_anIS6Xc3vSS1uKkYPJLy/view?usp=sharing)
+Enemy attack 1 - [Attack1](https://drive.google.com/file/d/15X_eVd-V2_DQq5RGm04QyBUsH-FvsINb/view?usp=sharing)
+Enemy attack 2 - [Attack2](https://drive.google.com/file/d/1gKkJ2eeL3tnbgSapRRaiLO1xxtkls1Hb/view?usp=sharing)
+Enemy attack 3 - [Attack3](https://drive.google.com/file/d/14NTw-CkIA1-43dFR2xW_CiV5deKb_0rW/view?usp=sharing)
 
 #### Playable Characters
 
@@ -96,23 +104,14 @@ Tavern - [Tavern ambiance](https://drive.google.com/file/d/1q3I96-UKnGzee2ebyx7e
 ### Produced by actions 
 
 Puzzle sound - [Puzzle sound](https://drive.google.com/file/d/1ae4pz4Sofn7vo_DHahry6THED1PzFI_1/view?usp=share_link)
-
 Open Chest - [Chest](https://drive.google.com/file/d/1DveeX3cCnAgdTfXAYaLBH5ZHUPEdT7IL/view?usp=share_link)
-
 Open door - [Door FX](https://drive.google.com/file/d/14lvX6CqPc7A4Xt-mT1Nns_yY8Ejq_a9H/view?usp=sharing)
-
 Buy item - [Buy item](https://drive.google.com/file/d/1gwM3SyCb5CPXKSHObXDhE7E18j1QZoeU/view?usp=sharing)
-
 Sell item - [Sell item](https://drive.google.com/file/d/1oor3XfMCJ57pQNuveG6-DE7NR6x1d16H/view?usp=sharing)
-
 Dialogue FX - [Dialogue FX](https://drive.google.com/file/d/1NlUin4nN2h94Kdqtx2B-WnxBFtUz_pM0/view?usp=sharing)
-
 Weapon upgrade in Smithing shop - [Weapon Upgrade](https://drive.google.com/file/d/1_fkjgy_mysXwAxA6VxwtTfoAAfsMt_cr/view?usp=sharing)
-
 Start battle - [Start battle FX](https://drive.google.com/file/d/1o3Gyu-ft82L3uS39aGp_9feuF7BLQsO-/view?usp=sharing)
-
 Win battle - [Win FX](https://drive.google.com/file/d/1-JAP_aE0QZfWI5ekO0IaRuVnz5pH3Q4y/view?usp=sharing)
-
 Loose battle - [Loose FX](https://drive.google.com/file/d/1i1iu71km4dkDDxjcQCyKm3XZdJ42eWYo/view?usp=sharing)
 
 ### UI
@@ -125,30 +124,18 @@ Computer sound played when the user pauses the game
 All options in the main menu have a popup sound effect when clicked, options inside each category play a computer-like selection sound:
 
 Play - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
-
 New - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
-
 Load - [Select](https://drive.google.com/file/d/1JV6OHMPcIUGPaOQiUQFh29GD5Gi-fjZJ/view?usp=share_link)
-
 Back - [Back](https://drive.google.com/file/d/17VjzJHoS0ZBLxSCo1C79WmTGv1403dHP/view?usp=share_link)
-
 Options - [Select](https://drive.google.com/file/d/1JV6OHMPcIUGPaOQiUQFh29GD5Gi-fjZJ/view?usp=share_link)
-
 Sound - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
-
 Screen - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
-
 FPS - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
-
 Back - [Back](https://drive.google.com/file/d/17VjzJHoS0ZBLxSCo1C79WmTGv1403dHP/view?usp=share_link)
-
 Credits - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
-
 Exit game - [Play](https://drive.google.com/file/d/1K7HJh_Y6uRz22A5NjcXIJcCQYH-mJIt0/view?usp=share_link)
 
-
 Yes - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
-
 No - [Click](https://drive.google.com/file/d/15DFdg58DsuLb7BmW6zpo-tPxBetMSQsX/view?usp=share_link)
 
 ### Dialogue
