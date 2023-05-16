@@ -75,6 +75,15 @@ Options menu in-game - [The Binding of Isaac (Rebirth) OST - Murmur of the Harve
 
 Silence sound for back-end purposes - [Silence](https://drive.google.com/file/d/18Op_Wa5YijflTYLGZKqybEkWC5tVMBPt/view?usp=sharing)
 
+
+## Sound Effects
+
+### Ambiance
+
+Waterfall - [Waterfall](https://drive.google.com/file/d/1-VD_DNe1z9_KbixAL-xVa42eMnMTV7Rd/view?usp=share_link)
+
+Tavern - [Tavern ambiance](https://drive.google.com/file/d/1q3I96-UKnGzee2ebyx7eUtK6ZGU5AhpT/view?usp=share_link)
+
 ### Entities
 
 #### NPCs
@@ -122,14 +131,6 @@ Laurea hurt - [Laurea hurt](https://drive.google.com/file/d/1mU5ZJgf5B6zS6H-0lXw
 Lapis hurt - [Lapis hurt](https://drive.google.com/file/d/1gwzb7iV4glSa2heJJpv4WZiWF3oMnnQz/view?usp=sharing)
 
 Lucca hurt - [Lucca hurt](https://drive.google.com/file/d/19HLT2nctvIDRmSDzW7CfuvcEuN6y0GlG/view?usp=sharing)
-
-## Sound Effects
-
-### Ambiance
-
-Waterfall - [Waterfall](https://drive.google.com/file/d/1-VD_DNe1z9_KbixAL-xVa42eMnMTV7Rd/view?usp=share_link)
-
-Tavern - [Tavern ambiance](https://drive.google.com/file/d/1q3I96-UKnGzee2ebyx7eUtK6ZGU5AhpT/view?usp=share_link)
 
 ### Produced by actions 
 
