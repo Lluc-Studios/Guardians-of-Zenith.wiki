@@ -38,6 +38,8 @@ _Skylanders: Swap Force (Woodburrow)_
 
 ## Characters
 
+***
+
 ### Playable characters
 
 #### Laurea (Warrior)
@@ -45,7 +47,17 @@ _Skylanders: Swap Force (Woodburrow)_
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea_concept.JPG" width="400" >
 
 - Sprites
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea_pixel.png" width="400" >
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Idle_1.gif" width="100" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Idle_2.gif" width="100" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Idle_3.gif" width="100" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Idle_4.gif" width="100" >
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Walk_1.gif" width="100" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Walk_4.gif" width="100" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Walk_2.gif" width="100" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Walk_3.gif" width="100" >
+
 
 - Details: [Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
 
@@ -65,6 +77,8 @@ _Skylanders: Swap Force (Woodburrow)_
 
 - Details: [Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
 
+***
+
 ### Non playable characters
 
 - Concept art
@@ -74,6 +88,8 @@ _Skylanders: Swap Force (Woodburrow)_
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Slimes_concept%20art.png" width="400" >
 
 - Details: [NPC GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#npcs)
+
+***
 
 ### Enemies
 
@@ -107,6 +123,8 @@ _Skylanders: Swap Force (Woodburrow)_
 ##### Details 
 [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
+***
+
 #### Forest
 
 ##### Dead leaf mantis
@@ -131,6 +149,8 @@ _Skylanders: Swap Force (Woodburrow)_
 - Sprites
 
 - Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
+
+***
 
 #### Cave
 
