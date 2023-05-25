@@ -1,4 +1,4 @@
-## [Home](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
+# [Home](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki)
 
 [1. GDD (Game Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document))
 
