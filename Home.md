@@ -22,19 +22,3 @@ Guardians of Zenith happens in one island in the sky called Zenith, protected by
 | QA | QA |UI|Art|Art|
 |Code|Code|Code|Code|UI|
 | Github account: [Llucaieaie](https://github.com/Llucaieaie) | Github account: [Nixonbit3](https://github.com/Nixonbit3) |Github account: [Maksym203](https://github.com/Maksym203)|Github account: [Luxary-92](https://github.com/Luxary-92)|Github account: [Hacienda69](https://github.com/Hacienda69)|
-
-# Index sections
-
-[1. GDD (Game Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document))
-
-[2. TDD (Tech Design Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/TDD-(Tech-Design-Document))
-
-[3. Production Plan](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Production-Plan)
-
-[4. GUI Design Document](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GUI-Design-Document)
-
-[5. Art Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible)
-
-[6. Audio Bible](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Audio-Bible)
-
-[7. QA Workflow](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/QA-Workflow)
