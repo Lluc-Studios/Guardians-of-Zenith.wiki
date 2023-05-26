@@ -100,9 +100,7 @@ _Skylanders: Swap Force (Woodburrow)_
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_enemy.png" width="400" >
 
-- Sprites
-
-Movment
+- Sprites Movment
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Animaton/Slimefrog_Idle_1.gif" height="200" >
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Animaton/Slimefrog_Idle_2.gif" height="200" >
@@ -113,7 +111,7 @@ Movment
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Animaton/Slimefrog_Walk_3.gif" height="200" >
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Animaton/Slimefrog_Walk_4.gif" height="200" >
 
-Combat
+- Sprites Combat
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_pixel.png" height="200" >
 
@@ -122,7 +120,7 @@ Combat
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_enemy.png" width="400" > 
 
-- Sprites
+- Sprites Combat
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_pixel.png" height="200" >
 
 ##### Naiadon, Goddess of lakes and waterfalls
@@ -130,8 +128,7 @@ Combat
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg" width="400" >
 
-- Sprites
-
+- Sprites Combat
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_pixel.png" height="400" >
 
 
@@ -148,21 +145,24 @@ Combat
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mantis_enemy.jpg" width="400" >
 
-- Sprites
+- Sprites Combat
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mantis_pixel.png" height="200" >
 
 ##### Mutant mushroom
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Tree_enemy.png" width="400" >
 
-- Sprites
+- Sprites Combat
+
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mushroom_pixel.png" height="200" >
 
 ##### Dryadon, God of trees and plants
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG" width="400" >
 
-- Sprites
+- Sprites Combat
 
 - Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
@@ -175,21 +175,21 @@ Combat
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo_enemy.jpg" width="400" >
 
-- Sprites
+- Sprites Combat
 
 ##### Spectrum
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Ghost_enemy.png" width="400" >
 
-- Sprites
+- Sprites Combat
 
 ##### Gashadokuro, God of decayed bones
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_boss.png" width="400" >
 
-- Sprites
+- Sprites Combat
 
 - Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
