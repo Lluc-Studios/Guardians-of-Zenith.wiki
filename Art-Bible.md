@@ -9,7 +9,7 @@
        *  [Lucca (Ranged Rogue)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#lucca-ranged-rogue)
   *  [Non playable characters](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#non-playable-characters)
   *  [Enemies](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#enemies-lake)
-       *  [Lake](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#enemies-lakee)
+       *  [Lake](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#enemies-lake)
        *  [Forest](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#enemies-forest)
        *  [Cave](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#enemies-cave)
 * [Environment](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/Art-Bible#environment)
