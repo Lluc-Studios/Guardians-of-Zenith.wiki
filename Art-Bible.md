@@ -28,17 +28,15 @@ For our 2D RPG video game we have decided to use  pixel art. That not only descr
 
 As the game takes places in an island floating through the sky, our main inspirations are The Legend of Zelda: Skyward Sword, and the Skylanders franchise, both of which are games that take place in similar locations, in archipelagos above the clouds.
 
-![The Legend of Zelda: Skyward Sword (Altárea)](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Alt%C3%A1rea.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Alt%C3%A1rea.png" width="400" >
 
 _The Legend of Zelda: Skyward Sword (Altárea)_
 
-![Skylanders: Swap Force (Woodburrow)](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Woodburrow.png)
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Woodburrow.png" width="400" >
 
 _Skylanders: Swap Force (Woodburrow)_
 
 ## Characters
-
-***
 
 ### Playable characters
 
@@ -46,8 +44,7 @@ _Skylanders: Swap Force (Woodburrow)_
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Laurea_concept.JPG" width="400" >
 
-- Sprites
-
+- Sprites map
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Idle_1.gif" width="100" >
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Idle_2.gif" width="100" >
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Idle_3.gif" width="100" >
@@ -58,6 +55,7 @@ _Skylanders: Swap Force (Woodburrow)_
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Walk_2.gif" width="100" >
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Animaciones/Walk_3.gif" width="100" >
 
+- Sprites combat
 
 - Details: [Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
 
@@ -65,15 +63,23 @@ _Skylanders: Swap Force (Woodburrow)_
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis_concept.jpg" width="400" >
 
-- Sprites
+- Sprites map
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lapis_pixel.png" width="400" >
+
+- Sprites combat
 
 - Details: [Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
 
 #### Lucca (Ranged Rogue)
+
 - Concept art
-- Sprites
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lucca_concept.png" width="400">
+
+- Sprites map
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Characters/Lucca_pixel.png" width="400" >
+
+- Sprites combat
+
 
 - Details: [Protagonists GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#protagonists)
 
@@ -89,13 +95,13 @@ _Skylanders: Swap Force (Woodburrow)_
 
 - Details: [NPC GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#npcs)
 
+- Sprites map
+
 ***
 
-### Enemies
+### Enemies Lake
 
-#### Lake
-
-##### Slime frog
+#### Slime frog
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_enemy.png" width="400" >
@@ -115,32 +121,45 @@ _Skylanders: Swap Force (Woodburrow)_
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_pixel.png" height="200" >
 
-##### Lily Fish
+- Sprites Types
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_pixel_1.png" height="200" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_pixel_2.png" height="200" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_pixel_3.png" height="200" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_pixel_4.png" height="200" >
+
+#### Lily Fish
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_enemy.png" width="400" > 
 
+- Sprites Map
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_map.png" height="200" >
+
 - Sprites Combat
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_pixel.png" height="200" >
 
-##### Naiadon, Goddess of lakes and waterfalls
+- Sprites variations
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Fish_pixel_1.png" height="200" >
+
+#### Naiadon, Goddess of lakes and waterfalls
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_boss.jpg" width="400" >
 
-- Sprites Combat
+- Sprites Map
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_pixel.png" height="400" >
 
-
+- Sprites variations
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Sirena_combat.png" height="500" >
 
 ##### Details 
 [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
 ***
 
-#### Forest
+### Enemies Forest
 
-##### Dead leaf mantis
+#### Dead leaf mantis
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mantis_enemy.jpg" width="400" >
@@ -148,7 +167,7 @@ _Skylanders: Swap Force (Woodburrow)_
 - Sprites Combat
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mantis_pixel.png" height="200" >
 
-##### Mutant mushroom
+#### Mutant mushroom
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Tree_enemy.png" width="400" >
@@ -157,34 +176,38 @@ _Skylanders: Swap Force (Woodburrow)_
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mushroom_pixel.png" height="200" >
 
-##### Dryadon, God of trees and plants
+#### Dryadon, God of trees and plants
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_boss.PNG" width="400" >
 
+- Sprites Map
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_pixel.png" height="400" >
+
 - Sprites Combat
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Maskara_combat.png" height="500" >
 
 - Details: [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
 
 ***
 
-#### Cave
+### Enemies cave
 
-##### Pixie
+#### Pixie
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo_enemy.jpg" width="400" >
 
 - Sprites Combat
 
-##### Spectrum
+#### Spectrum
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Ghost_enemy.png" width="400" >
 
 - Sprites Combat
 
-##### Gashadokuro, God of decayed bones
+#### Gashadokuro, God of decayed bones
 
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_boss.png" width="400" >
