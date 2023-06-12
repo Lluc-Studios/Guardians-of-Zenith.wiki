@@ -174,7 +174,7 @@ _Skylanders: Swap Force (Woodburrow)_
 
 - Sprites Combat
 
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mushroom_pixel.png" height="200" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Mushroom_pixel.png" width="200" >
 
 #### Dryadon, God of trees and plants
 
