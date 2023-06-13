@@ -200,7 +200,7 @@ _Skylanders: Swap Force (Woodburrow)_
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo_enemy.jpg" width="400" >
 
 - Sprites Combat
-<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo_pixel.png" width="400" >
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Duendecillo_pixel.png" width="300" >
 
 
 #### Spectrum
@@ -215,7 +215,11 @@ _Skylanders: Swap Force (Woodburrow)_
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_boss.png" width="400" >
 
+- Sprites Map
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_pixel.png" height="600" >
+
 - Sprites Combat
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Bosses/Esqueleto_combat.png" height="800" >
 
 ##### Details 
 [Enemies GDD-(Game-Design-Document)](https://github.com/Lluc-Studios/Guardians-of-Zenith/wiki/GDD-(Game-Design-Document)#enemies)
