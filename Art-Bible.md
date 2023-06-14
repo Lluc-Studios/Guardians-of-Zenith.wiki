@@ -106,7 +106,7 @@ _Skylanders: Swap Force (Woodburrow)_
 - Concept art
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Frog_enemy.png" width="400" >
 
-- Sprites Movment
+- **(NOT USED)** Sprites Movment 
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Animaton/Slimefrog_Idle_1.gif" height="200" >
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Animaton/Slimefrog_Idle_2.gif" height="200" >
@@ -209,6 +209,7 @@ _Skylanders: Swap Force (Woodburrow)_
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Ghost_enemy.png" width="400" >
 
 - Sprites Combat
+<img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Art/Enemies/Ghost_pixel.png" width="300" >
 
 #### Gashadokuro, God of decayed bones
 
