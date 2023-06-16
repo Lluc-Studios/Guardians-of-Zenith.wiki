@@ -71,19 +71,17 @@ Laurea, accompanied by the friends she will make along the way, must go through 
 ## Gameplay, features & mechanics
 
 ### Objectives
-The main objective of the game is to defeat Abaddon, an evil God who seeks to steal the power of the protector god of the island. To achieve this objective, players must complete short-term goals such as exploration and earning money to purchase new items. Mid-term goals involve strengthening the character and conquering the bosses in each dungeon. The ultimate long-term objective is to defeat Abaddon and restore peace to the island.
+The main objective of the game is to defeat the 3 corrupted gods. To achieve this objective, players must complete short-term goals such as exploration and solve puzzles. Mid-term goals involve strengthening the characters. The ultimate long-term objective is to defeat the 3 corrupted bosses.
 
-To achieve these objectives, players must clear the three dungeons, battle against enemies, and explore the map. The dungeons will unlock gradually, with the second and third dungeons becoming accessible after the completion of the first. It is essential to conquer all three dungeons before confronting the final boss.
+To achieve these objectives, players must clear the three dungeons, battle against enemies, and explore the map. Dungeons can be completed in any order. It is essential to solve any puzzles to conquer all three dungeons.
 
 ### Win/Lose Condition
 
-This game has defined clear win/lose conditions for combat. You win a combat by defeating all the enemies present. On the other hand, if all of your available characters are defeated by the enemies, you lose the combat. Losing a combat will result in your characters appearing back at their house. As a long-term victory condition, you must defeat all the bosses, including the final boss.
+This game has defined clear win/lose conditions for combat. You win a combat by defeating all the enemies present. On the other hand, if all of your available characters are defeated by the enemies, you lose the combat. Losing a combat will result in your characters appearing back at their house. As a long-term victory condition, you must defeat all the bosses.
 
 ### Inventory
 
 The inventory will be a small bag that will hold items such as:
-* **Weapons:** List of weapons that characters can equip to raise stats.
-* **Artifacts:** List of artifacts that characters can equip to raise stats
 * **Consumables:** List of consumibles that charcaters can use in or out of combat.
 * **Key items:** List of objects that will be kept in your inventory and that will have some relevance to the story or quests.
 
@@ -91,12 +89,12 @@ The inventory will be a small bag that will hold items such as:
 
 Once the player encounters an enemy, the battle will start.
 * Above in the center appears the order of action of the characters and enemies.
-* On the left side of the screen are the characters with their life bars at the top, on the right the enemies.
+* On the left side of the screen are the characters, with their life bars at the right bottom, on the right the enemies.
 * Main actions:
   * Attack: You can change the target and use different abilities displayed in another menu, according to the character.
   * Defend: Spend the turn to protect yourself and reduce damage by 60%.
   * Inventory: Use healing, offensive or defensive items.
-  * Run away from combat (not in boss fights).
+  * Run away from combat.
 * LIMIT ability, charges after certain turns (depends on the character).
 * Each enemy has a weakness and a resistance depending on the color of its name. This type is also represented as a form Sword = Orange Square, Bow = Green Triangle, Magic = Purple Circle.
 
@@ -120,45 +118,31 @@ Once the player encounters an enemy, the battle will start.
 | ----------- | ----------- |
 | Freeze | Lost 1 turn. |
 | Poison | Lose 5% of max HP at the end of each turn for 5 turns. |
-| Burn | Damage x0,5 for 3 turns. |
-
-* Limit of turns to be able to pass the fights.
+| Burn | Defense x0,5 for 3 turns. |
+| Electrified | Attack x0,5 for 3 turns. |
+| Bleeding | Lose HP each turn until the battle ends. |
 
 ### Missions & Achievements
 
 **_Main Quest:_**
 
-The main quest of the game is to defeat the evil God Abaddon, who will spawn at the monoliths' location after the player restores them. In order to reach Abaddon, the player must first complete the three dungeons on the island.
+The main quest of the game is to defeat the three corrupted bosses. The player must first complete each dungeon puzzle to defeat the boss in each dungeon.
 
-The first dungeon is the Lake Dungeon, where the player must rescue Lapis from enemies and solve a puzzle to enter the boss room. The boss of the Lake Dungeon is Naiadon, Goddess of lakes and waterfalls.
+The first dungeon is the Lake Dungeon, where the player have to move ice blocks to enter the boss room. The boss of the Lake Dungeon is Naiadon, Goddess of lakes and waterfalls.
 
-The second dungeon is the Forest Dungeon, where the player must solve another puzzle to enter the boss room and defeat Dryadon, God of trees and plants.
+The second dungeon is the Forest Dungeon, where the player must find the 3 towers to enter the boss room and defeat Dryadon, God of trees and plants.
 
-The third dungeon is the Cave Dungeon, where the player must solve yet another puzzle to enter the boss room and defeat Gashadokuro, God of decayed bones.
-
-Once the player completes all three dungeons, they will have access to Abaddon's location and will face the final boss. Defeating Abaddon will reward the player with game completion.
+The third dungeon is the Cave Dungeon, where the player must step on the entire floor of 3 rooms without falling to enter the boss room and defeat Gashadokuro, God of decayed bones.
 
 **_Side Quests:_**
 
 **Mission 1:**
-* Bill needs your help in collecting supplies for his tavern. He wants you to defeat 5 enemies in the forest.
-* Objective: Talk to Bill, defeat 5 forest enemies, return to Bill.
-* Rewards: 3 MP and 3 healing potions + XP.
+* Bill asks you to talk to Sera so that she gives you the pendant that she was keeping for him.
+* Objective: Talk to Bill, talk to Sera, return to Bill.
 
 **Mission 2:**
-* George, the town leader, seeks your assistance in finding his late wife's lost necklace. He believes it may be in the lake.
-* Objective: Talk to George, find the necklace while exploring, return to George.
-* Rewards: 3 Strength and 3 Defense elixirs + Magic ring + XP.
-
-**Mission 3:**
-* Tobias, the librarian, tells you that on a research trip, he lost the manuscripts explaining the origin of the island. He asks you to search the entire island and find the 4 manuscripts in order to transcribe them and create a book that adequately explains the entire origin of the island.
-* Objective: Talk to Tobias, find the 4 manuscripts, return to Tobias.
-* Rewards: Zenith History book + 3 Revive + XP.
-
-**Mission 4:**
-* In a conversation with Sera, she tells you about a rare ancient ore that can be found in the cave. He says that if you manage to find this ore, he would try to create a weapon to help you in battle.
-* Objective: Find the ancient ore, talk to Sera with ancient ore in your bag.
-* Rewards: Hope Sword + XP.
+* Timmy, seeks your assistance in finding his late wife's lost necklace. He believes it may be in the lake.
+* Objective: Talk to George, find the necklace while exploring, return to Timmy.
 
 ### Controls
 
@@ -178,8 +162,8 @@ You will be able to save the game from any point on the map. It won't be possibl
 
 * **Name:** Village
 * **Encounter:** The village features a fountain in the center, surrounded by small decorative shops. The tavern is located on the right of the fountain and the smithing shop on the left. Above these shops is the house of the leader. The houses of the rest of the villagers are located around the shops and the leader's house.
-* **Characters:** Lucca is a character who will join you in your adventures. Other NPCs include the smither and the tavern owner, as well as some kids around the fountain and other regular people throughout the town.
-* **Items:** The smithing shop and the tavern will have various items available for purchase.
+* **Characters:** Sera is in the central square.
+* **Items:** Some objects scattered around the map.
 * **Music and sound FX:** The village will have thematic music, with sound effects for opening doors and interacting with people.
 
 **Village:**
@@ -190,8 +174,7 @@ You will be able to save the game from any point on the map. It won't be possibl
 
 * **Name:** Tavern
 * **Encounter:** As you enter the tavern, you notice the dim lighting and cozy atmosphere. There are several tables and chairs scattered around the room, and a large bar takes up one wall. Behind the bar stands Bill, a friendly bartender who greets you warmly.
-* **Characters:** In addition to Bill, there may be other patrons in the tavern who you can interact with.
-* **Items:** Bill offers a variety of consumable items for sale, including potions, food.
+* **Characters:** Bill, the innkeeper.
 * **Music and sound FX:** The tavern is filled with the sounds of patrons chatting, glasses clinking, and possibly some live music playing. The background music is soft and relaxing, creating a peaceful ambiance.
 
 **Tavern:**
@@ -201,9 +184,8 @@ You will be able to save the game from any point on the map. It won't be possibl
 ### Smithing shop
 
 * **Name:** Smithing shop
-* **Encounter:** The smithing shop is run by Sera, who sells weapons, armor, and artifacts.
-* **Characters:** Sera, the smither.
-* **Items:** Sera sells a variety of items, including weapons and artifacts.
+* **Encounter:** The smithing shop is run by Timmy.
+* **Characters:** Timmy, the smither.
 * **Music and sound FX:** The shop features thematic music and sound effects for opening doors, talking to NPCs, and purchasing items.
 
 **Smithing shop:**
@@ -214,11 +196,10 @@ You will be able to save the game from any point on the map. It won't be possibl
 
 * **Name:** Lake dungeon
 * **Encounter:** In this dungeon, there will be three rooms. The first room will have a small puzzle and a fight with some enemies to rescue Lapis. In the second room, there will be a similar puzzle to the first room, but it will be harder and there will be more fights. In the middle of the second and third room, there will be a resting area with a small chest. The third room will have a battle with the boss of the dungeon.
-* **Objectives:** Complete the puzzles, defeat the enemies to rescue Lapis, and defeat the boss. When the player achieves this goal, they will receive a piece of the monolith rock.
+* **Objectives:** Complete the puzzles and defeat the boss.
 * **Puzzles:** The first puzzle in this dungeon will involve moving rocks to cross the river. The second puzzle will be similar, but the player will have to move three rocks onto pressure plates. However, there will be obstacles on the way to the pressure plates to make it more challenging.
-* **Characters:** The player will encounter Lapis, a girl they must rescue. After being rescued, she will join the player's team.
 * **Enemies:** Water lily fish, Frog slime, Naiadon, Goddess of lakes and waterfalls.
-* **Items:** The player will find a ring in the small chest that boosts magic.
+* **Items:** Some objects scattered around the map.
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzles and opening the chest, and music for the battles.
 
 **Boss room:**
@@ -236,12 +217,11 @@ You will be able to save the game from any point on the map. It won't be possibl
 ### Forest dungeon
 
 * **Name:** Forest dungeon
-* **Encounter:** This dungeon consists of two rooms. The first room features a labyrinth puzzle, and between the first and second rooms, there is a small resting area with a chest. The second room features the boss.
-* **Objectives:** The player must complete the puzzle, defeat the enemy and the boss. Upon completing these objectives, the player will receive a piece of the monolith rock.
+* **Encounter:** This dungeon consists of two rooms. The first room features a labyrinth puzzle, and between the first and second rooms, there is a small resting area with items. The second room features the boss.
+* **Objectives:** The player must complete the puzzle, defeat the enemy and the boss.
 * **Puzzles:** The puzzle in this dungeon involves a labyrinth with three towers that the player must activate in order. There will also be fights with enemies throughout the labyrinth.
-* **Characters:** An NPC will help the player with the order in which they must activate the towers.
 * **Enemies:** Dead life mantis, Mutant plant, Dryadon, God of trees and plants.
-* **Items:** The player will find a bow in the small chest.
+* **Items:** Some objects scattered around the map.
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzle and opening the chest, and music for the battles.
 
 **Forest dungeon boss room:**
@@ -259,11 +239,11 @@ You will be able to save the game from any point on the map. It won't be possibl
 ### Cave dungeon
 
 * **Name:** Cave dungeon
-* **Encounter:** This dungeon consists of two rooms. The first room features a puzzle and fights with enemies. Before completing the first room, there is a small resting area with a chest. The second room features the boss.
-* **Objectives:** The player must complete the puzzle, defeat the enemies and the boss. Upon completing these objectives, the player will receive a piece of the monolith rock.
+* **Encounter:** This dungeon consists of two rooms. The first zoom features 3 puzzles and fights with enemies. The second room features the boss.
+* **Objectives:** The player must complete the puzzle, defeat the enemies and the boss.
 * **Puzzles:** The puzzle in this dungeon involves navigating an cracked ground path. The path only has one way to go, and if the player falls, they will have to fight an enemy and start from the beginning.
-* **Enemies:** Pixie/Evil pixie, Spectrum, Gashadokuro, God of decayed bones.
-* **Items:** The player will find a sword in the small chest.
+* **Enemies:** Pixie, Spectrum, Gashadokuro, God of decayed bones.
+* **Items:** Some objects scattered around the map.
 * **Music and sound FX:** The dungeon will have thematic music, sound effects for the puzzle and opening the chest, and music for the battles.
 
 **Cave dungeon boss room:**
@@ -280,15 +260,13 @@ You wake up in your house and venture outside to a small village where you can v
 
 You can also access the Monolith Temple from the village, where you'll find chests and loot. By touching the monoliths associated with each dungeon, you can enter dungeons where you'll encounter enemies and find new allies like Lapis in the first dungeon. The altar in the same area allows you to teleport back to the Monolith Temple.
 
-The Water Dungeon starts with you spawning in a lake with a waterfall before entering the dungeon. Inside, you'll encounter enemies, loot, and Lapis, who was captured by the enemies. You'll need to complete a puzzle to rescue Lapis and reach the boss room. Completing this dungeon will give you one Monolith fragment.
+The Water Dungeon starts with you spawning in a lake with a waterfall before entering the dungeon. Inside, you'll encounter enemies and loot. You'll need to complete a puzzle to reach the boss room.
 
-The Forest Dungeon takes place in an outdoor labyrinth, where you'll encounter enemies, loot, and colored statues that you'll need to solve the puzzle. When you solve the puzzle, the boss room will unlock, and you'll be able to fight the boss and get the second Monolith fragment.
+The Forest Dungeon takes place in an outdoor labyrinth, where you'll encounter enemies, loot, and colored statues that you'll need to solve the puzzle. When you solve the puzzle, the boss room will unlock, and you'll be able to fight the boss.
 
-The Cave Dungeon: This is the final dungeon of the game. There are 3 puzzles that you have to solve to get to the boss room. In between this puzzles there are some rooms where you can find loot and enemies. Once you solved the last puzzle you will be able to fight with the boss, defeat him and you will get the last monolith fragment.
+The Cave Dungeon: This is the final dungeon of the game. There are 3 puzzles that you have to solve to get to the boss room. In between this puzzles there are some rooms where you can find loot and enemies. Once you solved the last puzzle you will be able to fight with the boss and defeat him.
 
-Once you've completed all three dungeons and obtained all the Monolith fragments, you can unlock the final boss fight. By placing each fragment in its respective Monolith, a portal will open in the Monolith Temple, allowing you to enter and start the final battle against Abaddon, the God of Destruction and of The Void.
-
-When the boss fight ends, the game will be completed, and the credits will appear.
+Once you've completed all three dungeons, the game will be completed, and the win screen will appear.
 
 ![Game_Flow_Diagram](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Game%20flow/Game_Flow_Diagram.png)
 
@@ -298,7 +276,7 @@ When the boss fight ends, the game will be completed, and the credits will appea
 
 * **Name:** Laurea
 * **Description:** A human with long blonde hair and lime golden eyes. Laurea is a skilled warrior on a quest to defeat the three dungeon minibosses and free the ancient god.
-* **Character motivation:** Laurea's motivation is to defeat Abaddon to bring peace back to Zenith.
+* **Character motivation:** Laurea's motivation is to defeat the 3 corrupted bosses to bring peace back to Zenith.
 * **Skills:** Laurea can deliver devastating melee attacks and a sweeping strike that targets multiple enemies. Her shield provides valuable support by allowing her to cover and defend herself and her allies. After obtaining the power of the ancient god, she also gains the ability to perform a powerful magic attack.
 * **Weapons:** Sword.
 
@@ -307,7 +285,7 @@ When the boss fight ends, the game will be completed, and the credits will appea
 * **Name:** Lapis
 * **Description:** Lapis is a young human with striking blue hair and eyes, and light skin. Her hair looks like a waterfall.
 * **Character motivation:** Lapis lives in the lake area but after the island was corrupted the animals started to attack her. He wants to help you to be able to continue living in peace in his beloved lake.
-* **Encounter:** The player will first meet Lapis in the lake dungeon.
+* **Encounter:** Lapis is in your team at the start of the game.
 * **Skills:** She possesses magical abilities, including curative magic, magic water attacks, and the ability to revive fallen teammates.
 * **Weapons:** Catalyst. 
 
@@ -316,7 +294,7 @@ When the boss fight ends, the game will be completed, and the credits will appea
 * **Name:** Lucca
 * **Description:** Human with light red hair and green eyes.
 * **Character motivation:** To join the player's adventure and follow them on their journey.
-* **Encounter:** Lucca is encountered in the village when the player defeat the first boss.
+* **Encounter:** Lucca is in your team at the start of the game.
 * **Skills:** Lucca's skills include Arrow Shot and multi-shot, poison arrows and explosive arrows.
 * **Weapons:** Bow with arrows.
 
@@ -324,38 +302,26 @@ When the boss fight ends, the game will be completed, and the credits will appea
 
 ### NPCs
 
-* **Name:** Sera
-* **Description:** The town's skilled blacksmith, known for her hard work and charisma. She offers to assist the protagonist by selling them high-quality armor and weapons at a reasonable price.
-* **Character motivation:** To master the art of crafting and use her skills to help the town thrive.
-* **Encounter:** Sera is encountered in the smithing shop since the beginning of the adventure.
+* **Name:** Timmy
+* **Description:** The town's skilled blacksmith, known for his hard work and charisma.
+* **Character motivation:** To master the art of crafting and use his skills to help the town thrive.
+* **Encounter:** Timmy is encountered in the smithing shop since the beginning of the adventure.
 
-![Sera](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Sera.png)
+![Timmy](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Sera.png)
 
 * **Name:** Bill
-* **Description:** He is the bartender of the town, known for his infectious optimism and cheerful demeanor. He provides the players with essential consumables such as potions and food for their adventures.
-* **Character motivation:** To spread joy and happiness among the people of the town. He is dedicated to his craft and always ready to assist the players by selling them the necessary consumables.
+* **Description:** He is the bartender of the town, known for his infectious optimism and cheerful demeanor.
+* **Character motivation:** To spread joy and happiness among the people of the town.
 * **Encounter:** Bill is encountered in the tavern since the beginning of the adventure.
 
 ![Bill](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Bill.png)
 
-* **Name:** Timmy
-* **Description:** An energetic child who loves to play and make jokes. He can often be found in the forest, searching for bugs and other creatures.
+* **Name:** Sera
+* **Description:** An energetic child who loves to play and make jokes. He can often be found in the town.
 * **Character motivation:** Find a strong beetle to train and participate in beetle fights with his friends.
-* **Encounter:** You encounter Timmy in the forest, and he shares information about some mysterious statues scattered throughout the zone.
+* **Encounter:** You encounter Timmy in the town, and she have the pendant that Bill needs.
 
-![Timmy](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Timmy.png)
-
-* **Name:** George
-* **Description:** The wise and impartial leader of the town. Despite his age, he is still sharp and intelligent.
-* **Character motivation:** To rule the town with fairness and prevent any potential problems that may arise.
-* **Encounter:** You encounter George at the start of your adventure, where he tasks you with finding his late wife's lost necklace.
-
-
-
-* **Name:** Aetherion, God of the Sky and the Heavens
-* **Description:** A being shrouded in mystery, with no discernible physical form. It is said that Aetherion's power is so great that it can control the very elements of the sky itself.
-* **Character motivation:** Aetherion's ultimate goal is to protect the island of Zenith and its inhabitants from any harm that may befall them. As the god of the sky and heavens, Aetherion feels a deep responsibility to safeguard the natural order of the world and ensure that balance is maintained.
-* **Encounter:** Aetherion appears at the beginning of the adventure, warning the players of an imminent danger that threatens the island of Zenith. Despite being a powerful deity, Aetherion recognizes the need for mortal aid and bestows upon the players a portion of their divine power, granting them the ability to fight against the coming evil.
+![Sera](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/NPCs/Timmy.png)
 
 ### Enemies
 
@@ -414,7 +380,6 @@ _**Cave Dungeon:**_
 
 <img src="https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Enemies/Pixie.jpg" width="750" height="500">
 
-
 * **Name:** Spectrum
 * **Description:** A swirling, blue-hued mass that represents the corrupted souls of the dead.
 * **Encounter:** This enemy can be found in the cave dungeon.
@@ -434,7 +399,7 @@ An excel document has been created to introduce the stats of all the characters 
 
 [Characters & Enemies stats Excel](https://docs.google.com/spreadsheets/d/1xmC_VuUeHNnbSsf1H-DrAzFBaTr_03svN5-Q6BAPK70/edit?usp=sharing)
 
-Characters have HP, MP, Attack, Defense and Speed stats. Each character's stat (except speed) scales differently. These stats are then multiplied by equal constants for all characters. All the abilities of the characters are also described.
+Characters have HP, MP, Attack, Defense and Speed stats. Each character's stat (except speed) scales differently. These stats are then multiplied by equal constants for all characters. The characters max level will be 21. All the abilities of the characters are also described.
 
 ![Character stats](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Stats/Character.PNG)
 
@@ -447,52 +412,17 @@ In a separate miscellaneous section, certain things are specified, such as level
 ![Level x Exp](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/GDD/Characters/Stats/LevelExp.PNG)
 
 ## Items
-### Weapons
-| **Weapons** | **Character** | **Stats** | **Obtaining method** |
-| ----------- | ----------- | ----------- | ----------- |
-| Silver Sword | Laurea | +20 Attack | Default |
-| Water Catalyst | Lapis | +20 Attack | Default |
-| Hunter Bow | Lucca | +20 Attack | Default |
-| Dark Sword | Laurea | +50 Attack | Buy at smithing shop |
-| Sapphire Orb | Lapis | +50 Attack | Buy at smithing shop |
-| Curve Bow | Lucca | +50 Attack | Buy at smithing shop |
-| Royal Sword | Laurea | +80 Attack | Buy at smithing shop |
-| Celestial Atlas | Lapis | +80 Attack | Buy at smithing shop |
-| Celestial Bow | Lucca | +80 Attack | Buy at smithing shop |
-| Hope Sword | Laurea | +100 Attack | Mission |
-
-### Artifacts
-| **Artifact** | **Stats** | **Obtaining method** |
-| ----------- | ----------- | ----------- |
-| Bronze Helmet | +20 HP | Buy at smithing shop |
-| Bronze Ring | +20 MP | Buy at smithing shop |
-| Bronze Armor | +20 Defense | Buy at smithing shop |
-| Silver Helmet | +40 HP | Buy at smithing shop |
-| Silver Ring | +40 MP | Buy at smithing shop |
-| Silver Armor | +40 Defense | Buy at smithing shop |
-| Gold Helmet | +60 HP | Buy at smithing shop |
-| Gold Ring | +60 MP | Buy at smithing shop |
-| Gold Armor | +60 Defense | Buy at smithing shop |
-
 ### Consumables
 | **Item** | **Description** | **Obtaining method** |
 | ----------- | ----------- | ----------- |
-| Healing potions | Restore character HP | Buy at tavern |
-| Mana potions | Restore character MP | Buy at tavern |
-| Antidote | Cure poisoning | Buy at tavern |
-| Fire essence | Cure freezing | Buy at tavern |
-| Anti-paralyze | Cure paralysis | Buy at tavern |
-| Strength elixirs | Temporarily increase character attack | Buy at tavern |
-| Defense elixirs | Temporarily increase character defense | Buy at tavern |
-| Agility elixirs | Temporarily increase character speed | Buy at tavern |
-| Food | Restores character HP and MP | Buy at tavern |
-| Phoenix feather | Revives and restores 10% of character health | Exploration |
+| Healing potions | Restore character HP | Exploration  |
+| Mana potions | Restore character MP | Exploration  |
+| Strength elixirs | Temporarily increase character attack | Exploration  |
+| Defense elixirs | Temporarily increase character defense | Exploration  |
 
 ### Key items
 | **Item** | **Description** | **Obtaining method** |
 | ----------- | ----------- | ----------- |
-| Monolith life fragment | Restore a monolith. | Defeating a boss |
 | Old necklace | George's deceased wife's old necklace. | Exploration |
-| Ancient ore | Ancient ore found on your adventure. It could serve to forge something interesting. | Exploration |
-| Manuscripts | Ancient manuscripts that explains bits of the origin of Zenith's history. | Exploration |
-| Zenith history book | Book that explains the history of Zenith. | Received from Tobias after handing over all the manuscripts to him. |
+| Manuscripts | Ancient manuscripts explaining great training methods. When you get them, your characters go up 1 level. | Exploration |
+| Zenith history book | Old book explaining the best training method. When you get it, your characters go up 5 levels | Exploration  |
