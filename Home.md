@@ -9,16 +9,17 @@ Guardians of Zenith happens in one island in the sky called Zenith, protected by
 
 ![Lluc Studios Logo](https://github.com/Lluc-Studios/Guardians-of-Zenith/blob/main/Wiki%20docs/Lluc_Studios_Logo.jpg)
 
+
 # Developers
 
 | Sergio Corona Gómez | Iván Bermúdez Sagra | Marc Escandell Alonso | Joan Giol Pozo | Adrian Ramirez Perez |
 |---|---|---|---|---|
-| Team Lead | Design |Design | Design | Design |
-|   Management    |  Management  | Audio | Code | UI |
+| **Team Lead** | **Design** |**Design** | **Design** | **Design** |
+|   **Management**    |  **Management**  | **Audio** | **Code** | **UI** |
 | Github account: [Seregero00](https://github.com/seregero00) | Github account: [IvanBSupc](https://github.com/IvanBSupc) | Github account: [MrMonkey420](https://github.com/MrMonkey420) | Github account: [GHOSTVCL](https://github.com/GHOSTVCL) |Github account: [AdriRamirez](https://github.com/AdriRamirez) |
 
 | Lluc Estruch Andreu | Nixon Correa Albarracín  |Maksym Polupan|Enric Arxer Cortés|Daniel Mañas Calvo|
 |---|---|---|---|---|
-| QA | QA |UI|Art|Art|
-|Code|Code|Code|Code|UI|
+| **QA** | **QA** |**UI**|**Art**|**Art**|
+|**Code**|**Code**|**Code**|**Code**|**UI**|
 | Github account: [Llucaieaie](https://github.com/Llucaieaie) | Github account: [Nixonbit3](https://github.com/Nixonbit3) |Github account: [Maksym203](https://github.com/Maksym203)|Github account: [Luxary-92](https://github.com/Luxary-92)|Github account: [Hacienda69](https://github.com/Hacienda69)|
