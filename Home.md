@@ -22,4 +22,4 @@ Guardians of Zenith happens in one island in the sky called Zenith, protected by
 |---|---|---|---|---|
 | **QA** | **QA** |**UI**|**Art**|**Art**|
 |**Code**|**Code**|**Code**|**Code**|**UI**|
-| Github account: [Llucaieaie](https://github.com/Llucaieaie) | Github account: [Nixonbit3](https://github.com/Nixonbit3) |Github account: [Maksym203](https://github.com/Maksym203)|Github account: [Luxary-Arxer](https://github.com/Luxary-Arxer)|Github account: [Hacienda69](https://github.com/Hacienda69)|
+| Github account: [Llucaieaie](https://github.com/Llucaieaie) | Github account: [Nixonbit3](https://github.com/Nixonbit3) |Github account: [Maksym203](https://github.com/Maksym203)|Github account: [Luxary](https://github.com/Luxary-Arxer)|Github account: [Hacienda69](https://github.com/Hacienda69)|
